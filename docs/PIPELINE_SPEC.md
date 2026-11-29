@@ -142,4 +142,4 @@ shared with training; the manuscript checklist passes.
    non-lipid · 3.5 external validation (lab, MassBank, NIST) · 3.6 the tool: prediction
    sets, rules, novelty.
 4. Discussion — carbon-number descriptors and biosynthesis; m/z-only limits; scope.
-5. Data and code availability — GitHub + Zenodo DOI for code, model and results.
+5. Data and code availability — GitHub for code, model and results.
