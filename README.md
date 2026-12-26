@@ -40,7 +40,6 @@ probability and the 95 % prediction set, plus whether the formula resembles any 
 | `99_unlisted_formulas.py` | category of RefMet lipid formulas that LIPID MAPS does not list, against simple comparisons → `results/99_unlisted_*` | the released classifier; `data/master_before_audit.parquet` (written by `55_exclude_audited.py`); the RefMet file listed in `data/MANIFEST.csv` |
 | `99b_unlisted_precision.py` | precision of each predicted category → `results/99_unlisted_precision.csv` | `results/99_unlisted_predictions.csv` |
 | `100_figure_unlisted.py` | figure and table of that test → `figures/m8_unlisted.pdf`, `results/tab_unlisted.tex` | `results/99_unlisted_*` |
-| `101_algal_listed_split.py` | category agreement on microalgae MALDI formulas, listed and not listed in LIPID MAPS → `results/101_*` | [chlorella-maldi-lipids](https://github.com/In-Silico-RG/chlorella-maldi-lipids) cloned next to this repository (or `--chlorella=PATH`); `data/master.parquet` and the LIPID MAPS file |
 
 `results/99_unlisted_predictions.csv` includes lipid category names of RefMet (Metabolomics
 Workbench, https://www.metabolomicsworkbench.org/databases/refmet/). They are used with
