@@ -1,0 +1,37 @@
+subset,source,group,formulas_agree,formulas,peaks_agree,peaks
+all formulas,all five,listed,128,129,202,204
+all formulas,all five,not listed,34,40,59,66
+all formulas,all five,all,162,169,261,270
+all formulas,Calderón 2024,listed,32,32,34,34
+all formulas,Calderón 2024,not listed,0,0,0,0
+all formulas,Calderón 2024,all,32,32,34,34
+all formulas,Bianco 2024,listed,47,47,47,47
+all formulas,Bianco 2024,not listed,8,8,8,8
+all formulas,Bianco 2024,all,55,55,55,55
+all formulas,Krismer 2015,listed,5,5,6,6
+all formulas,Krismer 2015,not listed,9,11,9,11
+all formulas,Krismer 2015,all,14,16,15,17
+all formulas,Shanta 2020,listed,33,34,50,52
+all formulas,Shanta 2020,not listed,16,17,27,28
+all formulas,Shanta 2020,all,49,51,77,80
+all formulas,Li 2022,listed,48,48,65,65
+all formulas,Li 2022,not listed,14,18,15,19
+all formulas,Li 2022,all,62,66,80,84
+formula matches printed m/z,all five,listed,123,124,193,195
+formula matches printed m/z,all five,not listed,31,37,56,63
+formula matches printed m/z,all five,all,154,161,249,258
+formula matches printed m/z,Calderón 2024,listed,32,32,34,34
+formula matches printed m/z,Calderón 2024,not listed,0,0,0,0
+formula matches printed m/z,Calderón 2024,all,32,32,34,34
+formula matches printed m/z,Bianco 2024,listed,46,46,46,46
+formula matches printed m/z,Bianco 2024,not listed,8,8,8,8
+formula matches printed m/z,Bianco 2024,all,54,54,54,54
+formula matches printed m/z,Krismer 2015,listed,5,5,6,6
+formula matches printed m/z,Krismer 2015,not listed,9,11,9,11
+formula matches printed m/z,Krismer 2015,all,14,16,15,17
+formula matches printed m/z,Shanta 2020,listed,33,34,50,52
+formula matches printed m/z,Shanta 2020,not listed,16,17,27,28
+formula matches printed m/z,Shanta 2020,all,49,51,77,80
+formula matches printed m/z,Li 2022,listed,44,44,57,57
+formula matches printed m/z,Li 2022,not listed,11,15,12,16
+formula matches printed m/z,Li 2022,all,55,59,69,73

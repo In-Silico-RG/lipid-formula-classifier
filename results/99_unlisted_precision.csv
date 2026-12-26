@@ -1,0 +1,9 @@
+predicted_category,predictions,correct,precision_percent
+Fatty Acyls,1570,462,29.4
+Glycerolipids,2938,2589,88.1
+Glycerophospholipids,8110,7907,97.5
+Polyketides,330,24,7.3
+Prenol Lipids,2941,23,0.8
+Saccharolipids,510,0,0.0
+Sphingolipids,3797,2596,68.4
+Sterol Lipids,1640,1116,68.0

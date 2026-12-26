@@ -1,0 +1,19 @@
+% written by scripts/100_figure_unlisted.py from results/99_unlisted_*.csv; do not edit by hand
+\begin{table}[!t]
+\caption{Category of $21{,}836$ RefMet lipid formulas not listed in \lm{} (values in \%; the highest of each column in bold). Balanced accuracy is the mean over the 7 categories with at least 20 formulas; its \SI{95}{\percent} interval comes from a bootstrap over families of related formulas. A prediction is correct if it is any category that RefMet gives the formula; the last column counts only the $20{,}491$ formulas with a single category.}
+\label{tab:unlisted}
+\small
+\begin{tabular}{lrcrr}
+\toprule
+ & \multicolumn{2}{c}{Balanced accuracy} & \multicolumn{2}{c}{Plain accuracy} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Method & Value & \SI{95}{\percent} interval & All & Single category \\
+\midrule
+Classifier & \textbf{61.85} & 57.61--68.06 & 67.40 & 66.31 \\
+Nearest neighbours, $k=5$ & 56.10 & 51.82--62.12 & 66.93 & 65.93 \\
+Nearest neighbours, $k=1$ & 55.66 & 51.95--61.27 & 62.58 & 61.58 \\
+Chemical rules & 41.01 & 33.17--46.03 & \textbf{69.34} & \textbf{69.06} \\
+Most common category & 14.61 & 14.31--15.17 & 3.54 & 2.38 \\
+\bottomrule
+\end{tabular}
+\end{table}

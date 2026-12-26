@@ -9,3 +9,4 @@ spectra/PNNL-LIPIDS-NEGATIVE.msp,"GNPS library",https://gnps-external.ucsd.edu/g
 spectra/HCE-CELL-LYSATE-LIPIDS.msp,"GNPS library",https://gnps-external.ucsd.edu/gnpslibrary/HCE-CELL-LYSATE-LIPIDS.msp,"unverified",629491,707baa78ac3e1c86cb627fa575ca78d04b92817fdb06eca9c18ceead075469c4,auto
 spectra/MassBank_NISTformat.msp,"MassBank EU 2026.03 (NIST format)",https://github.com/MassBank/MassBank-data/releases,"CC BY-SA (verified per record)",137309196,cf49e1b293f1c8c1b4a645123638826eea70db656bd76e09ea0c47a1a56fc269,manual
 spectra/MoNA-LCMSMS-experimental.msp.zip,"MoNA experimental LC-MS/MS",https://mona.fiehnlab.ucdavis.edu/downloads,"unverified",2764311192,fa7a823143cae9b139651316fd2a25912ca51898489dd815cf8dbd9048380893,manual
+refmet_2026-12-26.csv,"RefMet, Metabolomics Workbench (unlisted-formula test)",https://www.metabolomicsworkbench.org/databases/refmet/,"see source",24053228,d362722f748ac72ddd99986468f776fff81f6d4e569846294c7c442a923981b8,manual
