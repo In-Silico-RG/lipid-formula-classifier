@@ -1,0 +1,23 @@
+116 — INDEPENDENT SETS WITH RELATIVES REMOVED (docs/10_followup_analyses_plan.md). POST HOC.
+
+######## GNPS, category: 866 formulas
+  formulas withheld        removed 11,387 entries; relative left  67.9 %; accuracy 95.23 (diff +0.00, +0.00 to +0.00); balanced_accuracy 95.60 (diff +0.00, +0.00 to +0.00)
+  and one-step relatives   removed 16,753 entries; relative left   0.0 %; accuracy 89.15 (diff -6.08, -11.22 to -2.49); balanced_accuracy 89.07 (diff -6.53, -16.23 to -3.19)
+  and homologous series    removed 27,453 entries; relative left   6.6 %; accuracy 85.84 (diff -9.39, -15.42 to -2.47); balanced_accuracy 85.65 (diff -9.95, -19.08 to -6.07)
+
+######## MassBank, category: 1,719 formulas
+  formulas withheld        removed 18,646 entries; relative left  78.4 %; accuracy 87.55 (diff +0.00, +0.00 to +0.00); balanced_accuracy 83.54 (diff +0.00, +0.00 to +0.00)
+  and one-step relatives   removed 28,864 entries; relative left   0.0 %; accuracy 84.20 (diff -3.35, -5.28 to -1.67); balanced_accuracy 77.83 (diff -5.71, -10.92 to -3.09)
+  and homologous series    removed 39,298 entries; relative left   5.8 %; accuracy 80.92 (diff -6.63, -10.30 to -3.53); balanced_accuracy 71.86 (diff -11.68, -16.95 to -6.78)
+
+######## NIST, category: 329 formulas
+  formulas withheld        removed  5,842 entries; relative left  87.5 %; accuracy 98.58 (diff +0.00, +0.00 to +0.00); balanced_accuracy 96.84 (diff +0.00, +0.00 to +0.00)
+  and one-step relatives   removed 11,737 entries; relative left   0.0 %; accuracy 95.34 (diff -3.24, -11.59 to +0.27); balanced_accuracy 87.26 (diff -9.58, -14.58 to -0.16)
+  and homologous series    removed 20,708 entries; relative left  11.9 %; accuracy 93.01 (diff -5.57, -19.35 to +0.95); balanced_accuracy 81.48 (diff -15.36, -23.84 to +2.96)
+
+######## NIST, class: 329 formulas
+  formulas withheld        removed  5,842 entries; relative left  87.5 %; accuracy 86.52 (diff +0.00, +0.00 to +0.00); balanced_accuracy 90.37 (diff +0.00, +0.00 to +0.00)
+  and one-step relatives   removed 11,737 entries; relative left   0.0 %; accuracy 83.59 (diff -2.94, -9.13 to +1.96); balanced_accuracy 84.38 (diff -5.99, -18.57 to +3.69)
+  and homologous series    removed 20,708 entries; relative left  11.9 %; accuracy 79.13 (diff -7.40, -14.06 to -1.74); balanced_accuracy 80.86 (diff -9.51, -22.98 to -4.19)
+
+DONE

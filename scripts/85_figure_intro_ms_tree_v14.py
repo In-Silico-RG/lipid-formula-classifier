@@ -157,7 +157,7 @@ for cod in ORDEN:
             bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.92),
             zorder=8, path_effects=HALO2)
 ax.scatter(CX, CY, s=300, color="#262626", zorder=7, ec="white", lw=1.0)
-ax.text(CX, CY - 0.27, f"{len(e):,} lipids", ha="center", va="center", fontsize=10.5 * FS, color="#262626")
+ax.text(CX, CY - 0.27, f"{len(e):,} lipids".replace(",", "\u2009"), ha="center", va="center", fontsize=10.5 * FS, color="#262626")
 
 # no names on the rim: the text discusses categories, not individual classes or subclasses
 
@@ -167,7 +167,7 @@ ax.text(x0, CY - 0.95, "lipids in a node", ha="left", va="center", fontsize=8.6 
 for k, n in enumerate((100, 1000, 10000)):
     x = x0 + 2.3 + k * 1.25
     ax.scatter(x, CY - 0.95, s=area(n), color="#9a9a9a", ec="none")
-    ax.text(x + 0.17 + 0.05 * k, CY - 0.95, f"{n:,}", fontsize=8.6 * FS, va="center", color=GREY)
+    ax.text(x + 0.17 + 0.05 * k, CY - 0.95, f"{n:,}".replace(",", "\u2009"), fontsize=8.6 * FS, va="center", color=GREY)
 xh = x0 + 2.3 + 3 * 1.25 + 0.6
 ax.scatter(xh, CY - 0.95, s=area(1000), facecolor="white", ec="#9a9a9a", lw=0.9)
 ax.text(xh + 0.2, CY - 0.95, "main class without subclasses", fontsize=8.6 * FS, va="center", color=GREY)

@@ -1,0 +1,3 @@
+formula,refmet_category,accepted,relative_in_lipidmaps,pred model,pred most common category,pred chemical rules,pred nearest neighbours k=1 (T12),pred nearest neighbours k=5 (T12)
+C23H51O12P,Glycerophospholipids,Glycerophospholipids,False,Glycerophospholipids,Fatty Acyls,Glycerophospholipids,Glycerophospholipids,Glycerophospholipids
+CH160,Prenol Lipids,Prenol Lipids,False,Fatty Acyls,Fatty Acyls,Fatty Acyls,Fatty Acyls,Fatty Acyls

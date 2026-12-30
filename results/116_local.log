@@ -1,0 +1,83 @@
+116 — STORED PREDICTIONS (docs/10_followup_analyses_plan.md). POST HOC.
+
+######## 1. implausible unlisted formulas (H > 2C+2+N+P-X): 2 of 21,836: ['C23H51O12P', 'CH160']
+non-integer rings plus double bonds (ions written without a charge sign, kept): 10
+                      method  accuracy_all  balanced_all  accuracy_excluded  balanced_excluded
+                       model        67.398        61.850             67.399             61.937
+              chemical rules        69.335        41.010             69.337             41.014
+                       kNN-5        66.926        56.096             66.928             56.183
+                    search G        77.812        51.308             77.819             51.327
+         search G then model        82.162        64.196             82.165             64.244
+search G then chemical rules        82.570        53.394             82.573             53.412
+         search G then kNN-5        82.268        62.738             82.271             62.786
+                    search C        61.518        42.608             61.523             42.622
+         search C then model        80.592        71.381             80.594             71.476
+search C then chemical rules        85.666        55.801             85.669             55.818
+         search C then kNN-5        80.798        67.844             80.801             67.939
+
+######## 3. glycerolipids among the unlisted formulas
+7,654 formulas, model correct 38.14 %; wrong answers: {'Prenol Lipids': 2145, 'Sphingolipids': 1078, 'Fatty Acyls': 563, 'Saccharolipids': 506, 'Sterol Lipids': 402, 'Polyketides': 41}
+LIPID MAPS glycerolipids: 7,795 entries, 702 formulas; C 9-104, O 3-26, rings+double bonds 0-24, other elements {'': 7694, 'D': 41, 'N': 26, 'S': 26, 'NP': 4, 'PS': 3, 'P': 1}
+                 breakdown                      group  formulas  percent_of_GL  model_correct most_common_wrong
+                main_class           Diradylglycerols       354            4.6           48.0       Fatty Acyls
+                main_class   Glycosyldiradylglycerols      3287           42.9           41.0     Prenol Lipids
+                main_class Glycosylmonoradylglycerols       202            2.6           36.1       Fatty Acyls
+                main_class        Other Glycerolipids      3139           41.0           28.4     Sphingolipids
+                main_class          Triradylglycerols       672            8.8           64.6     Prenol Lipids
+                 sub_class                        DAG       201            2.6           44.3       Fatty Acyls
+                 sub_class                       DGCC      1441           18.8           25.5     Sphingolipids
+                 sub_class                       DGDG       314            4.1           50.0    Saccharolipids
+                 sub_class                       DGGA       979           12.8           38.8     Prenol Lipids
+                 sub_class                       DGTS       565            7.4           21.4     Sphingolipids
+                 sub_class                       MGDG       295            3.9           59.0     Prenol Lipids
+                 sub_class                       O-DG       153            2.0           52.9       Fatty Acyls
+                 sub_class                     O-DGDG       759            9.9           32.8     Prenol Lipids
+                 sub_class                     O-MGDG       739            9.7           42.4     Prenol Lipids
+                 sub_class                    O-SMGDG      1082           14.1           42.1     Prenol Lipids
+                 sub_class                       SQMG       156            2.0           39.1     Sterol Lipids
+                 sub_class                        TAG       614            8.0           68.4     Prenol Lipids
+                  elements                                 4178           54.6           45.3     Prenol Lipids
+                  elements                          N      2140           28.0           23.9     Sphingolipids
+                  elements                          S      1336           17.5           38.7     Prenol Lipids
+                   oxygens                        <=4       153            2.0           52.9       Fatty Acyls
+                   oxygens                          5       259            3.4           39.8       Fatty Acyls
+                   oxygens                          6       711            9.3           61.5     Prenol Lipids
+                   oxygens                        7-8      1013           13.2           25.6     Sphingolipids
+                   oxygens                       9-10      2099           27.4           34.5     Sphingolipids
+                   oxygens                      11-15      3419           44.7           38.5     Prenol Lipids
+                   carbons                       <=35       569            7.4           33.9       Fatty Acyls
+                   carbons                      36-50      1732           22.6           51.6     Prenol Lipids
+                   carbons                      51-65      2614           34.2           31.3     Prenol Lipids
+                   carbons                      66-80      2383           31.1           31.9     Prenol Lipids
+                   carbons                        >80       356            4.7           71.1     Prenol Lipids
+              double bonds                        <=5      2213           28.9           43.5       Fatty Acyls
+              double bonds                        6-9      2405           31.4           49.7     Sphingolipids
+              double bonds                      10-13      1960           25.6           32.8     Prenol Lipids
+              double bonds                        >13      1076           14.1           11.2     Prenol Lipids
+inside LIPID MAPS GL range                      False        23            0.3           65.2     Prenol Lipids
+inside LIPID MAPS GL range                       True      7631           99.7           38.1     Prenol Lipids
+   series in LIPID MAPS GL                      False      4249           55.5           30.3     Prenol Lipids
+   series in LIPID MAPS GL                       True      3405           44.5           47.9     Prenol Lipids
+
+example names of failed formulas: ['DG 24:0_39:0', 'SMGDG O-60:12', 'DGCC 66:4;O', 'DGCC 61:0;O2', 'DGCC 59:11;O', 'DGDG O-24:2', 'DGDG O-34:9', 'DGMG 19:1', 'MGDG O-67:12', 'SMGDG O-49:4;O', 'DGTS 56:8', 'DGGA 45:11']
+training: oxygens of LIPID MAPS glycerolipid entries {3: 45, 4: 84, 5: 557, 6: 6910, 7: 14, 8: 45, 9: 17, 10: 38, 11: 23, 12: 19, 13: 2, 14: 9, 15: 14, 16: 4, 17: 8, 20: 1, 21: 4, 26: 1}
+unlisted GL oxygens {4: 153, 5: 259, 6: 711, 7: 594, 8: 419, 9: 1006, 10: 1093, 11: 645, 12: 1068, 13: 602, 14: 550, 15: 554}
+LIPID MAPS categories of entries with no N/P/S and O >= 9: {'Polyketides': 3399, 'Saccharolipids': 1305, 'Sterol Lipids': 367, 'Prenol Lipids': 205, 'Fatty Acyls': 139, 'Glycerolipids': 105}
+
+######## 4. literature-supported LIPID MAPS entries
+all entries: by category {'Fatty Acyls': 11691, 'Glycerophospholipids': 10544, 'Glycerolipids': 7795, 'Polyketides': 7218, 'Sphingolipids': 4631, 'Sterol Lipids': 4097, 'Prenol Lipids': 2639, 'Saccharolipids': 1351}
+literature-supported: by category {'Fatty Acyls': 6626, 'Glycerophospholipids': 4102, 'Sterol Lipids': 3238, 'Polyketides': 1780, 'Prenol Lipids': 1775, 'Glycerolipids': 1271, 'Sphingolipids': 1181, 'Saccharolipids': 831}
+CITATION only: by category {'Fatty Acyls': 4497, 'Sterol Lipids': 1927, 'Glycerophospholipids': 1332, 'Prenol Lipids': 1167, 'Sphingolipids': 1138, 'Saccharolipids': 830, 'Polyketides': 754, 'Glycerolipids': 241}
+                                       0                     1              2            3                     4              5
+level                           category              category       category        class                 class          class
+subset                       all entries  literature-supported  CITATION only  all entries  literature-supported  CITATION only
+entries                            49966                 20804          11886        49966                 20804          11886
+formulas                            9935                  6275           4711         9935                  6275           4711
+upper_limit_per_entry          97.458272             96.178619      95.995289    91.180002             89.228033      89.988221
+accuracy formula (seed 0)      94.238082             91.886176      89.601212     84.57351              79.26841      76.527007
+balanced formula (seed 0)      92.418363             90.227744      84.424062    56.196487             59.151367      58.737411
+accuracy family (seeds 0-2)    91.220697             87.731526      84.915026    72.526651               67.1874      61.817825
+balanced family (seeds 0-2)    88.810421             84.882256      77.796321    43.560719             47.272233      45.385765
+accuracy series (seeds 0-2)    94.947898             91.163558      88.552359    82.380686             77.090944      73.616019
+balanced series (seeds 0-2)    92.362751             88.976972      83.372277    51.672132             55.542298      55.572675
+labels                                 8                     8              8           86                    80             74

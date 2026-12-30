@@ -1,0 +1,12 @@
+PNNL-LIPIDS-POSITIVE: sha256 ok; records 30,582, in set 30,581, ion kept 30,581, precursor peak 8,367
+PNNL-LIPIDS-NEGATIVE: sha256 ok; records 16,142, in set 16,142, ion kept 16,142, precursor peak 8,452
+HCE-CELL-LYSATE-LIPIDS: sha256 ok; records 115, in set 104, ion kept 104, precursor peak 103
+MassBank_NISTformat: sha256 ok; records 139,006, in set 30,633, ion kept 24,431, precursor peak 11,715
+
+GNPS: 842 items, 721 formulas of 866 in the set; |error| median 2.43 ppm, 90 % 14.66, within 5 ppm 69.6 %, within 10 ppm 84.2 %
+  adducts {'M-H': 385, 'M+H': 280, 'M+NH4': 176, 'M+Cl': 1}
+  categories {'Glycerophospholipids': 502, 'Glycerolipids': 191, 'Sphingolipids': 131, 'Fatty Acyls': 13, 'Prenol Lipids': 4, 'Sterol Lipids': 1}
+
+MassBank: 1,809 items, 1,191 formulas of 1,719 in the set; |error| median 1.76 ppm, 90 % 11.15, within 5 ppm 76.5 %, within 10 ppm 88.5 %
+  adducts {'M+H': 829, 'M-H': 785, 'M+Na': 93, 'M+HCOO': 55, 'M+NH4': 24, 'M+CH3COO': 14, 'M+Cl': 5, 'M+K': 4}
+  categories {'Fatty Acyls': 592, 'Polyketides': 484, 'Glycerophospholipids': 224, 'Sterol Lipids': 201, 'Prenol Lipids': 200, 'Sphingolipids': 71, 'Glycerolipids': 33, 'Saccharolipids': 4}

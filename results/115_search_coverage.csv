@@ -1,0 +1,21 @@
+test,search,coverage
+family split,G-train,85.62822719449225
+family split,C-train,62.71331171863534
+family split,G,86.15258375695471
+family split,C,69.80746907897371
+series split,G-train,86.09254292919185
+series split,C-train,68.51859264299723
+series split,G,86.15258375695471
+series split,C,69.80746907897371
+GNPS,G-train,100.0
+GNPS,C-train,100.0
+GNPS,G,100.0
+GNPS,C,100.0
+MassBank,G-train,84.17684700407213
+MassBank,C-train,57.358929610238505
+MassBank,G,84.46771378708551
+MassBank,C,57.358929610238505
+NIST,G-train,100.0
+NIST,C-train,100.0
+NIST,G,100.0
+NIST,C,100.0

@@ -262,7 +262,7 @@ label(85.0, YN - 2.6, "category and class: learnt from lipids only", size=F_S - 
 label(80.4, YN - 5.0, "several models compared; the best one is kept", size=F_S - 1.4, color=MID)
 arrow((64.8, YN + 1.2), (61.8, YN + 1.2), color=C_F, lw=1.1)
 
-step("f", 25.2, YB, "Released tool", "what it returns\nfor a formula", C_F)
+step("f", 25.2, YB, "Released classifier", "what it returns\nfor a formula", C_F)
 box(50.6, YN + 6.2, 9.8, 2.6, ec=C_F, fc="white", lw=0.8, r=0.5)
 label(55.5, YN + 7.5, EX, size=F_S, color=C_F)
 arrow((55.5, YN + 6.0), (55.5, YN + 3.4), color=C_F, lw=0.8, ms=5)
@@ -281,7 +281,7 @@ ax.plot([55.5, 14.4], [YN - 9.6, YN - 9.6], color=C_F, lw=0.9)
 ax.plot([14.4, 14.4], [YN - 9.6, YN - 5.6], color=C_F, lw=0.9)
 arrow((14.4, YN - 5.6), (13.2, YN - 5.6), color=C_F, lw=0.9, ms=5)
 
-step("g", 0.0, YB, "External tests", "data never used\nin training", C_G)
+step("g", 0.0, YB, "Independent data", "data never used\nin training", C_G)
 for x_, icn, h, s_ in ((3.6, "spectrometer", 4.0, "GNPS,\nMassBank"), (10.6, "plasma", 4.8, "NIST"),
                        (17.0, "db_other", 4.4, "HMDB")):
     icon(icn, x_, YN + 4.6, h)                                     # original colours

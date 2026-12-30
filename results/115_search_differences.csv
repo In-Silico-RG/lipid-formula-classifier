@@ -1,0 +1,253 @@
+test,metric,low,high,a,b,a_minus_b,verdict_for_a
+family split,accuracy,25.56986429251722,52.37719855048726,final model,chemical rules,38.14060227621447,wins
+family split,balanced_accuracy,37.037792331401775,54.36606841858985,final model,chemical rules,49.32664020208349,wins
+family split,macro_f1,43.75455299640136,58.3147233676195,final model,chemical rules,53.21307522511258,wins
+family split,accuracy,18.61883569163709,51.97744254031626,final model,search G-train,34.57150862586557,wins
+family split,balanced_accuracy,33.43135497525462,49.604425044394354,final model,search G-train,42.998287747956105,wins
+family split,macro_f1,35.72295302716733,53.81561002739483,final model,search G-train,44.61099129942277,wins
+family split,accuracy,7.188592205024027,35.33460725638628,final model,G-train then model,20.85618220389864,wins
+family split,balanced_accuracy,11.222051008655507,28.12005206583512,final model,G-train then model,21.525038070087717,wins
+family split,macro_f1,12.996970132036235,30.5402519835238,final model,G-train then model,21.41914964710564,wins
+family split,accuracy,15.805148076672358,48.68065085667639,final model,G-train then rules,31.416696687080524,wins
+family split,balanced_accuracy,30.144600134840463,47.10618984422764,final model,G-train then rules,40.58814253890375,wins
+family split,macro_f1,36.35684693261497,53.981026307895405,final model,G-train then rules,45.12264641946775,wins
+family split,accuracy,0.436875856536642,12.527640771709544,final model,G-train (ties model) then model,6.064123604050735,wins
+family split,balanced_accuracy,5.4265888800393425,10.722810511644429,final model,G-train (ties model) then model,8.166817227029412,wins
+family split,macro_f1,4.545819882007765,13.939358970562592,final model,G-train (ties model) then model,8.148750600952866,wins
+family split,accuracy,27.4765785816838,61.71967618997609,final model,search C-train,44.484916409825324,wins
+family split,balanced_accuracy,45.67172207323877,58.04671386902059,final model,search C-train,52.58957288986047,wins
+family split,macro_f1,44.560182251618,60.44560494753159,final model,search C-train,51.52581344841847,wins
+family split,accuracy,0.03266089277199358,18.943584510314103,final model,C-train then model,9.29031741584275,wins
+family split,balanced_accuracy,0.5548185888954364,13.905100538880035,final model,C-train then model,8.331430185986349,wins
+family split,macro_f1,1.4809213881981087,16.314045549843797,final model,C-train then model,8.251931153727881,wins
+family split,accuracy,14.499692689910017,44.163513593090215,final model,C-train then rules,28.860958785307318,wins
+family split,balanced_accuracy,30.243537832888112,44.08014111253555,final model,C-train then rules,38.593070279188055,wins
+family split,macro_f1,37.10842305464014,52.71857617949551,final model,C-train then rules,44.40283524759783,wins
+family split,accuracy,-3.7181314800982532,2.380986868160976,final model,C-train (ties model) then model,-0.5290264046218311,not distinguished
+family split,balanced_accuracy,-1.217115588702684,2.4251189926376773,final model,C-train (ties model) then model,0.6486974184136187,not distinguished
+family split,macro_f1,-2.4694496961768015,3.8684031397378216,final model,C-train (ties model) then model,0.04322135083616274,not distinguished
+family split,accuracy,18.130805886665314,51.68129529715108,final model,search G,34.093850484996445,wins
+family split,balanced_accuracy,32.86248076875642,49.51222295130979,final model,search G,42.64679904609384,wins
+family split,macro_f1,35.30467119007969,53.76320622837331,final model,search G,44.30317595645406,wins
+family split,accuracy,7.191635435391691,35.323386318948714,final model,G then model,20.873527331919007,wins
+family split,balanced_accuracy,11.205083795967015,28.16113693796609,final model,G then model,21.508882548130728,wins
+family split,macro_f1,12.948958029450546,30.561896957002276,final model,G then model,21.381146801628006,wins
+family split,accuracy,15.80100168160993,48.69024096370589,final model,G then rules,31.4200322886229,wins
+family split,balanced_accuracy,30.07066781180019,47.121772266418404,final model,G then rules,40.55494388257561,wins
+family split,macro_f1,36.281679925667866,53.94062401009024,final model,G then rules,45.055520165829556,wins
+family split,accuracy,0.39699371327927757,12.465635256875458,final model,G (ties model) then model,6.02142790430824,wins
+family split,balanced_accuracy,5.396078116000239,10.695433931354778,final model,G (ties model) then model,8.117329692305375,wins
+family split,macro_f1,4.496677368581131,13.85935518863533,final model,G (ties model) then model,8.072948168282892,wins
+family split,accuracy,21.113899467781437,53.51668845120346,final model,search C,37.4321205086125,wins
+family split,balanced_accuracy,36.55366673834755,48.693821795512214,final model,search C,43.73649944271992,wins
+family split,macro_f1,37.528980251733614,53.113063091100976,final model,search C,44.59215042254133,wins
+family split,accuracy,0.026694770875319327,18.94171959309558,final model,C then model,9.300991340778381,wins
+family split,balanced_accuracy,0.43174520303600095,13.91407518209833,final model,C then model,8.363338904108545,wins
+family split,macro_f1,1.4931895996106104,16.327766639332957,final model,C then model,8.276645762600083,wins
+family split,accuracy,14.549527859516695,44.18979371395513,final model,C then rules,28.884307996104,wins
+family split,balanced_accuracy,30.284370356187928,44.12549925516232,final model,C then rules,38.628004825308984,wins
+family split,macro_f1,37.155201920235385,52.75138398256976,final model,C then rules,44.42994504310162,wins
+family split,accuracy,-3.7280819302516006,2.3587885166301077,final model,C (ties model) then model,-0.539700329557462,not distinguished
+family split,balanced_accuracy,-1.4739734139571248,2.429989157641185,final model,C (ties model) then model,0.6480619985486697,not distinguished
+family split,macro_f1,-2.479214856011244,3.7564841576547385,final model,C (ties model) then model,0.038566379540085904,not distinguished
+family split,accuracy,9.33892774111354,20.617165249530004,G-train then model,search G-train,13.715326421966928,wins
+family split,balanced_accuracy,15.095264581185853,25.283515641858223,G-train then model,search G-train,21.473249677868388,wins
+family split,macro_f1,17.954892320431032,25.676307074466212,G-train then model,search G-train,23.19184165231713,wins
+family split,accuracy,24.932999410324935,48.5353670188359,C-train then model,search C-train,35.194598993982574,wins
+family split,balanced_accuracy,39.29886246869442,51.02732368216379,C-train then model,search C-train,44.25814270387412,wins
+family split,macro_f1,39.202985356517516,48.00755248378573,C-train then model,search C-train,43.27388229469059,wins
+family split,accuracy,8.752367983243806,20.18511300283286,G then model,search G,13.220323153077437,wins
+family split,balanced_accuracy,14.693030044723084,25.010844985827156,G then model,search G,21.13791649796311,wins
+family split,macro_f1,17.708087862659006,25.57626006400493,G then model,search G,22.922029154826056,wins
+family split,accuracy,19.188974913881946,39.168160590596955,C then model,search C,28.131129167834118,wins
+family split,balanced_accuracy,30.977240931830387,41.26671807258867,C then model,search C,35.37316053861137,wins
+family split,macro_f1,32.258613829987084,40.526240701066165,C then model,search C,36.31550465994125,wins
+series split,accuracy,27.637808655338056,58.27362417251001,final model,chemical rules,41.86780343967231,wins
+series split,balanced_accuracy,42.09513979616545,57.66283165093679,final model,chemical rules,52.87897003334468,wins
+series split,macro_f1,48.72486811458352,63.89991388789168,final model,chemical rules,57.606043883879146,wins
+series split,accuracy,23.32402610393551,53.792655593028506,final model,search G-train,37.82572149061361,wins
+series split,balanced_accuracy,38.08040132615212,52.614370600644904,final model,search G-train,46.20806847150079,wins
+series split,macro_f1,41.383349662837006,58.11343052682194,final model,search G-train,48.69025105487941,wins
+series split,accuracy,12.458253415381975,37.64103654788513,final model,G-train then model,24.375241831111822,wins
+series split,balanced_accuracy,16.10829528217712,31.135938693535753,final model,G-train then model,24.876440423658977,wins
+series split,macro_f1,18.444160992641223,34.39834008861157,final model,G-train then model,25.518939346629665,wins
+series split,accuracy,21.07533987403576,50.746495310115925,final model,G-train then rules,35.12188288035863,wins
+series split,balanced_accuracy,35.44777125486226,50.167499909961414,final model,G-train then rules,44.09516901271049,wins
+series split,macro_f1,42.032398904992576,58.16756873524294,final model,G-train then rules,49.44522255269684,wins
+series split,accuracy,5.134991090040532,13.750233897612732,final model,G-train (ties model) then model,8.867363140268708,wins
+series split,balanced_accuracy,8.157670604899877,13.281629850711084,final model,G-train (ties model) then model,10.72927796961136,wins
+series split,macro_f1,8.939153097663946,17.600102316466522,final model,G-train (ties model) then model,11.702382073154283,wins
+series split,accuracy,28.14932625155023,57.41405585391466,final model,search C-train,42.4481981080468,wins
+series split,balanced_accuracy,42.894941661258045,54.3736007942461,final model,search C-train,49.02711474148273,wins
+series split,macro_f1,44.2615167440318,58.56221169521529,final model,search C-train,49.97599145218544,wins
+series split,accuracy,4.392828517049896,21.032674986951108,final model,C-train then model,12.377083083163214,wins
+series split,balanced_accuracy,4.558469653424392,16.6129892482067,final model,C-train then model,11.320217227918292,wins
+series split,macro_f1,6.318470757785755,19.74243508685865,final model,C-train then model,11.800069689909321,wins
+series split,accuracy,19.96918333229969,46.3960904559049,final model,C-train then rules,32.611509159561834,wins
+series split,balanced_accuracy,35.1990743947888,47.43697478722846,final model,C-train then rules,42.180334656570174,wins
+series split,macro_f1,42.83139413165685,57.042560996079494,final model,C-train then rules,48.82291370186818,wins
+series split,accuracy,1.4304213322893233,3.7477751568439044,final model,C-train (ties model) then model,2.3922934261964883,wins
+series split,balanced_accuracy,2.0198031734138526,4.920707503239894,final model,C-train (ties model) then model,3.376204347833877,wins
+series split,macro_f1,2.5580866946907355,7.487175657712206,final model,C-train (ties model) then model,3.476182304568809,wins
+series split,accuracy,23.29436892604323,53.78125644929316,final model,search G,37.82105164845428,wins
+series split,balanced_accuracy,38.07302487475558,52.62147225878983,final model,search G,46.19912887735503,wins
+series split,macro_f1,41.379503237393834,58.16781244495551,final model,search G,48.696144615220625,wins
+series split,accuracy,12.506437694273338,37.70342788915663,final model,G then model,24.425942974556023,wins
+series split,balanced_accuracy,16.142508444617874,31.163243350434175,final model,G then model,24.90551453577271,wins
+series split,macro_f1,18.493652509588053,34.45434871312192,final model,G then model,25.55262226032842,wins
+series split,accuracy,21.0939370465136,50.79045314337067,final model,G then rules,35.147233452080734,wins
+series split,balanced_accuracy,35.45997450209174,50.16568241398105,final model,G then rules,44.1072737138368,wins
+series split,macro_f1,42.03827410777659,58.168215030090174,final model,G then rules,49.44848882459612,wins
+series split,accuracy,5.136395639377985,13.717633272663134,final model,G (ties model) then model,8.863360418417841,wins
+series split,balanced_accuracy,8.154213939931093,13.281272542776371,final model,G (ties model) then model,10.726682359179108,wins
+series split,macro_f1,8.949986425652597,17.56561439346933,final model,G (ties model) then model,11.698273301392177,wins
+series split,accuracy,27.135657326264496,55.93344277442956,final model,search C,41.159321672070334,wins
+series split,balanced_accuracy,41.20468713458136,52.55621774089762,final model,search C,47.28882927398111,wins
+series split,macro_f1,43.315612697952524,57.490389535395806,final model,search C,48.98511908130789,wins
+series split,accuracy,4.392828517049896,21.032674986951108,final model,C then model,12.377083083163214,wins
+series split,balanced_accuracy,4.558469653424392,16.6129892482067,final model,C then model,11.320217227918292,wins
+series split,macro_f1,6.318470757785755,19.74243508685865,final model,C then model,11.800069689909321,wins
+series split,accuracy,19.96918333229969,46.3960904559049,final model,C then rules,32.611509159561834,wins
+series split,balanced_accuracy,35.1990743947888,47.43697478722846,final model,C then rules,42.180334656570174,wins
+series split,macro_f1,42.83139413165685,57.042560996079494,final model,C then rules,48.82291370186818,wins
+series split,accuracy,1.4304213322893233,3.7477751568439044,final model,C (ties model) then model,2.3922934261964883,wins
+series split,balanced_accuracy,2.0198031734138526,4.920707503239894,final model,C (ties model) then model,3.376204347833877,wins
+series split,macro_f1,2.5580866946907355,7.487175657712206,final model,C (ties model) then model,3.476182304568809,wins
+series split,accuracy,8.9379603952739,20.513400861900188,G-train then model,search G-train,13.450479659501788,wins
+series split,balanced_accuracy,14.885602284203435,25.311857591458615,G-train then model,search G-train,21.33162804784181,wins
+series split,macro_f1,18.009472286532496,25.898271835091368,G-train then model,search G-train,23.171311708249746,wins
+series split,accuracy,20.732039817384017,41.82131242023046,C-train then model,search C-train,30.07111502488359,wins
+series split,balanced_accuracy,33.316437798967165,44.33521889393297,C-train then model,search C-train,37.706897513564435,wins
+series split,macro_f1,34.539055337912856,42.881714794723536,C-train then model,search C-train,38.17592176227612,wins
+series split,accuracy,8.818471713099992,20.423777410642295,G then model,search G,13.395108673898257,wins
+series split,balanced_accuracy,14.840087577216552,25.270430080040722,G then model,search G,21.29361434158232,wins
+series split,macro_f1,17.984849992544188,25.87531135901466,G then model,search G,23.143522354892205,wins
+series split,accuracy,19.684116917812826,40.13319639134414,C then model,search C,28.78223858890712,wins
+series split,balanced_accuracy,31.620556773524875,42.63002983041597,C then model,search C,35.968612046062816,wins
+series split,macro_f1,33.56818345152807,41.83164253008356,C then model,search C,37.18504939139857,wins
+GNPS,accuracy,5.201111089266319,45.295402535223154,final model,chemical rules,24.441878367975377,wins
+GNPS,balanced_accuracy,8.089145046515581,46.30233778090001,final model,chemical rules,29.22062108540797,wins
+GNPS,accuracy,-6.061620670995659,0.35874454380922355,final model,search G-train,-2.347959969207068,not distinguished
+GNPS,balanced_accuracy,-8.819293731035929,-0.2389725829725938,final model,search G-train,-2.718690916995513,loses
+GNPS,accuracy,-6.061620670995659,0.35874454380922355,final model,G-train then model,-2.347959969207068,not distinguished
+GNPS,balanced_accuracy,-8.819293731035929,-0.2389725829725938,final model,G-train then model,-2.718690916995513,loses
+GNPS,accuracy,-6.061620670995659,0.35874454380922355,final model,G-train then rules,-2.347959969207068,not distinguished
+GNPS,balanced_accuracy,-8.819293731035929,-0.2389725829725938,final model,G-train then rules,-2.718690916995513,loses
+GNPS,accuracy,-5.607120878677456,0.19910568203005582,final model,G-train (ties model) then model,-2.2324865280985193,not distinguished
+GNPS,balanced_accuracy,-7.48220849045477,-0.3564494329955096,final model,G-train (ties model) then model,-2.5083859748293804,loses
+GNPS,accuracy,-9.541366198013101,-0.26621118012422473,final model,search C-train,-3.9645881447267044,loses
+GNPS,balanced_accuracy,-15.128461974742859,-1.440006570809035,final model,search C-train,-4.401130454324644,loses
+GNPS,accuracy,-9.541366198013101,-0.26621118012422473,final model,C-train then model,-3.9645881447267044,loses
+GNPS,balanced_accuracy,-15.128461974742859,-1.440006570809035,final model,C-train then model,-4.401130454324644,loses
+GNPS,accuracy,-9.541366198013101,-0.26621118012422473,final model,C-train then rules,-3.9645881447267044,loses
+GNPS,balanced_accuracy,-15.128461974742859,-1.440006570809035,final model,C-train then rules,-4.401130454324644,loses
+GNPS,accuracy,-6.23348577235773,0.0,final model,C-train (ties model) then model,-2.4634334103156164,not distinguished
+GNPS,balanced_accuracy,-8.484691505088298,-0.6096380134895422,final model,C-train (ties model) then model,-2.718690916995513,loses
+GNPS,accuracy,-6.061620670995659,0.35874454380922355,final model,search G,-2.347959969207068,not distinguished
+GNPS,balanced_accuracy,-8.819293731035929,-0.2389725829725938,final model,search G,-2.718690916995513,loses
+GNPS,accuracy,-6.061620670995659,0.35874454380922355,final model,G then model,-2.347959969207068,not distinguished
+GNPS,balanced_accuracy,-8.819293731035929,-0.2389725829725938,final model,G then model,-2.718690916995513,loses
+GNPS,accuracy,-6.061620670995659,0.35874454380922355,final model,G then rules,-2.347959969207068,not distinguished
+GNPS,balanced_accuracy,-8.819293731035929,-0.2389725829725938,final model,G then rules,-2.718690916995513,loses
+GNPS,accuracy,-5.607120878677456,0.19910568203005582,final model,G (ties model) then model,-2.2324865280985193,not distinguished
+GNPS,balanced_accuracy,-7.48220849045477,-0.3564494329955096,final model,G (ties model) then model,-2.5083859748293804,loses
+GNPS,accuracy,-9.541366198013101,-0.26621118012422473,final model,search C,-3.9645881447267044,loses
+GNPS,balanced_accuracy,-15.128461974742859,-1.440006570809035,final model,search C,-4.401130454324644,loses
+GNPS,accuracy,-9.541366198013101,-0.26621118012422473,final model,C then model,-3.9645881447267044,loses
+GNPS,balanced_accuracy,-15.128461974742859,-1.440006570809035,final model,C then model,-4.401130454324644,loses
+GNPS,accuracy,-9.541366198013101,-0.26621118012422473,final model,C then rules,-3.9645881447267044,loses
+GNPS,balanced_accuracy,-15.128461974742859,-1.440006570809035,final model,C then rules,-4.401130454324644,loses
+GNPS,accuracy,-6.23348577235773,0.0,final model,C (ties model) then model,-2.4634334103156164,not distinguished
+GNPS,balanced_accuracy,-8.484691505088298,-0.6096380134895422,final model,C (ties model) then model,-2.718690916995513,loses
+GNPS,accuracy,0.0,0.0,G-train then model,search G-train,0.0,not distinguished
+GNPS,balanced_accuracy,0.0,0.0,G-train then model,search G-train,0.0,not distinguished
+GNPS,accuracy,0.0,0.0,C-train then model,search C-train,0.0,not distinguished
+GNPS,balanced_accuracy,0.0,0.0,C-train then model,search C-train,0.0,not distinguished
+GNPS,accuracy,0.0,0.0,G then model,search G,0.0,not distinguished
+GNPS,balanced_accuracy,0.0,0.0,G then model,search G,0.0,not distinguished
+GNPS,accuracy,0.0,0.0,C then model,search C,0.0,not distinguished
+GNPS,balanced_accuracy,0.0,0.0,C then model,search C,0.0,not distinguished
+MassBank,accuracy,35.32544616569539,55.23359245849729,final model,chemical rules,44.328097731239104,wins
+MassBank,balanced_accuracy,32.88275208128493,51.063467260630865,final model,chemical rules,42.79493454814836,wins
+MassBank,accuracy,34.422276155913195,52.97637822116098,final model,search G-train,43.63001745200699,wins
+MassBank,balanced_accuracy,22.06351353453071,35.156054958338295,final model,search G-train,30.02081668235305,wins
+MassBank,accuracy,21.747178298424256,37.21879471673447,final model,G-train then model,29.241807252278463,wins
+MassBank,balanced_accuracy,11.945912413175005,25.38852950999246,final model,G-train then model,20.10984379952506,wins
+MassBank,accuracy,31.74636336891799,50.721108026833214,final model,G-train then rules,41.1867364746946,wins
+MassBank,balanced_accuracy,20.47939817070265,34.08443341329397,final model,G-train then rules,28.755162285819345,wins
+MassBank,accuracy,8.817899127932874,16.22903258829747,final model,G-train (ties model) then model,12.080667054489055,wins
+MassBank,balanced_accuracy,7.975540440493946,12.019879844212046,final model,G-train (ties model) then model,10.000012082670196,wins
+MassBank,accuracy,39.43117101423663,56.74424049892165,final model,search C-train,48.16753926701571,wins
+MassBank,balanced_accuracy,27.779729588461244,38.33803311485697,final model,search C-train,32.95106534581151,wins
+MassBank,accuracy,6.088157056476408,14.840873009176821,final model,C-train then model,10.413030831879013,wins
+MassBank,balanced_accuracy,1.4789483993921042,9.425486382284719,final model,C-train then model,5.939001600022365,wins
+MassBank,accuracy,31.282462735574637,48.23878457756258,final model,C-train then rules,39.55788248981967,wins
+MassBank,balanced_accuracy,22.54754851222448,34.42026299053853,final model,C-train then rules,28.494429756232755,wins
+MassBank,accuracy,2.6427035181746246,5.757649308620175,final model,C-train (ties model) then model,4.052743843319774,wins
+MassBank,balanced_accuracy,1.178483238914474,4.7302031993918785,final model,C-train (ties model) then model,2.763509209229099,wins
+MassBank,accuracy,34.251261945762614,52.74426390567451,final model,search G,43.51367073880164,wins
+MassBank,balanced_accuracy,21.946748984590663,35.11560868752525,final model,search G,29.875784050010772,wins
+MassBank,accuracy,21.77347176797255,37.319261756702566,final model,G then model,29.358153965483815,wins
+MassBank,balanced_accuracy,11.970663534514982,25.431092572581495,final model,G then model,20.117178902635295,wins
+MassBank,accuracy,31.570172311283063,50.65114063205665,final model,G then rules,41.070389761489245,wins
+MassBank,balanced_accuracy,20.410402956966397,34.076705896555595,final model,G then rules,28.610129653477067,wins
+MassBank,accuracy,8.918533424520069,16.347266217727917,final model,G (ties model) then model,12.1970137676944,wins
+MassBank,balanced_accuracy,8.016291316638924,12.030147784473915,final model,G (ties model) then model,10.007347185780432,wins
+MassBank,accuracy,39.43117101423663,56.74424049892165,final model,search C,48.16753926701571,wins
+MassBank,balanced_accuracy,27.779729588461244,38.33803311485697,final model,search C,32.95106534581151,wins
+MassBank,accuracy,6.088157056476408,14.840873009176821,final model,C then model,10.413030831879013,wins
+MassBank,balanced_accuracy,1.4789483993921042,9.425486382284719,final model,C then model,5.939001600022365,wins
+MassBank,accuracy,31.282462735574637,48.23878457756258,final model,C then rules,39.55788248981967,wins
+MassBank,balanced_accuracy,22.54754851222448,34.42026299053853,final model,C then rules,28.494429756232755,wins
+MassBank,accuracy,2.6427035181746246,5.757649308620175,final model,C (ties model) then model,4.052743843319774,wins
+MassBank,balanced_accuracy,1.178483238914474,4.7302031993918785,final model,C (ties model) then model,2.763509209229099,wins
+MassBank,accuracy,11.149655234984584,18.223270652122647,G-train then model,search G-train,14.388210199728526,wins
+MassBank,balanced_accuracy,8.53863716527665,11.57124446708012,G-train then model,search G-train,9.910972882827991,wins
+MassBank,accuracy,30.88696958151952,45.44616777517273,C-train then model,search C-train,37.7545084351367,wins
+MassBank,balanced_accuracy,23.880265750267416,31.715259121915874,C-train then model,search C-train,27.012063745789142,wins
+MassBank,accuracy,10.901645123984343,17.876352709042663,G then model,search G,14.155516773317828,wins
+MassBank,balanced_accuracy,8.391061276560254,11.419298860560083,G then model,search G,9.758605147375476,wins
+MassBank,accuracy,30.88696958151952,45.44616777517273,C then model,search C,37.7545084351367,wins
+MassBank,balanced_accuracy,23.880265750267416,31.715259121915874,C then model,search C,27.012063745789142,wins
+NIST,accuracy,6.8129326047358925,63.62721717351436,final model,chemical rules,36.57548125633232,wins
+NIST,balanced_accuracy,20.81944444444444,64.76687369173932,final model,chemical rules,53.3201772607672,wins
+NIST,accuracy,-0.06225257975021952,7.3236092265942805,final model,search G-train,2.228976697061796,not distinguished
+NIST,balanced_accuracy,-1.5879416282642034,15.74305555555555,final model,search G-train,2.011494252873561,not distinguished
+NIST,accuracy,-0.06225257975021952,7.3236092265942805,final model,G-train then model,2.228976697061796,not distinguished
+NIST,balanced_accuracy,-1.5879416282642034,15.74305555555555,final model,G-train then model,2.011494252873561,not distinguished
+NIST,accuracy,-0.06225257975021952,7.3236092265942805,final model,G-train then rules,2.228976697061796,not distinguished
+NIST,balanced_accuracy,-1.5879416282642034,15.74305555555555,final model,G-train then rules,2.011494252873561,not distinguished
+NIST,accuracy,-1.1111111111111005,0.0,final model,G-train (ties model) then model,-0.30395136778116694,not distinguished
+NIST,balanced_accuracy,-1.3605442176870786,0.0,final model,G-train (ties model) then model,-0.8620689655172242,not distinguished
+NIST,accuracy,-1.174925276762377,7.083333333333329,final model,search C-train,1.621073961499505,not distinguished
+NIST,balanced_accuracy,-7.781746031746025,9.528769841269822,final model,search C-train,-0.5747126436781542,not distinguished
+NIST,accuracy,-1.174925276762377,7.083333333333329,final model,C-train then model,1.621073961499505,not distinguished
+NIST,balanced_accuracy,-7.781746031746025,9.528769841269822,final model,C-train then model,-0.5747126436781542,not distinguished
+NIST,accuracy,-1.174925276762377,7.083333333333329,final model,C-train then rules,1.621073961499505,not distinguished
+NIST,balanced_accuracy,-7.781746031746025,9.528769841269822,final model,C-train then rules,-0.5747126436781542,not distinguished
+NIST,accuracy,-1.1111111111111005,0.0,final model,C-train (ties model) then model,-0.30395136778116694,not distinguished
+NIST,balanced_accuracy,-1.3605442176870786,0.0,final model,C-train (ties model) then model,-0.8620689655172242,not distinguished
+NIST,accuracy,-0.06225257975021952,7.3236092265942805,final model,search G,2.228976697061796,not distinguished
+NIST,balanced_accuracy,-1.5879416282642034,15.74305555555555,final model,search G,2.011494252873561,not distinguished
+NIST,accuracy,-0.06225257975021952,7.3236092265942805,final model,G then model,2.228976697061796,not distinguished
+NIST,balanced_accuracy,-1.5879416282642034,15.74305555555555,final model,G then model,2.011494252873561,not distinguished
+NIST,accuracy,-0.06225257975021952,7.3236092265942805,final model,G then rules,2.228976697061796,not distinguished
+NIST,balanced_accuracy,-1.5879416282642034,15.74305555555555,final model,G then rules,2.011494252873561,not distinguished
+NIST,accuracy,-1.1111111111111005,0.0,final model,G (ties model) then model,-0.30395136778116694,not distinguished
+NIST,balanced_accuracy,-1.3605442176870786,0.0,final model,G (ties model) then model,-0.8620689655172242,not distinguished
+NIST,accuracy,-1.174925276762377,7.083333333333329,final model,search C,1.621073961499505,not distinguished
+NIST,balanced_accuracy,-7.781746031746025,9.528769841269822,final model,search C,-0.5747126436781542,not distinguished
+NIST,accuracy,-1.174925276762377,7.083333333333329,final model,C then model,1.621073961499505,not distinguished
+NIST,balanced_accuracy,-7.781746031746025,9.528769841269822,final model,C then model,-0.5747126436781542,not distinguished
+NIST,accuracy,-1.174925276762377,7.083333333333329,final model,C then rules,1.621073961499505,not distinguished
+NIST,balanced_accuracy,-7.781746031746025,9.528769841269822,final model,C then rules,-0.5747126436781542,not distinguished
+NIST,accuracy,-1.1111111111111005,0.0,final model,C (ties model) then model,-0.30395136778116694,not distinguished
+NIST,balanced_accuracy,-1.3605442176870786,0.0,final model,C (ties model) then model,-0.8620689655172242,not distinguished
+NIST,accuracy,0.0,0.0,G-train then model,search G-train,0.0,not distinguished
+NIST,balanced_accuracy,0.0,0.0,G-train then model,search G-train,0.0,not distinguished
+NIST,accuracy,0.0,0.0,C-train then model,search C-train,0.0,not distinguished
+NIST,balanced_accuracy,0.0,0.0,C-train then model,search C-train,0.0,not distinguished
+NIST,accuracy,0.0,0.0,G then model,search G,0.0,not distinguished
+NIST,balanced_accuracy,0.0,0.0,G then model,search G,0.0,not distinguished
+NIST,accuracy,0.0,0.0,C then model,search C,0.0,not distinguished
+NIST,balanced_accuracy,0.0,0.0,C then model,search C,0.0,not distinguished

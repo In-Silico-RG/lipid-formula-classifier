@@ -1,0 +1,335 @@
+116 — FROM A MEASURED m/z (docs/10_followup_analyses_plan.md). POST HOC.
+
+######## GNPS: 842 items, 721 formulas; 11,387 entries withheld; categories {'Glycerophospholipids': 502, 'Glycerolipids': 191, 'Sphingolipids': 131, 'Fatty Acyls': 13, 'Prenol Lipids': 4, 'Sterol Lipids': 1}
+226,967 candidate formulas
+formula known: classifier accuracy 97.03 %
+formula known: rules accuracy 78.62 %
+formula known: kNN-5 accuracy 88.48 %
+
+=== GNPS | adduct unknown, 10 ppm
+    space  with_candidates  true_formula_among  true_category_among  median_compositions
+G nearest            99.41               10.69                34.92                 1.00
+ G pooled            99.41               84.56                95.84                11.00
+C nearest            99.05               23.63                52.49                 1.00
+ C pooled            99.05               84.56                93.35                 5.00
+all valid           100.00               84.56                  NaN               157.00
+                                            method  accuracy  acc_low  acc_high  balanced_accuracy  bal_low  bal_high
+                                  classifier alone     16.51     4.17     36.45              31.50    24.68     33.56
+                                       rules alone     66.98    41.01     86.67              48.77    35.01     59.85
+                                       kNN-5 alone      8.79     1.46     22.03              14.58     2.20     25.82
+                                  search G nearest     31.83    20.68     43.47              39.46    24.03     46.59
+                  search G nearest then classifier     32.07    20.76     43.69              39.46    24.03     46.59
+                       search G nearest then rules     31.83    20.68     43.47              39.46    24.03     46.59
+                       search G nearest then kNN-5     32.07    20.76     43.69              39.46    24.03     46.59
+search G nearest (ties classifier) then classifier     24.94    17.47     35.86              29.78    18.48     38.72
+          search G nearest (ties rules) then rules     24.47    16.33     35.18              28.96    18.09     36.88
+          search G nearest (ties kNN-5) then kNN-5     25.30    17.69     35.48              29.42    17.05     36.70
+                                   search G pooled     73.28    53.38     87.86              59.62    43.13     68.44
+                   search G pooled then classifier     73.52    53.56     88.06              59.62    43.13     68.44
+                        search G pooled then rules     73.28    53.38     87.86              59.62    43.13     68.44
+                        search G pooled then kNN-5     73.52    53.56     88.06              59.62    43.13     68.44
+ search G pooled (ties classifier) then classifier     45.49    29.61     61.44              44.11    33.65     52.47
+           search G pooled (ties rules) then rules     21.38     9.43     39.16              31.17    24.67     39.36
+           search G pooled (ties kNN-5) then kNN-5     44.77    27.42     59.76              41.26    28.29     50.30
+                                  search C nearest     50.59    38.72     63.00              47.98    35.18     61.41
+                  search C nearest then classifier     50.95    38.96     63.48              48.24    35.59     61.62
+                       search C nearest then rules     50.83    38.88     63.53              48.49    36.45     61.87
+                       search C nearest then kNN-5     50.95    38.96     63.48              48.24    35.59     61.62
+search C nearest (ties classifier) then classifier     49.05    37.97     62.13              46.65    34.77     55.39
+          search C nearest (ties rules) then rules     49.64    37.43     62.11              46.72    35.08     55.20
+          search C nearest (ties kNN-5) then kNN-5     49.52    37.44     62.15              45.73    33.05     54.35
+                                   search C pooled     78.03    62.59     88.96              68.37    50.97     75.85
+                   search C pooled then classifier     78.38    62.87     89.41              68.62    52.29     75.97
+                        search C pooled then rules     78.27    62.90     89.28              68.88    53.83     76.18
+                        search C pooled then kNN-5     78.38    62.87     89.41              68.62    52.29     75.97
+ search C pooled (ties classifier) then classifier     63.90    46.33     78.43              54.89    43.58     61.22
+           search C pooled (ties rules) then rules     57.36    37.50     73.90              49.46    36.77     58.39
+           search C pooled (ties kNN-5) then kNN-5     59.62    40.56     75.78              50.29    37.63     58.32
+
+=== GNPS | adduct unknown, 5 ppm
+    space  with_candidates  true_formula_among  true_category_among  median_compositions
+G nearest            94.54                9.62                31.47                 1.00
+ G pooled            94.54               69.71                84.92                 7.00
+C nearest            89.79               20.55                48.34                 1.00
+ C pooled            89.79               69.71                78.74                 3.00
+all valid            99.88               69.71                  NaN                77.00
+                                            method  accuracy  acc_low  acc_high  balanced_accuracy  bal_low  bal_high
+                                  classifier alone     16.15     4.21     35.55              30.80    24.84     33.28
+                                       rules alone     63.06    37.82     81.94              45.77    33.78     55.28
+                                       kNN-5 alone      8.67     1.69     21.20              14.84     4.35     24.86
+                                  search G nearest     28.38    19.01     37.52              34.28    21.20     40.92
+                  search G nearest then classifier     29.81    20.03     39.71              36.32    22.41     43.50
+                       search G nearest then rules     29.10    20.18     38.08              35.25    22.41     42.11
+                       search G nearest then kNN-5     29.57    19.98     39.24              35.81    21.86     42.72
+search G nearest (ties classifier) then classifier     24.70    17.25     35.57              29.61    18.43     38.63
+          search G nearest (ties rules) then rules     23.75    16.48     32.89              27.71    18.43     35.91
+          search G nearest (ties kNN-5) then kNN-5     24.70    17.37     34.48              28.56    16.72     35.94
+                                   search G pooled     70.55    55.24     82.00              60.12    44.50     66.16
+                   search G pooled then classifier     71.97    57.03     83.68              62.16    46.66     68.69
+                        search G pooled then rules     71.26    55.80     82.86              61.09    47.01     67.05
+                        search G pooled then kNN-5     71.73    56.67     83.49              61.65    45.42     68.16
+ search G pooled (ties classifier) then classifier     56.65    41.30     70.10              51.58    39.61     59.19
+           search G pooled (ties rules) then rules     27.55    16.06     44.48              33.81    26.87     44.04
+           search G pooled (ties kNN-5) then kNN-5     48.22    31.62     61.98              42.29    28.35     50.78
+                                  search C nearest     46.79    35.54     57.94              43.90    33.03     56.16
+                  search C nearest then classifier     48.81    37.21     60.93              47.20    35.11     59.55
+                       search C nearest then rules     50.24    38.66     61.94              46.57    36.22     59.32
+                       search C nearest then kNN-5     47.98    36.55     59.81              45.42    33.30     58.15
+search C nearest (ties classifier) then classifier     46.91    36.01     59.50              45.49    34.18     53.27
+          search C nearest (ties rules) then rules     49.05    37.30     60.65              44.80    34.94     52.33
+          search C nearest (ties kNN-5) then kNN-5     46.56    34.48     58.47              42.98    31.01     50.84
+                                   search C pooled     70.67    56.03     81.78              62.20    47.67     70.46
+                   search C pooled then classifier     72.68    58.04     83.92              65.51    50.31     73.51
+                        search C pooled then rules     74.11    58.75     85.67              64.88    53.03     73.12
+                        search C pooled then kNN-5     71.85    57.03     83.09              63.73    48.69     72.18
+ search C pooled (ties classifier) then classifier     65.68    48.96     78.33              57.60    45.79     62.56
+           search C pooled (ties rules) then rules     60.10    40.57     75.28              50.00    39.89     56.30
+           search C pooled (ties kNN-5) then kNN-5     59.98    40.55     75.49              49.37    37.41     56.59
+
+=== GNPS | adduct known, 10 ppm
+    space  with_candidates  true_formula_among  true_category_among  median_compositions
+G nearest            99.17               54.75                61.40                 1.00
+ G pooled            99.17               84.20                93.11                 3.00
+C nearest            98.10               75.18                80.17                 1.00
+ C pooled            98.10               84.20                90.62                 1.00
+all valid           100.00               84.20                  NaN                45.00
+                                            method  accuracy  acc_low  acc_high  balanced_accuracy  bal_low  bal_high
+                                  classifier alone     18.88     6.22     39.69              34.33    33.54     36.18
+                                       rules alone     65.68    39.46     85.56              45.91    34.25     57.68
+                                       kNN-5 alone     11.40     3.18     25.80              17.17     3.21     31.01
+                                  search G nearest     58.19    47.58     65.51              59.96    38.77     69.55
+                  search G nearest then classifier     58.79    48.04     66.44              60.72    39.96     70.34
+                       search G nearest then rules     58.43    47.76     65.86              60.47    39.96     69.98
+                       search G nearest then kNN-5     58.55    47.86     66.03              60.22    38.89     69.74
+search G nearest (ties classifier) then classifier     58.55    48.81     66.26              60.25    42.49     69.21
+          search G nearest (ties rules) then rules     52.14    39.55     63.44              51.27    36.51     62.32
+          search G nearest (ties kNN-5) then kNN-5     53.92    43.40     62.61              52.97    35.31     61.47
+                                   search G pooled     77.43    64.32     87.35              67.79    50.82     74.83
+                   search G pooled then classifier     78.03    64.88     88.06              68.56    52.13     75.91
+                        search G pooled then rules     77.67    64.53     87.69              68.30    52.13     75.45
+                        search G pooled then kNN-5     77.79    64.73     87.66              68.05    51.47     75.03
+ search G pooled (ties classifier) then classifier     68.17    59.85     75.60              68.91    52.93     77.75
+           search G pooled (ties rules) then rules     30.88    18.05     50.92              41.62    30.12     57.00
+           search G pooled (ties kNN-5) then kNN-5     58.08    46.72     68.26              55.69    39.53     64.44
+                                  search C nearest     79.33    71.84     85.41              77.01    66.42     83.51
+                  search C nearest then classifier     79.93    72.40     86.23              77.77    67.31     84.60
+                       search C nearest then rules     79.81    72.34     85.91              77.65    67.39     84.29
+                       search C nearest then kNN-5     79.69    72.15     85.80              77.26    66.82     83.88
+search C nearest (ties classifier) then classifier     78.98    70.42     85.67              75.71    62.81     82.54
+          search C nearest (ties rules) then rules     77.91    68.53     84.74              74.64    60.46     81.74
+          search C nearest (ties kNN-5) then kNN-5     76.01    65.46     84.74              71.03    58.73     77.62
+                                   search C pooled     81.00    69.82     89.26              74.16    58.38     80.44
+                   search C pooled then classifier     81.59    70.62     89.80              74.92    60.49     81.50
+                        search C pooled then rules     81.47    70.34     89.73              74.80    60.58     81.13
+                        search C pooled then kNN-5     81.35    70.44     89.57              74.41    58.83     80.72
+ search C pooled (ties classifier) then classifier     81.35    71.86     88.69              76.14    60.66     83.09
+           search C pooled (ties rules) then rules     77.08    65.92     85.40              71.62    54.06     80.10
+           search C pooled (ties kNN-5) then kNN-5     76.48    63.80     86.47              69.35    55.79     75.78
+
+=== GNPS | adduct known, 5 ppm
+    space  with_candidates  true_formula_among  true_category_among  median_compositions
+G nearest            90.74               49.05                55.11                 1.00
+ G pooled            90.74               69.60                78.03                 2.00
+C nearest            83.49               65.20                68.88                 1.00
+ C pooled            83.49               69.60                73.63                 1.00
+all valid            99.76               69.60                  NaN                22.00
+                                            method  accuracy  acc_low  acc_high  balanced_accuracy  bal_low  bal_high
+                                  classifier alone     19.12     6.62     39.54              34.26    33.04     36.64
+                                       rules alone     64.25    38.53     83.88              44.17    33.27     55.11
+                                       kNN-5 alone     13.30     4.49     26.56              19.31     6.92     31.04
+                                  search G nearest     52.14    42.06     58.70              51.30    34.01     59.27
+                  search G nearest then classifier     54.99    44.91     62.83              56.39    39.12     64.37
+                       search G nearest then rules     54.16    44.22     61.18              53.18    36.57     61.79
+                       search G nearest then kNN-5     53.80    43.41     61.42              53.85    35.25     62.70
+search G nearest (ties classifier) then classifier     54.87    44.89     63.26              55.93    41.22     64.14
+          search G nearest (ties rules) then rules     49.76    36.18     61.26              46.70    33.77     58.28
+          search G nearest (ties kNN-5) then kNN-5     50.83    39.56     60.04              49.04    32.85     57.42
+                                   search G pooled     69.24    55.87     79.24              60.80    47.16     67.70
+                   search G pooled then classifier     72.09    59.61     82.13              65.89    52.13     72.56
+                        search G pooled then rules     71.26    57.28     81.64              62.68    49.83     69.72
+                        search G pooled then kNN-5     70.90    57.73     81.13              63.35    48.71     70.84
+ search G pooled (ties classifier) then classifier     71.50    58.27     82.15              67.19    57.11     73.59
+           search G pooled (ties rules) then rules     50.71    39.42     62.98              49.54    38.36     63.29
+           search G pooled (ties kNN-5) then kNN-5     58.19    44.81     69.29              52.70    36.89     60.89
+                                  search C nearest     68.29    56.68     77.27              63.47    52.87     73.57
+                  search C nearest then classifier     71.73    60.54     80.80              69.64    60.42     78.61
+                       search C nearest then rules     73.87    61.45     83.67              67.34    57.31     78.20
+                       search C nearest then kNN-5     70.19    58.69     79.25              66.33    55.31     76.21
+search C nearest (ties classifier) then classifier     70.55    59.03     80.06              67.33    57.17     73.71
+          search C nearest (ties rules) then rules     72.09    58.34     82.50              64.51    53.08     72.49
+          search C nearest (ties kNN-5) then kNN-5     67.10    53.44     78.51              61.15    49.99     68.61
+                                   search C pooled     69.83    56.97     79.92              62.77    51.75     72.50
+                   search C pooled then classifier     73.28    60.28     83.17              68.94    58.28     78.10
+                        search C pooled then rules     75.42    61.25     86.47              66.64    56.31     76.91
+                        search C pooled then kNN-5     71.73    58.47     81.90              65.63    53.97     75.44
+ search C pooled (ties classifier) then classifier     72.68    60.21     82.75              67.50    56.25     73.26
+           search C pooled (ties rules) then rules     72.33    58.22     83.23              63.48    51.09     71.32
+           search C pooled (ties kNN-5) then kNN-5     68.41    53.75     80.07              61.15    49.91     68.48
+
+######## MassBank: 1,809 items, 1,191 formulas; 18,646 entries withheld; categories {'Fatty Acyls': 592, 'Polyketides': 484, 'Glycerophospholipids': 224, 'Sterol Lipids': 201, 'Prenol Lipids': 200, 'Sphingolipids': 71, 'Glycerolipids': 33, 'Saccharolipids': 4}
+227,186 candidate formulas
+formula known: classifier accuracy 84.30 %
+formula known: rules accuracy 36.15 %
+formula known: kNN-5 accuracy 81.54 %
+
+=== MassBank | adduct unknown, 10 ppm
+    space  with_candidates  true_formula_among  true_category_among  median_compositions
+G nearest            92.92               32.84                39.41                 1.00
+ G pooled            92.92               69.76                56.16                 4.00
+C nearest            67.94               22.78                29.91                 1.00
+ C pooled            67.94               42.84                41.24                 1.00
+all valid            99.12               87.73                  NaN                43.00
+                                            method  accuracy  acc_low  acc_high  balanced_accuracy  bal_low  bal_high
+                                  classifier alone     34.00    24.17     43.31              21.52    14.90     25.97
+                                       rules alone     21.28    12.92     30.36              27.29    20.30     29.94
+                                       kNN-5 alone     33.89    24.72     42.94              20.57    14.80     25.30
+                                  search G nearest     24.32    18.93     29.85              30.70    26.35     34.61
+                  search G nearest then classifier     29.19    21.81     36.70              32.82    28.11     36.87
+                       search G nearest then rules     24.82    19.25     30.53              30.92    26.59     34.83
+                       search G nearest then kNN-5     28.75    21.63     35.89              32.63    27.98     36.64
+search G nearest (ties classifier) then classifier     38.97    30.24     47.43              31.89    27.50     35.42
+          search G nearest (ties rules) then rules     30.18    23.34     36.27              27.97    24.64     31.21
+          search G nearest (ties kNN-5) then kNN-5     37.81    29.32     46.09              29.84    25.11     33.96
+                                   search G pooled     28.91    20.27     37.77              38.05    31.42     42.43
+                   search G pooled then classifier     33.78    24.19     42.86              40.17    33.16     44.74
+                        search G pooled then rules     29.41    20.72     38.16              38.26    31.63     42.63
+                        search G pooled then kNN-5     33.33    23.97     42.41              39.98    33.02     44.54
+ search G pooled (ties classifier) then classifier     41.07    32.62     48.94              33.70    26.96     38.95
+           search G pooled (ties rules) then rules     26.42    18.80     33.05              26.43    21.63     30.62
+           search G pooled (ties kNN-5) then kNN-5     40.46    31.82     48.33              31.03    24.07     36.68
+                                  search C nearest     22.44    17.51     27.10              31.13    24.91     35.37
+                  search C nearest then classifier     37.70    30.76     44.26              37.84    32.08     42.01
+                       search C nearest then rules     26.15    20.84     30.98              32.75    26.61     36.97
+                       search C nearest then kNN-5     37.31    30.74     43.61              37.86    32.08     42.06
+search C nearest (ties classifier) then classifier     42.34    34.17     49.75              37.61    32.24     41.75
+          search C nearest (ties rules) then rules     29.08    23.05     34.15              32.25    27.24     36.15
+          search C nearest (ties kNN-5) then kNN-5     41.90    34.03     48.88              37.26    31.59     41.85
+                                   search C pooled     25.21    17.42     33.63              38.41    30.52     43.14
+                   search C pooled then classifier     40.46    31.80     48.32              45.12    37.35     49.96
+                        search C pooled then rules     28.91    21.20     37.02              40.03    32.13     44.71
+                        search C pooled then kNN-5     40.08    31.66     47.82              45.14    37.40     49.89
+ search C pooled (ties classifier) then classifier     45.83    37.37     53.28              40.71    34.43     45.91
+           search C pooled (ties rules) then rules     29.30    22.74     34.93              32.16    25.85     36.97
+           search C pooled (ties kNN-5) then kNN-5     44.89    36.79     52.13              39.91    32.74     45.70
+
+=== MassBank | adduct unknown, 5 ppm
+    space  with_candidates  true_formula_among  true_category_among  median_compositions
+G nearest            86.07               30.90                36.65                 1.00
+ G pooled            86.07               59.87                49.36                 3.00
+C nearest            55.56               21.34                26.26                 1.00
+ C pooled            55.56               36.15                34.22                 1.00
+all valid            97.62               75.62                  NaN                22.00
+                                            method  accuracy  acc_low  acc_high  balanced_accuracy  bal_low  bal_high
+                                  classifier alone     32.73    23.60     41.43              21.03    14.57     25.51
+                                       rules alone     20.56    13.09     28.83              23.66    18.91     26.22
+                                       kNN-5 alone     33.39    25.00     41.46              22.71    16.70     27.28
+                                  search G nearest     22.66    17.80     27.70              29.43    25.32     33.08
+                  search G nearest then classifier     28.58    21.92     34.96              32.19    27.95     35.87
+                       search G nearest then rules     23.44    18.32     28.68              29.81    25.68     33.41
+                       search G nearest then kNN-5     28.19    21.83     34.32              32.12    27.86     35.80
+search G nearest (ties classifier) then classifier     37.42    29.38     45.01              31.13    26.70     34.83
+          search G nearest (ties rules) then rules     28.14    21.98     33.58              26.90    23.72     30.06
+          search G nearest (ties kNN-5) then kNN-5     36.32    28.50     43.95              29.20    24.53     33.29
+                                   search G pooled     26.92    20.00     33.85              36.93    31.63     40.93
+                   search G pooled then classifier     32.84    25.00     40.02              39.69    34.12     43.82
+                        search G pooled then rules     27.69    20.61     34.70              37.31    31.95     41.32
+                        search G pooled then kNN-5     32.45    24.83     39.48              39.61    34.13     43.73
+ search G pooled (ties classifier) then classifier     42.45    34.64     49.36              37.10    30.51     42.20
+           search G pooled (ties rules) then rules     26.53    20.00     32.10              26.75    22.06     30.64
+           search G pooled (ties kNN-5) then kNN-5     40.35    32.55     47.76              34.00    26.73     39.91
+                                  search C nearest     19.79    15.39     24.11              28.89    22.85     33.21
+                  search C nearest then classifier     35.99    29.38     41.94              36.28    30.47     40.52
+                       search C nearest then rules     24.49    19.36     29.07              31.49    25.49     35.73
+                       search C nearest then kNN-5     35.60    29.43     41.17              36.53    30.74     40.73
+search C nearest (ties classifier) then classifier     39.91    32.35     46.86              35.69    30.36     39.95
+          search C nearest (ties rules) then rules     26.92    21.29     31.73              30.74    25.85     34.54
+          search C nearest (ties kNN-5) then kNN-5     39.41    32.25     45.94              35.51    29.85     40.14
+                                   search C pooled     23.22    17.02     29.78              35.73    28.02     40.24
+                   search C pooled then classifier     39.41    32.10     45.78              43.12    35.51     47.72
+                        search C pooled then rules     27.92    21.11     34.75              38.33    30.56     42.91
+                        search C pooled then kNN-5     39.03    32.08     45.06              43.37    35.69     47.99
+ search C pooled (ties classifier) then classifier     44.06    36.64     50.64              41.16    35.35     45.93
+           search C pooled (ties rules) then rules     29.08    22.55     34.76              33.15    27.33     37.47
+           search C pooled (ties kNN-5) then kNN-5     43.39    36.01     50.11              40.04    33.54     45.18
+
+=== MassBank | adduct known, 10 ppm
+    space  with_candidates  true_formula_among  true_category_among  median_compositions
+G nearest            88.45               57.27                43.50                 1.00
+ G pooled            88.45               69.65                52.63                 1.00
+C nearest            53.90               39.52                32.39                 1.00
+ C pooled            53.90               42.84                35.38                 1.00
+all valid            98.95               87.62                  NaN                15.00
+                                            method  accuracy  acc_low  acc_high  balanced_accuracy  bal_low  bal_high
+                                  classifier alone     35.49    25.74     44.56              25.35    19.82     28.57
+                                       rules alone     23.94    14.83     33.00              27.80    22.28     30.61
+                                       kNN-5 alone     35.60    26.64     44.29              24.89    18.11     29.62
+                                  search G nearest     27.09    20.43     33.90              38.86    33.84     43.03
+                  search G nearest then classifier     33.17    25.41     40.66              41.51    36.47     45.81
+                       search G nearest then rules     28.63    21.41     35.59              39.53    34.30     43.88
+                       search G nearest then kNN-5     32.73    25.16     40.21              41.32    36.18     45.65
+search G nearest (ties classifier) then classifier     45.27    37.54     52.38              44.06    39.06     48.33
+          search G nearest (ties rules) then rules     33.22    26.37     38.92              36.04    32.58     39.74
+          search G nearest (ties kNN-5) then kNN-5     43.62    35.71     50.76              40.87    35.39     45.88
+                                   search G pooled     31.95    23.62     40.48              44.43    39.04     48.81
+                   search G pooled then classifier     38.03    28.74     46.84              47.09    41.58     51.59
+                        search G pooled then rules     33.50    24.86     42.13              45.11    39.61     49.60
+                        search G pooled then kNN-5     37.59    28.42     46.33              46.90    41.42     51.42
+ search G pooled (ties classifier) then classifier     45.66    37.66     52.96              42.87    36.25     47.56
+           search G pooled (ties rules) then rules     28.36    20.74     34.83              30.56    26.22     35.22
+           search G pooled (ties kNN-5) then kNN-5     44.50    36.64     51.82              40.42    33.91     45.60
+                                  search C nearest     25.54    19.06     31.96              40.56    33.38     45.47
+                  search C nearest then classifier     42.95    35.03     50.30              48.39    41.70     53.18
+                       search C nearest then rules     31.12    23.45     37.91              43.20    36.02     48.19
+                       search C nearest then kNN-5     43.06    35.31     50.27              49.20    42.54     54.18
+search C nearest (ties classifier) then classifier     47.71    39.48     54.97              48.51    42.49     53.07
+          search C nearest (ties rules) then rules     33.11    25.24     39.94              41.60    35.30     46.48
+          search C nearest (ties kNN-5) then kNN-5     47.48    39.42     54.73              48.42    42.37     53.55
+                                   search C pooled     27.36    20.08     34.99              42.27    35.13     46.95
+                   search C pooled then classifier     44.78    36.33     52.38              50.10    43.60     54.74
+                        search C pooled then rules     32.95    24.72     40.32              44.90    37.94     49.85
+                        search C pooled then kNN-5     44.89    36.74     52.46              50.91    44.49     55.65
+ search C pooled (ties classifier) then classifier     48.76    40.31     56.28              49.47    43.53     53.96
+           search C pooled (ties rules) then rules     32.84    24.75     39.55              40.55    34.16     45.44
+           search C pooled (ties kNN-5) then kNN-5     48.15    39.88     55.59              49.17    43.07     54.25
+
+=== MassBank | adduct known, 5 ppm
+    space  with_candidates  true_formula_among  true_category_among  median_compositions
+G nearest            76.51               53.34                39.80                 1.00
+ G pooled            76.51               59.81                44.33                 1.00
+C nearest            44.17               35.21                28.47                 0.00
+ C pooled            44.17               36.15                29.13                 0.00
+all valid            97.01               75.57                  NaN                 8.00
+                                            method  accuracy  acc_low  acc_high  balanced_accuracy  bal_low  bal_high
+                                  classifier alone     34.05    25.08     42.60              25.49    20.29     28.74
+                                       rules alone     25.54    16.31     34.55              28.62    23.02     31.80
+                                       kNN-5 alone     34.00    25.85     42.04              25.83    19.16     30.48
+                                  search G nearest     24.82    18.83     31.03              36.05    31.77     39.90
+                  search G nearest then classifier     32.01    25.25     38.57              39.71    35.38     43.46
+                       search G nearest then rules     27.14    20.53     33.68              37.49    33.03     41.33
+                       search G nearest then kNN-5     31.01    24.43     37.44              39.34    35.06     43.18
+search G nearest (ties classifier) then classifier     43.23    36.15     49.89              42.65    37.96     47.00
+          search G nearest (ties rules) then rules     31.12    25.06     36.45              34.65    31.28     38.29
+          search G nearest (ties kNN-5) then kNN-5     41.13    34.06     47.60              39.73    34.13     44.79
+                                   search G pooled     27.42    20.62     34.35              39.01    34.44     43.35
+                   search G pooled then classifier     34.60    27.28     41.56              42.68    38.04     46.93
+                        search G pooled then rules     29.74    22.33     36.85              40.46    35.79     44.68
+                        search G pooled then kNN-5     33.61    26.40     40.60              42.31    37.66     46.60
+ search G pooled (ties classifier) then classifier     45.38    37.83     52.04              44.19    37.82     48.82
+           search G pooled (ties rules) then rules     30.40    24.47     35.69              33.77    30.02     37.98
+           search G pooled (ties kNN-5) then kNN-5     42.07    35.03     48.51              40.45    34.38     45.74
+                                  search C nearest     22.33    16.63     28.24              35.93    29.00     40.40
+                  search C nearest then classifier     39.80    32.74     46.41              44.32    37.72     48.69
+                       search C nearest then rules     30.02    22.65     36.64              40.91    34.10     45.53
+                       search C nearest then kNN-5     39.36    32.66     45.96              45.09    38.46     49.68
+search C nearest (ties classifier) then classifier     44.17    36.75     50.97              44.74    39.09     49.21
+          search C nearest (ties rules) then rules     31.84    24.33     38.48              40.17    34.23     44.70
+          search C nearest (ties kNN-5) then kNN-5     43.39    36.35     50.00              44.97    39.12     50.26
+                                   search C pooled     22.61    16.80     28.55              35.89    29.29     40.16
+                   search C pooled then classifier     40.08    32.90     46.74              44.27    37.90     48.52
+                        search C pooled then rules     30.29    22.86     37.10              40.87    34.23     45.24
+                        search C pooled then kNN-5     39.64    32.90     46.12              45.04    38.65     49.42
+ search C pooled (ties classifier) then classifier     44.28    36.77     51.11              44.85    39.21     49.34
+           search C pooled (ties rules) then rules     31.56    23.95     38.22              39.32    33.21     43.74
+           search C pooled (ties kNN-5) then kNN-5     43.50    36.54     50.10              45.09    39.23     50.28
+
+DONE

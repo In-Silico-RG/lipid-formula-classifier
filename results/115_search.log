@@ -1,0 +1,386 @@
+115 — COMPOSITION SEARCH UNDER THE STRICT TESTS (docs/09_search_comparator_plan.md). POST HOC.
+  CHECK candidates with all rules identical to script 105: G and C
+
+######## family split, category: 49,966 entries
+  CHECK family: final model 91.22 against published 91.22
+  final model (RF balanced, R2C)   accuracy  91.22 [89.39, 93.82]  balanced_accuracy  88.81 [80.39, 90.47]  macro_f1  88.60 [81.26, 89.35]
+  chemical rules                   accuracy  53.08 [38.00, 66.92]  balanced_accuracy  39.48 [35.38, 45.55]  macro_f1  35.39 [29.44, 40.65]
+  search G-train                   accuracy  56.65 [39.50, 72.11]  balanced_accuracy  45.81 [38.60, 51.95]  macro_f1  43.99 [33.01, 50.66]
+  G-train then model               accuracy  70.36 [56.10, 83.55]  balanced_accuracy  67.29 [58.51, 74.55]  macro_f1  67.18 [55.41, 74.24]
+  G-train then rules               accuracy  59.80 [43.05, 75.04]  balanced_accuracy  48.22 [41.17, 54.76]  macro_f1  43.48 [33.04, 50.01]
+  G-train (ties model) then model  accuracy  85.16 [79.52, 90.25]  balanced_accuracy  80.64 [71.64, 82.65]  macro_f1  80.45 [69.84, 83.01]
+  search C-train                   accuracy  46.74 [29.55, 63.68]  balanced_accuracy  36.22 [27.83, 40.35]  macro_f1  37.07 [25.91, 41.96]
+  C-train then model               accuracy  81.93 [71.94, 91.29]  balanced_accuracy  80.48 [72.66, 86.26]  macro_f1  80.35 [69.48, 85.78]
+  C-train then rules               accuracy  62.36 [47.51, 76.12]  balanced_accuracy  50.22 [44.14, 55.17]  macro_f1  44.20 [34.21, 49.12]
+  C-train (ties model) then model  accuracy  91.75 [88.62, 94.76]  balanced_accuracy  88.16 [80.17, 89.70]  macro_f1  88.56 [79.05, 89.96]
+  search G                         accuracy  57.13 [39.77, 72.52]  balanced_accuracy  46.16 [38.69, 52.51]  macro_f1  44.30 [33.15, 51.09]
+  G then model                     accuracy  70.35 [56.06, 83.54]  balanced_accuracy  67.30 [58.50, 74.60]  macro_f1  67.22 [55.42, 74.27]
+  G then rules                     accuracy  59.80 [43.04, 75.02]  balanced_accuracy  48.26 [41.13, 54.84]  macro_f1  43.54 [33.06, 50.10]
+  G (ties model) then model        accuracy  85.20 [79.56, 90.27]  balanced_accuracy  80.69 [71.58, 82.67]  macro_f1  80.53 [69.82, 83.08]
+  search C                         accuracy  53.79 [37.69, 69.62]  balanced_accuracy  45.07 [37.86, 49.21]  macro_f1  44.01 [33.16, 48.96]
+  C then model                     accuracy  81.92 [71.90, 91.25]  balanced_accuracy  80.45 [72.84, 86.25]  macro_f1  80.32 [69.48, 85.77]
+  C then rules                     accuracy  62.34 [47.51, 76.07]  balanced_accuracy  50.18 [44.09, 55.16]  macro_f1  44.17 [34.17, 49.12]
+  C (ties model) then model        accuracy  91.76 [88.62, 94.76]  balanced_accuracy  88.16 [80.34, 89.69]  macro_f1  88.56 [79.28, 89.97]
+
+######## series split, category: 49,966 entries
+  CHECK series: final model 94.95 against published 94.95
+  final model (RF balanced, R2C)   accuracy  94.95 [92.92, 97.01]  balanced_accuracy  92.36 [84.87, 93.82]  macro_f1  92.99 [86.83, 94.14]
+  chemical rules                   accuracy  53.08 [38.00, 66.92]  balanced_accuracy  39.48 [35.38, 45.55]  macro_f1  35.39 [29.44, 40.65]
+  search G-train                   accuracy  57.12 [39.78, 72.45]  balanced_accuracy  46.15 [38.70, 52.47]  macro_f1  44.30 [33.17, 51.08]
+  G-train then model               accuracy  70.57 [56.30, 83.74]  balanced_accuracy  67.49 [58.75, 74.81]  macro_f1  67.47 [55.68, 74.52]
+  G-train then rules               accuracy  59.83 [43.06, 75.05]  balanced_accuracy  48.27 [41.17, 54.85]  macro_f1  43.55 [33.07, 50.10]
+  G-train (ties model) then model  accuracy  86.08 [80.54, 90.89]  balanced_accuracy  81.63 [73.24, 83.69]  macro_f1  81.29 [71.15, 83.88]
+  search C-train                   accuracy  52.50 [36.07, 68.67]  balanced_accuracy  43.34 [36.16, 47.46]  macro_f1  43.02 [32.23, 47.95]
+  C-train then model               accuracy  82.57 [72.42, 91.99]  balanced_accuracy  81.04 [73.49, 87.07]  macro_f1  81.19 [70.53, 86.98]
+  C-train then rules               accuracy  62.34 [47.51, 76.07]  balanced_accuracy  50.18 [44.09, 55.16]  macro_f1  44.17 [34.17, 49.12]
+  C-train (ties model) then model  accuracy  92.56 [89.61, 95.35]  balanced_accuracy  88.99 [81.74, 90.59]  macro_f1  89.52 [80.64, 91.10]
+  search G                         accuracy  57.13 [39.77, 72.52]  balanced_accuracy  46.16 [38.69, 52.51]  macro_f1  44.30 [33.15, 51.09]
+  G then model                     accuracy  70.52 [56.26, 83.70]  balanced_accuracy  67.46 [58.71, 74.78]  macro_f1  67.44 [55.65, 74.47]
+  G then rules                     accuracy  59.80 [43.04, 75.02]  balanced_accuracy  48.26 [41.13, 54.84]  macro_f1  43.54 [33.06, 50.10]
+  G (ties model) then model        accuracy  86.08 [80.55, 90.89]  balanced_accuracy  81.64 [73.24, 83.66]  macro_f1  81.29 [71.18, 83.87]
+  search C                         accuracy  53.79 [37.69, 69.62]  balanced_accuracy  45.07 [37.86, 49.21]  macro_f1  44.01 [33.16, 48.96]
+  C then model                     accuracy  82.57 [72.42, 91.99]  balanced_accuracy  81.04 [73.49, 87.07]  macro_f1  81.19 [70.53, 86.98]
+  C then rules                     accuracy  62.34 [47.51, 76.07]  balanced_accuracy  50.18 [44.09, 55.16]  macro_f1  44.17 [34.17, 49.12]
+  C (ties model) then model        accuracy  92.56 [89.61, 95.35]  balanced_accuracy  88.99 [81.74, 90.59]  macro_f1  89.52 [80.64, 91.10]
+
+######## GNPS, category: 866 formulas; 11,387 entries withheld
+  CHECK GNPS: final model 95.23 against published 95.23
+  final model (RF balanced, R2C)   accuracy  95.23 [89.67, 98.76]  balanced_accuracy  95.60 [84.87, 98.56]
+  chemical rules                   accuracy  70.79 [49.77, 91.36]  balanced_accuracy  66.38 [49.95, 84.93]
+  search G-train                   accuracy  97.58 [92.68, 99.61]  balanced_accuracy  98.32 [89.14, 100.00]
+  G-train then model               accuracy  97.58 [92.68, 99.61]  balanced_accuracy  98.32 [89.14, 100.00]
+  G-train then rules               accuracy  97.58 [92.68, 99.61]  balanced_accuracy  98.32 [89.14, 100.00]
+  G-train (ties model) then model  accuracy  97.46 [92.63, 99.46]  balanced_accuracy  98.11 [89.01, 99.83]
+  search C-train                   accuracy  99.19 [97.81, 99.86]  balanced_accuracy 100.00 [100.00, 100.00]
+  C-train then model               accuracy  99.19 [97.81, 99.86]  balanced_accuracy 100.00 [100.00, 100.00]
+  C-train then rules               accuracy  99.19 [97.81, 99.86]  balanced_accuracy 100.00 [100.00, 100.00]
+  C-train (ties model) then model  accuracy  97.69 [93.10, 99.64]  balanced_accuracy  98.32 [89.78, 100.00]
+  search G                         accuracy  97.58 [92.68, 99.61]  balanced_accuracy  98.32 [89.14, 100.00]
+  G then model                     accuracy  97.58 [92.68, 99.61]  balanced_accuracy  98.32 [89.14, 100.00]
+  G then rules                     accuracy  97.58 [92.68, 99.61]  balanced_accuracy  98.32 [89.14, 100.00]
+  G (ties model) then model        accuracy  97.46 [92.63, 99.46]  balanced_accuracy  98.11 [89.01, 99.83]
+  search C                         accuracy  99.19 [97.81, 99.86]  balanced_accuracy 100.00 [100.00, 100.00]
+  C then model                     accuracy  99.19 [97.81, 99.86]  balanced_accuracy 100.00 [100.00, 100.00]
+  C then rules                     accuracy  99.19 [97.81, 99.86]  balanced_accuracy 100.00 [100.00, 100.00]
+  C (ties model) then model        accuracy  97.69 [93.10, 99.64]  balanced_accuracy  98.32 [89.78, 100.00]
+
+######## MassBank, category: 1,719 formulas; 18,646 entries withheld
+  CHECK MassBank: final model 87.55 against published 87.55
+  final model (RF balanced, R2C)   accuracy  87.55 [84.37, 91.01]  balanced_accuracy  83.54 [76.25, 87.45]
+  chemical rules                   accuracy  43.22 [32.41, 53.07]  balanced_accuracy  40.74 [33.27, 46.46]
+  search G-train                   accuracy  43.92 [32.96, 55.39]  balanced_accuracy  53.52 [48.58, 57.70]
+  G-train then model               accuracy  58.31 [48.81, 67.78]  balanced_accuracy  63.43 [58.10, 68.05]
+  G-train then rules               accuracy  46.36 [35.16, 57.72]  balanced_accuracy  54.78 [49.72, 59.17]
+  G-train (ties model) then model  accuracy  75.47 [70.30, 80.70]  balanced_accuracy  73.54 [67.20, 77.01]
+  search C-train                   accuracy  39.38 [29.49, 50.55]  balanced_accuracy  50.59 [43.47, 53.84]
+  C-train then model               accuracy  77.14 [70.60, 84.05]  balanced_accuracy  77.60 [71.10, 82.10]
+  C-train then rules               accuracy  47.99 [38.44, 58.04]  balanced_accuracy  55.04 [47.85, 58.56]
+  C-train (ties model) then model  accuracy  83.50 [79.78, 87.44]  balanced_accuracy  80.78 [73.41, 84.39]
+  search G                         accuracy  44.04 [33.12, 55.53]  balanced_accuracy  53.66 [48.78, 57.80]
+  G then model                     accuracy  58.19 [48.69, 67.75]  balanced_accuracy  63.42 [58.03, 68.03]
+  G then rules                     accuracy  46.48 [35.26, 57.75]  balanced_accuracy  54.93 [49.83, 59.34]
+  G (ties model) then model        accuracy  75.35 [70.14, 80.63]  balanced_accuracy  73.53 [67.26, 77.01]
+  search C                         accuracy  39.38 [29.49, 50.55]  balanced_accuracy  50.59 [43.47, 53.84]
+  C then model                     accuracy  77.14 [70.60, 84.05]  balanced_accuracy  77.60 [71.10, 82.10]
+  C then rules                     accuracy  47.99 [38.44, 58.04]  balanced_accuracy  55.04 [47.85, 58.56]
+  C (ties model) then model        accuracy  83.50 [79.78, 87.44]  balanced_accuracy  80.78 [73.41, 84.39]
+
+######## NIST, category: 329 formulas; 5,842 entries withheld
+  CHECK NIST: final model 98.58 against published 98.58
+  final model (RF balanced, R2C)   accuracy  98.58 [96.41, 99.62]  balanced_accuracy  96.84 [88.19, 98.77]
+  chemical rules                   accuracy  62.01 [34.51, 91.59]  balanced_accuracy  43.52 [32.39, 72.76]
+  search G-train                   accuracy  96.35 [89.73, 99.04]  balanced_accuracy  94.83 [78.12, 98.78]
+  G-train then model               accuracy  96.35 [89.73, 99.04]  balanced_accuracy  94.83 [78.12, 98.78]
+  G-train then rules               accuracy  96.35 [89.73, 99.04]  balanced_accuracy  94.83 [78.12, 98.78]
+  G-train (ties model) then model  accuracy  98.89 [96.92, 99.77]  balanced_accuracy  97.70 [88.19, 99.76]
+  search C-train                   accuracy  96.96 [90.07, 99.59]  balanced_accuracy  97.41 [86.11, 100.00]
+  C-train then model               accuracy  96.96 [90.07, 99.59]  balanced_accuracy  97.41 [86.11, 100.00]
+  C-train then rules               accuracy  96.96 [90.07, 99.59]  balanced_accuracy  97.41 [86.11, 100.00]
+  C-train (ties model) then model  accuracy  98.89 [96.92, 99.77]  balanced_accuracy  97.70 [88.19, 99.76]
+  search G                         accuracy  96.35 [89.73, 99.04]  balanced_accuracy  94.83 [78.12, 98.78]
+  G then model                     accuracy  96.35 [89.73, 99.04]  balanced_accuracy  94.83 [78.12, 98.78]
+  G then rules                     accuracy  96.35 [89.73, 99.04]  balanced_accuracy  94.83 [78.12, 98.78]
+  G (ties model) then model        accuracy  98.89 [96.92, 99.77]  balanced_accuracy  97.70 [88.19, 99.76]
+  search C                         accuracy  96.96 [90.07, 99.59]  balanced_accuracy  97.41 [86.11, 100.00]
+  C then model                     accuracy  96.96 [90.07, 99.59]  balanced_accuracy  97.41 [86.11, 100.00]
+  C then rules                     accuracy  96.96 [90.07, 99.59]  balanced_accuracy  97.41 [86.11, 100.00]
+  C (ties model) then model        accuracy  98.89 [96.92, 99.77]  balanced_accuracy  97.70 [88.19, 99.76]
+
+COVERAGE (% of test entries or formulas with a candidate)
+        test  search  coverage
+family split G-train     85.63
+family split C-train     62.71
+family split       G     86.15
+family split       C     69.81
+series split G-train     86.09
+series split C-train     68.52
+series split       G     86.15
+series split       C     69.81
+        GNPS G-train    100.00
+        GNPS C-train    100.00
+        GNPS       G    100.00
+        GNPS       C    100.00
+    MassBank G-train     84.18
+    MassBank C-train     57.36
+    MassBank       G     84.47
+    MassBank       C     57.36
+        NIST G-train    100.00
+        NIST C-train    100.00
+        NIST       G    100.00
+        NIST       C    100.00
+
+PAIRED DIFFERENCES a - b (points, 95 % interval over families)
+        test                  a                               b            metric  a_minus_b    low  high     verdict_for_a
+family split        final model                  chemical rules          accuracy      38.14  25.57 52.38              wins
+family split        final model                  chemical rules balanced_accuracy      49.33  37.04 54.37              wins
+family split        final model                  chemical rules          macro_f1      53.21  43.75 58.31              wins
+family split        final model                  search G-train          accuracy      34.57  18.62 51.98              wins
+family split        final model                  search G-train balanced_accuracy      43.00  33.43 49.60              wins
+family split        final model                  search G-train          macro_f1      44.61  35.72 53.82              wins
+family split        final model              G-train then model          accuracy      20.86   7.19 35.33              wins
+family split        final model              G-train then model balanced_accuracy      21.53  11.22 28.12              wins
+family split        final model              G-train then model          macro_f1      21.42  13.00 30.54              wins
+family split        final model              G-train then rules          accuracy      31.42  15.81 48.68              wins
+family split        final model              G-train then rules balanced_accuracy      40.59  30.14 47.11              wins
+family split        final model              G-train then rules          macro_f1      45.12  36.36 53.98              wins
+family split        final model G-train (ties model) then model          accuracy       6.06   0.44 12.53              wins
+family split        final model G-train (ties model) then model balanced_accuracy       8.17   5.43 10.72              wins
+family split        final model G-train (ties model) then model          macro_f1       8.15   4.55 13.94              wins
+family split        final model                  search C-train          accuracy      44.48  27.48 61.72              wins
+family split        final model                  search C-train balanced_accuracy      52.59  45.67 58.05              wins
+family split        final model                  search C-train          macro_f1      51.53  44.56 60.45              wins
+family split        final model              C-train then model          accuracy       9.29   0.03 18.94              wins
+family split        final model              C-train then model balanced_accuracy       8.33   0.55 13.91              wins
+family split        final model              C-train then model          macro_f1       8.25   1.48 16.31              wins
+family split        final model              C-train then rules          accuracy      28.86  14.50 44.16              wins
+family split        final model              C-train then rules balanced_accuracy      38.59  30.24 44.08              wins
+family split        final model              C-train then rules          macro_f1      44.40  37.11 52.72              wins
+family split        final model C-train (ties model) then model          accuracy      -0.53  -3.72  2.38 not distinguished
+family split        final model C-train (ties model) then model balanced_accuracy       0.65  -1.22  2.43 not distinguished
+family split        final model C-train (ties model) then model          macro_f1       0.04  -2.47  3.87 not distinguished
+family split        final model                        search G          accuracy      34.09  18.13 51.68              wins
+family split        final model                        search G balanced_accuracy      42.65  32.86 49.51              wins
+family split        final model                        search G          macro_f1      44.30  35.30 53.76              wins
+family split        final model                    G then model          accuracy      20.87   7.19 35.32              wins
+family split        final model                    G then model balanced_accuracy      21.51  11.21 28.16              wins
+family split        final model                    G then model          macro_f1      21.38  12.95 30.56              wins
+family split        final model                    G then rules          accuracy      31.42  15.80 48.69              wins
+family split        final model                    G then rules balanced_accuracy      40.55  30.07 47.12              wins
+family split        final model                    G then rules          macro_f1      45.06  36.28 53.94              wins
+family split        final model       G (ties model) then model          accuracy       6.02   0.40 12.47              wins
+family split        final model       G (ties model) then model balanced_accuracy       8.12   5.40 10.70              wins
+family split        final model       G (ties model) then model          macro_f1       8.07   4.50 13.86              wins
+family split        final model                        search C          accuracy      37.43  21.11 53.52              wins
+family split        final model                        search C balanced_accuracy      43.74  36.55 48.69              wins
+family split        final model                        search C          macro_f1      44.59  37.53 53.11              wins
+family split        final model                    C then model          accuracy       9.30   0.03 18.94              wins
+family split        final model                    C then model balanced_accuracy       8.36   0.43 13.91              wins
+family split        final model                    C then model          macro_f1       8.28   1.49 16.33              wins
+family split        final model                    C then rules          accuracy      28.88  14.55 44.19              wins
+family split        final model                    C then rules balanced_accuracy      38.63  30.28 44.13              wins
+family split        final model                    C then rules          macro_f1      44.43  37.16 52.75              wins
+family split        final model       C (ties model) then model          accuracy      -0.54  -3.73  2.36 not distinguished
+family split        final model       C (ties model) then model balanced_accuracy       0.65  -1.47  2.43 not distinguished
+family split        final model       C (ties model) then model          macro_f1       0.04  -2.48  3.76 not distinguished
+family split G-train then model                  search G-train          accuracy      13.72   9.34 20.62              wins
+family split G-train then model                  search G-train balanced_accuracy      21.47  15.10 25.28              wins
+family split G-train then model                  search G-train          macro_f1      23.19  17.95 25.68              wins
+family split C-train then model                  search C-train          accuracy      35.19  24.93 48.54              wins
+family split C-train then model                  search C-train balanced_accuracy      44.26  39.30 51.03              wins
+family split C-train then model                  search C-train          macro_f1      43.27  39.20 48.01              wins
+family split       G then model                        search G          accuracy      13.22   8.75 20.19              wins
+family split       G then model                        search G balanced_accuracy      21.14  14.69 25.01              wins
+family split       G then model                        search G          macro_f1      22.92  17.71 25.58              wins
+family split       C then model                        search C          accuracy      28.13  19.19 39.17              wins
+family split       C then model                        search C balanced_accuracy      35.37  30.98 41.27              wins
+family split       C then model                        search C          macro_f1      36.32  32.26 40.53              wins
+series split        final model                  chemical rules          accuracy      41.87  27.64 58.27              wins
+series split        final model                  chemical rules balanced_accuracy      52.88  42.10 57.66              wins
+series split        final model                  chemical rules          macro_f1      57.61  48.72 63.90              wins
+series split        final model                  search G-train          accuracy      37.83  23.32 53.79              wins
+series split        final model                  search G-train balanced_accuracy      46.21  38.08 52.61              wins
+series split        final model                  search G-train          macro_f1      48.69  41.38 58.11              wins
+series split        final model              G-train then model          accuracy      24.38  12.46 37.64              wins
+series split        final model              G-train then model balanced_accuracy      24.88  16.11 31.14              wins
+series split        final model              G-train then model          macro_f1      25.52  18.44 34.40              wins
+series split        final model              G-train then rules          accuracy      35.12  21.08 50.75              wins
+series split        final model              G-train then rules balanced_accuracy      44.10  35.45 50.17              wins
+series split        final model              G-train then rules          macro_f1      49.45  42.03 58.17              wins
+series split        final model G-train (ties model) then model          accuracy       8.87   5.13 13.75              wins
+series split        final model G-train (ties model) then model balanced_accuracy      10.73   8.16 13.28              wins
+series split        final model G-train (ties model) then model          macro_f1      11.70   8.94 17.60              wins
+series split        final model                  search C-train          accuracy      42.45  28.15 57.41              wins
+series split        final model                  search C-train balanced_accuracy      49.03  42.89 54.37              wins
+series split        final model                  search C-train          macro_f1      49.98  44.26 58.56              wins
+series split        final model              C-train then model          accuracy      12.38   4.39 21.03              wins
+series split        final model              C-train then model balanced_accuracy      11.32   4.56 16.61              wins
+series split        final model              C-train then model          macro_f1      11.80   6.32 19.74              wins
+series split        final model              C-train then rules          accuracy      32.61  19.97 46.40              wins
+series split        final model              C-train then rules balanced_accuracy      42.18  35.20 47.44              wins
+series split        final model              C-train then rules          macro_f1      48.82  42.83 57.04              wins
+series split        final model C-train (ties model) then model          accuracy       2.39   1.43  3.75              wins
+series split        final model C-train (ties model) then model balanced_accuracy       3.38   2.02  4.92              wins
+series split        final model C-train (ties model) then model          macro_f1       3.48   2.56  7.49              wins
+series split        final model                        search G          accuracy      37.82  23.29 53.78              wins
+series split        final model                        search G balanced_accuracy      46.20  38.07 52.62              wins
+series split        final model                        search G          macro_f1      48.70  41.38 58.17              wins
+series split        final model                    G then model          accuracy      24.43  12.51 37.70              wins
+series split        final model                    G then model balanced_accuracy      24.91  16.14 31.16              wins
+series split        final model                    G then model          macro_f1      25.55  18.49 34.45              wins
+series split        final model                    G then rules          accuracy      35.15  21.09 50.79              wins
+series split        final model                    G then rules balanced_accuracy      44.11  35.46 50.17              wins
+series split        final model                    G then rules          macro_f1      49.45  42.04 58.17              wins
+series split        final model       G (ties model) then model          accuracy       8.86   5.14 13.72              wins
+series split        final model       G (ties model) then model balanced_accuracy      10.73   8.15 13.28              wins
+series split        final model       G (ties model) then model          macro_f1      11.70   8.95 17.57              wins
+series split        final model                        search C          accuracy      41.16  27.14 55.93              wins
+series split        final model                        search C balanced_accuracy      47.29  41.20 52.56              wins
+series split        final model                        search C          macro_f1      48.99  43.32 57.49              wins
+series split        final model                    C then model          accuracy      12.38   4.39 21.03              wins
+series split        final model                    C then model balanced_accuracy      11.32   4.56 16.61              wins
+series split        final model                    C then model          macro_f1      11.80   6.32 19.74              wins
+series split        final model                    C then rules          accuracy      32.61  19.97 46.40              wins
+series split        final model                    C then rules balanced_accuracy      42.18  35.20 47.44              wins
+series split        final model                    C then rules          macro_f1      48.82  42.83 57.04              wins
+series split        final model       C (ties model) then model          accuracy       2.39   1.43  3.75              wins
+series split        final model       C (ties model) then model balanced_accuracy       3.38   2.02  4.92              wins
+series split        final model       C (ties model) then model          macro_f1       3.48   2.56  7.49              wins
+series split G-train then model                  search G-train          accuracy      13.45   8.94 20.51              wins
+series split G-train then model                  search G-train balanced_accuracy      21.33  14.89 25.31              wins
+series split G-train then model                  search G-train          macro_f1      23.17  18.01 25.90              wins
+series split C-train then model                  search C-train          accuracy      30.07  20.73 41.82              wins
+series split C-train then model                  search C-train balanced_accuracy      37.71  33.32 44.34              wins
+series split C-train then model                  search C-train          macro_f1      38.18  34.54 42.88              wins
+series split       G then model                        search G          accuracy      13.40   8.82 20.42              wins
+series split       G then model                        search G balanced_accuracy      21.29  14.84 25.27              wins
+series split       G then model                        search G          macro_f1      23.14  17.98 25.88              wins
+series split       C then model                        search C          accuracy      28.78  19.68 40.13              wins
+series split       C then model                        search C balanced_accuracy      35.97  31.62 42.63              wins
+series split       C then model                        search C          macro_f1      37.19  33.57 41.83              wins
+        GNPS        final model                  chemical rules          accuracy      24.44   5.20 45.30              wins
+        GNPS        final model                  chemical rules balanced_accuracy      29.22   8.09 46.30              wins
+        GNPS        final model                  search G-train          accuracy      -2.35  -6.06  0.36 not distinguished
+        GNPS        final model                  search G-train balanced_accuracy      -2.72  -8.82 -0.24             loses
+        GNPS        final model              G-train then model          accuracy      -2.35  -6.06  0.36 not distinguished
+        GNPS        final model              G-train then model balanced_accuracy      -2.72  -8.82 -0.24             loses
+        GNPS        final model              G-train then rules          accuracy      -2.35  -6.06  0.36 not distinguished
+        GNPS        final model              G-train then rules balanced_accuracy      -2.72  -8.82 -0.24             loses
+        GNPS        final model G-train (ties model) then model          accuracy      -2.23  -5.61  0.20 not distinguished
+        GNPS        final model G-train (ties model) then model balanced_accuracy      -2.51  -7.48 -0.36             loses
+        GNPS        final model                  search C-train          accuracy      -3.96  -9.54 -0.27             loses
+        GNPS        final model                  search C-train balanced_accuracy      -4.40 -15.13 -1.44             loses
+        GNPS        final model              C-train then model          accuracy      -3.96  -9.54 -0.27             loses
+        GNPS        final model              C-train then model balanced_accuracy      -4.40 -15.13 -1.44             loses
+        GNPS        final model              C-train then rules          accuracy      -3.96  -9.54 -0.27             loses
+        GNPS        final model              C-train then rules balanced_accuracy      -4.40 -15.13 -1.44             loses
+        GNPS        final model C-train (ties model) then model          accuracy      -2.46  -6.23  0.00 not distinguished
+        GNPS        final model C-train (ties model) then model balanced_accuracy      -2.72  -8.48 -0.61             loses
+        GNPS        final model                        search G          accuracy      -2.35  -6.06  0.36 not distinguished
+        GNPS        final model                        search G balanced_accuracy      -2.72  -8.82 -0.24             loses
+        GNPS        final model                    G then model          accuracy      -2.35  -6.06  0.36 not distinguished
+        GNPS        final model                    G then model balanced_accuracy      -2.72  -8.82 -0.24             loses
+        GNPS        final model                    G then rules          accuracy      -2.35  -6.06  0.36 not distinguished
+        GNPS        final model                    G then rules balanced_accuracy      -2.72  -8.82 -0.24             loses
+        GNPS        final model       G (ties model) then model          accuracy      -2.23  -5.61  0.20 not distinguished
+        GNPS        final model       G (ties model) then model balanced_accuracy      -2.51  -7.48 -0.36             loses
+        GNPS        final model                        search C          accuracy      -3.96  -9.54 -0.27             loses
+        GNPS        final model                        search C balanced_accuracy      -4.40 -15.13 -1.44             loses
+        GNPS        final model                    C then model          accuracy      -3.96  -9.54 -0.27             loses
+        GNPS        final model                    C then model balanced_accuracy      -4.40 -15.13 -1.44             loses
+        GNPS        final model                    C then rules          accuracy      -3.96  -9.54 -0.27             loses
+        GNPS        final model                    C then rules balanced_accuracy      -4.40 -15.13 -1.44             loses
+        GNPS        final model       C (ties model) then model          accuracy      -2.46  -6.23  0.00 not distinguished
+        GNPS        final model       C (ties model) then model balanced_accuracy      -2.72  -8.48 -0.61             loses
+        GNPS G-train then model                  search G-train          accuracy       0.00   0.00  0.00 not distinguished
+        GNPS G-train then model                  search G-train balanced_accuracy       0.00   0.00  0.00 not distinguished
+        GNPS C-train then model                  search C-train          accuracy       0.00   0.00  0.00 not distinguished
+        GNPS C-train then model                  search C-train balanced_accuracy       0.00   0.00  0.00 not distinguished
+        GNPS       G then model                        search G          accuracy       0.00   0.00  0.00 not distinguished
+        GNPS       G then model                        search G balanced_accuracy       0.00   0.00  0.00 not distinguished
+        GNPS       C then model                        search C          accuracy       0.00   0.00  0.00 not distinguished
+        GNPS       C then model                        search C balanced_accuracy       0.00   0.00  0.00 not distinguished
+    MassBank        final model                  chemical rules          accuracy      44.33  35.33 55.23              wins
+    MassBank        final model                  chemical rules balanced_accuracy      42.79  32.88 51.06              wins
+    MassBank        final model                  search G-train          accuracy      43.63  34.42 52.98              wins
+    MassBank        final model                  search G-train balanced_accuracy      30.02  22.06 35.16              wins
+    MassBank        final model              G-train then model          accuracy      29.24  21.75 37.22              wins
+    MassBank        final model              G-train then model balanced_accuracy      20.11  11.95 25.39              wins
+    MassBank        final model              G-train then rules          accuracy      41.19  31.75 50.72              wins
+    MassBank        final model              G-train then rules balanced_accuracy      28.76  20.48 34.08              wins
+    MassBank        final model G-train (ties model) then model          accuracy      12.08   8.82 16.23              wins
+    MassBank        final model G-train (ties model) then model balanced_accuracy      10.00   7.98 12.02              wins
+    MassBank        final model                  search C-train          accuracy      48.17  39.43 56.74              wins
+    MassBank        final model                  search C-train balanced_accuracy      32.95  27.78 38.34              wins
+    MassBank        final model              C-train then model          accuracy      10.41   6.09 14.84              wins
+    MassBank        final model              C-train then model balanced_accuracy       5.94   1.48  9.43              wins
+    MassBank        final model              C-train then rules          accuracy      39.56  31.28 48.24              wins
+    MassBank        final model              C-train then rules balanced_accuracy      28.49  22.55 34.42              wins
+    MassBank        final model C-train (ties model) then model          accuracy       4.05   2.64  5.76              wins
+    MassBank        final model C-train (ties model) then model balanced_accuracy       2.76   1.18  4.73              wins
+    MassBank        final model                        search G          accuracy      43.51  34.25 52.74              wins
+    MassBank        final model                        search G balanced_accuracy      29.88  21.95 35.12              wins
+    MassBank        final model                    G then model          accuracy      29.36  21.77 37.32              wins
+    MassBank        final model                    G then model balanced_accuracy      20.12  11.97 25.43              wins
+    MassBank        final model                    G then rules          accuracy      41.07  31.57 50.65              wins
+    MassBank        final model                    G then rules balanced_accuracy      28.61  20.41 34.08              wins
+    MassBank        final model       G (ties model) then model          accuracy      12.20   8.92 16.35              wins
+    MassBank        final model       G (ties model) then model balanced_accuracy      10.01   8.02 12.03              wins
+    MassBank        final model                        search C          accuracy      48.17  39.43 56.74              wins
+    MassBank        final model                        search C balanced_accuracy      32.95  27.78 38.34              wins
+    MassBank        final model                    C then model          accuracy      10.41   6.09 14.84              wins
+    MassBank        final model                    C then model balanced_accuracy       5.94   1.48  9.43              wins
+    MassBank        final model                    C then rules          accuracy      39.56  31.28 48.24              wins
+    MassBank        final model                    C then rules balanced_accuracy      28.49  22.55 34.42              wins
+    MassBank        final model       C (ties model) then model          accuracy       4.05   2.64  5.76              wins
+    MassBank        final model       C (ties model) then model balanced_accuracy       2.76   1.18  4.73              wins
+    MassBank G-train then model                  search G-train          accuracy      14.39  11.15 18.22              wins
+    MassBank G-train then model                  search G-train balanced_accuracy       9.91   8.54 11.57              wins
+    MassBank C-train then model                  search C-train          accuracy      37.75  30.89 45.45              wins
+    MassBank C-train then model                  search C-train balanced_accuracy      27.01  23.88 31.72              wins
+    MassBank       G then model                        search G          accuracy      14.16  10.90 17.88              wins
+    MassBank       G then model                        search G balanced_accuracy       9.76   8.39 11.42              wins
+    MassBank       C then model                        search C          accuracy      37.75  30.89 45.45              wins
+    MassBank       C then model                        search C balanced_accuracy      27.01  23.88 31.72              wins
+        NIST        final model                  chemical rules          accuracy      36.58   6.81 63.63              wins
+        NIST        final model                  chemical rules balanced_accuracy      53.32  20.82 64.77              wins
+        NIST        final model                  search G-train          accuracy       2.23  -0.06  7.32 not distinguished
+        NIST        final model                  search G-train balanced_accuracy       2.01  -1.59 15.74 not distinguished
+        NIST        final model              G-train then model          accuracy       2.23  -0.06  7.32 not distinguished
+        NIST        final model              G-train then model balanced_accuracy       2.01  -1.59 15.74 not distinguished
+        NIST        final model              G-train then rules          accuracy       2.23  -0.06  7.32 not distinguished
+        NIST        final model              G-train then rules balanced_accuracy       2.01  -1.59 15.74 not distinguished
+        NIST        final model G-train (ties model) then model          accuracy      -0.30  -1.11  0.00 not distinguished
+        NIST        final model G-train (ties model) then model balanced_accuracy      -0.86  -1.36  0.00 not distinguished
+        NIST        final model                  search C-train          accuracy       1.62  -1.17  7.08 not distinguished
+        NIST        final model                  search C-train balanced_accuracy      -0.57  -7.78  9.53 not distinguished
+        NIST        final model              C-train then model          accuracy       1.62  -1.17  7.08 not distinguished
+        NIST        final model              C-train then model balanced_accuracy      -0.57  -7.78  9.53 not distinguished
+        NIST        final model              C-train then rules          accuracy       1.62  -1.17  7.08 not distinguished
+        NIST        final model              C-train then rules balanced_accuracy      -0.57  -7.78  9.53 not distinguished
+        NIST        final model C-train (ties model) then model          accuracy      -0.30  -1.11  0.00 not distinguished
+        NIST        final model C-train (ties model) then model balanced_accuracy      -0.86  -1.36  0.00 not distinguished
+        NIST        final model                        search G          accuracy       2.23  -0.06  7.32 not distinguished
+        NIST        final model                        search G balanced_accuracy       2.01  -1.59 15.74 not distinguished
+        NIST        final model                    G then model          accuracy       2.23  -0.06  7.32 not distinguished
+        NIST        final model                    G then model balanced_accuracy       2.01  -1.59 15.74 not distinguished
+        NIST        final model                    G then rules          accuracy       2.23  -0.06  7.32 not distinguished
+        NIST        final model                    G then rules balanced_accuracy       2.01  -1.59 15.74 not distinguished
+        NIST        final model       G (ties model) then model          accuracy      -0.30  -1.11  0.00 not distinguished
+        NIST        final model       G (ties model) then model balanced_accuracy      -0.86  -1.36  0.00 not distinguished
+        NIST        final model                        search C          accuracy       1.62  -1.17  7.08 not distinguished
+        NIST        final model                        search C balanced_accuracy      -0.57  -7.78  9.53 not distinguished
+        NIST        final model                    C then model          accuracy       1.62  -1.17  7.08 not distinguished
+        NIST        final model                    C then model balanced_accuracy      -0.57  -7.78  9.53 not distinguished
+        NIST        final model                    C then rules          accuracy       1.62  -1.17  7.08 not distinguished
+        NIST        final model                    C then rules balanced_accuracy      -0.57  -7.78  9.53 not distinguished
+        NIST        final model       C (ties model) then model          accuracy      -0.30  -1.11  0.00 not distinguished
+        NIST        final model       C (ties model) then model balanced_accuracy      -0.86  -1.36  0.00 not distinguished
+        NIST G-train then model                  search G-train          accuracy       0.00   0.00  0.00 not distinguished
+        NIST G-train then model                  search G-train balanced_accuracy       0.00   0.00  0.00 not distinguished
+        NIST C-train then model                  search C-train          accuracy       0.00   0.00  0.00 not distinguished
+        NIST C-train then model                  search C-train balanced_accuracy       0.00   0.00  0.00 not distinguished
+        NIST       G then model                        search G          accuracy       0.00   0.00  0.00 not distinguished
+        NIST       G then model                        search G balanced_accuracy       0.00   0.00  0.00 not distinguished
+        NIST       C then model                        search C          accuracy       0.00   0.00  0.00 not distinguished
+        NIST       C then model                        search C balanced_accuracy       0.00   0.00  0.00 not distinguished
+DONE

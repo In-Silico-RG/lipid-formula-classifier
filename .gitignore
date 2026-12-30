@@ -31,12 +31,14 @@ Thumbs.db
 
 # Large outputs that may be generated (models, out-of-fold probabilities, databases)
 *.npz
+!results/111_splits_predictions.npz
 *.parquet
 *.sdf
 *.msp
 *.mgf
 *.zip
 *.gz
+!results/116_mass_predictions.csv.gz
 *.joblib
 *.Rds
 

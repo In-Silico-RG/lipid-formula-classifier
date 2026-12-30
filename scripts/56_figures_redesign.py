@@ -379,19 +379,34 @@ def fig4():
                    alpha=0.55 if v >= 50 else 0.25)
             lcur[i] += v
             rcur[j] += v
+    def spread(pos, dmin=130, top=0.0):         # 2026-12-07: label centres at least dmin apart (no overlaps);
+        want = [(pos[i][0] + pos[i][1]) / 2 for i in range(8)]   # crowded labels are centred as a group
+        groups = [[i] for i in range(8)]
+        while True:
+            starts = [max(top, np.mean([want[i] - k * dmin for k, i in enumerate(g)])) for g in groups]
+            hit = next((k for k in range(len(groups) - 1)
+                        if starts[k] + len(groups[k]) * dmin > starts[k + 1]), None)
+            if hit is None:
+                break
+            groups[hit:hit + 2] = [groups[hit] + groups[hit + 1]]
+        return [s0 + k * dmin for g, s0 in zip(groups, starts) for k in range(len(g))]
+    LY, RY = spread(L), spread(R)
     for i in range(8):
-        for pos, x, ha, v in ((L, XL, "right", out[i]), (R, XR - W, "left", inn[i])):
+        for pos, x, ha, v, yl in ((L, XL, "right", out[i], LY[i]), (R, XR - W, "left", inn[i], RY[i])):
             y0, y1 = pos[i]
             ax.add_patch(Rectangle((x, y0), W, max(y1 - y0, 2), color=COL[CAT[i]], lw=0))
             if v >= 1:                                   # V_15: every category labelled
                 xt = x - 0.015 if ha == "right" else x + W + 0.015
-                ax.text(xt, (y0 + y1) / 2, f"{CODE[CAT[i]]}  {v}" if ha == "right" else f"{v}  {CODE[CAT[i]]}",
+                if abs(yl - (y0 + y1) / 2) > 25:         # leader line from the block to a moved label
+                    xe, xt = (x, x - 0.045) if ha == "right" else (x + W, x + W + 0.045)
+                    ax.plot([xe, xe + (xt - xe) * 0.75], [(y0 + y1) / 2, yl], color=INK, lw=0.4)
+                ax.text(xt, yl, f"{CODE[CAT[i]]}  {v}" if ha == "right" else f"{v}  {CODE[CAT[i]]}",
                         ha=ha, va="center", fontsize=6.8, color=INK)
     ax.set_xlim(-0.16, 1.16)
     ax.set_ylim(max(L[7][1], R[7][1]) + 30, -90)
     ax.axis("off")
-    ax.text(XL + W / 2, -45, "true category", ha="center", fontsize=7, color=INK, fontweight="bold")
-    ax.text(XR - W / 2, -45, "assigned category", ha="center", fontsize=7, color=INK, fontweight="bold")
+    ax.text(XL + W / 2, -95, "true category", ha="center", fontsize=7, color=INK, fontweight="bold")
+    ax.text(XR - W / 2, -95, "assigned category", ha="center", fontsize=7, color=INK, fontweight="bold")
     pr, prf, prs = int(cnt[6].sum()), int(cnt[6, 5]), int(cnt[6, 7])
     # V_15: the summary sentence is in the caption, not inside the plot
     tag(ax, 0, x=0.0, y=1.0)
