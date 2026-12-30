@@ -1,0 +1,63 @@
+set,task,method,metric,final_minus_method,low,high,final_model
+GNPS,category,1-NN (T12),accuracy,13.356428021555061,2.6183131837863662,23.480489272016136,wins
+GNPS,category,1-NN (T12),balanced_accuracy,11.824512842199383,3.7907389282074337,16.075048360601805,wins
+GNPS,category,5-NN (T12),accuracy,13.125481139337964,2.506275538067759,22.9633433176437,wins
+GNPS,category,5-NN (T12),balanced_accuracy,12.96104469964861,7.362966241132901,19.03774755157562,wins
+GNPS,category,boosted trees (R2C),accuracy,0.8852963818321768,-0.9262916980185857,3.7039078770059928,not distinguished
+GNPS,category,boosted trees (R2C),balanced_accuracy,1.0184767913474673,-0.8655951558552182,5.931942053929995,not distinguished
+GNPS,category,boosted trees balanced (R2C),accuracy,0.4234026173980112,-0.8421905623397983,2.544350982921185,not distinguished
+GNPS,category,boosted trees balanced (R2C),balanced_accuracy,0.5188779654669986,-0.8170492808476204,4.098052396847991,not distinguished
+GNPS,category,RF balanced on Mitchell R1,accuracy,1.732101616628185,-0.14154657713820634,5.612699208286856,not distinguished
+GNPS,category,RF balanced on Mitchell R1,balanced_accuracy,1.64805634837181,-0.2907765286040238,7.83809192407513,not distinguished
+GNPS,category,RF plain on Mitchell R1,accuracy,1.963048498845282,0.054827164292822785,6.03783499737255,wins
+GNPS,category,RF plain on Mitchell R1,balanced_accuracy,2.2122077011667045,-0.12596194608431116,9.811659308186663,not distinguished
+GNPS,category,look-up / most common label,accuracy,93.7259430331024,87.10797319782347,97.71741475623342,wins
+GNPS,category,look-up / most common label,balanced_accuracy,95.59886954567536,84.87153802525714,98.55999342919097,wins
+GNPS,category,chemical rules,accuracy,24.441878367975377,5.201111089266319,45.295402535223154,wins
+GNPS,category,chemical rules,balanced_accuracy,29.22062108540797,8.089145046515581,46.30233778090001,wins
+MassBank,category,1-NN (T12),accuracy,5.526468877254231,3.331195963755474,7.720688197819806,wins
+MassBank,category,1-NN (T12),balanced_accuracy,6.093120663388746,1.6036028831205458,8.952832384609946,wins
+MassBank,category,5-NN (T12),accuracy,2.7923211169284485,1.1438134379475755,4.518188540201256,wins
+MassBank,category,5-NN (T12),balanced_accuracy,4.4736196998717475,2.1336339773219133,8.326424732428361,wins
+MassBank,category,boosted trees (R2C),accuracy,-0.7562536358347813,-1.6922359221466088,0.2949533431793943,not distinguished
+MassBank,category,boosted trees (R2C),balanced_accuracy,-1.6027142854737804,-3.3262809318199773,-0.008937266713816018,loses
+MassBank,category,boosted trees balanced (R2C),accuracy,-0.7562536358347813,-1.977976174050675,0.4632655509661105,not distinguished
+MassBank,category,boosted trees balanced (R2C),balanced_accuracy,-2.4705174321755266,-4.563194049424135,-0.7911751248537157,loses
+MassBank,category,RF balanced on Mitchell R1,accuracy,0.2520845452782794,-0.49751243781094023,1.034667931481899,not distinguished
+MassBank,category,RF balanced on Mitchell R1,balanced_accuracy,1.199489207311828,-0.08957506376770681,4.339610546154533,not distinguished
+MassBank,category,RF plain on Mitchell R1,accuracy,0.2908667830133993,-0.5629147634232534,1.0652649259532019,not distinguished
+MassBank,category,RF plain on Mitchell R1,balanced_accuracy,1.5281298774535088,0.0539081997929376,4.307888211791795,wins
+MassBank,category,look-up / most common label,accuracy,69.57533449680048,58.23214264683367,79.24943855760465,wins
+MassBank,category,look-up / most common label,balanced_accuracy,69.25363749446439,61.963529021855585,73.16728024248098,wins
+MassBank,category,chemical rules,accuracy,44.3280977312391,35.32544616569539,55.233592458497284,wins
+MassBank,category,chemical rules,balanced_accuracy,42.79493454814836,32.88275208128493,51.063467260630865,wins
+NIST,category,1-NN (T12),accuracy,12.563323201621074,1.71924689666625,23.80986688623576,wins
+NIST,category,1-NN (T12),balanced_accuracy,14.089468359009572,-0.5824121315192847,23.270350711864992,not distinguished
+NIST,category,5-NN (T12),accuracy,6.78824721377913,0.0,14.33419540229884,not distinguished
+NIST,category,5-NN (T12),balanced_accuracy,9.157318930895997,-2.9116465863453698,12.091959160093554,not distinguished
+NIST,category,boosted trees (R2C),accuracy,-0.5065856129685926,-1.9356652813510422,0.32901555817403005,not distinguished
+NIST,category,boosted trees (R2C),balanced_accuracy,-0.5747126436781542,-6.483134920634934,2.5026041666666528,not distinguished
+NIST,category,boosted trees balanced (R2C),accuracy,-0.20263424518742568,-1.3888888888888715,0.8499794193845098,not distinguished
+NIST,category,boosted trees balanced (R2C),balanced_accuracy,-1.4367816091953927,-8.333333333333329,0.0,not distinguished
+NIST,category,RF balanced on Mitchell R1,accuracy,0.5065856129685926,-0.09265194681858836,1.6481305449936707,not distinguished
+NIST,category,RF balanced on Mitchell R1,balanced_accuracy,0.8620689655172526,-0.3705808080808182,6.949404761904747,not distinguished
+NIST,category,RF plain on Mitchell R1,accuracy,0.4052684903748798,0.0,1.4389527339167605,not distinguished
+NIST,category,RF plain on Mitchell R1,balanced_accuracy,1.1494252873563227,0.0,6.949404761904747,not distinguished
+NIST,category,look-up / most common label,accuracy,94.93414387031409,83.07211714181287,99.39181714859505,wins
+NIST,category,look-up / most common label,balanced_accuracy,96.83908045977012,88.19444444444446,98.76543209876543,wins
+NIST,category,chemical rules,accuracy,36.575481256332324,6.812932604735878,63.62721717351436,wins
+NIST,category,chemical rules,balanced_accuracy,53.3201772607672,20.81944444444444,64.76687369173932,wins
+NIST,class,1-NN (T12),accuracy,26.950354609929086,8.973367697594492,39.89756690997569,wins
+NIST,class,1-NN (T12),balanced_accuracy,31.348765142082264,16.705180120665574,43.59769244289447,wins
+NIST,class,5-NN (T12),accuracy,22.39108409321176,5.642285142285135,34.139341307206166,wins
+NIST,class,5-NN (T12),balanced_accuracy,28.20210895939951,9.815075704280678,39.53464520444846,wins
+NIST,class,boosted trees (R2C),accuracy,-1.3171225937183522,-4.295953187705771,0.7665816896998914,not distinguished
+NIST,class,boosted trees (R2C),balanced_accuracy,0.8328333373332981,-8.528265107212476,1.7666543982333422,not distinguished
+NIST,class,boosted trees balanced (R2C),accuracy,-0.40526849037486556,-4.320987654320987,2.106253420908582,not distinguished
+NIST,class,boosted trees balanced (R2C),balanced_accuracy,0.024879800961613796,-8.966861598440545,1.5707728101615999,not distinguished
+NIST,class,RF balanced on Mitchell R1,accuracy,4.5592705167173335,-2.7163952745849036,11.704159355428057,not distinguished
+NIST,class,RF balanced on Mitchell R1,balanced_accuracy,2.9263765889872957,-1.1017153665895125,8.667422114402449,not distinguished
+NIST,class,RF plain on Mitchell R1,accuracy,3.4447821681864355,-3.615306999140838,10.014708376273536,not distinguished
+NIST,class,RF plain on Mitchell R1,balanced_accuracy,2.88343693250458,-0.3207062795878734,8.394475529679616,not distinguished
+NIST,class,look-up / most common label,accuracy,86.52482269503547,76.58957121039302,95.55808080808079,wins
+NIST,class,look-up / most common label,balanced_accuracy,90.36975704194367,80.31164193338783,93.4895774382192,wins

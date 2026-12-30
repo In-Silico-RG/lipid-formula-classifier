@@ -1,0 +1,118 @@
+112 — SIMPLE METHODS ON THE INDEPENDENT SETS (docs/08_hard_test_baselines_plan.md). POST HOC.
+
+######## GNPS, category: 866 formulas; 11,387 entries withheld; labels with >= 20 formulas 3
+  CHECK seed 0 predictions identical to script 44: 866 of 866
+  final model (RF balanced, R2C)   accuracy  95.23  balanced_accuracy  95.60
+    CHECK final model: 95.23 against published 95.23
+  1-NN (T12)                       accuracy  81.87  balanced_accuracy  83.77
+  5-NN (T12)                       accuracy  82.10  balanced_accuracy  82.64
+  boosted trees (R2C)              accuracy  94.34  balanced_accuracy  94.58
+  boosted trees balanced (R2C)     accuracy  94.80  balanced_accuracy  95.08
+  RF balanced on Mitchell R1       accuracy  93.49  balanced_accuracy  93.95
+  RF plain on Mitchell R1          accuracy  93.26  balanced_accuracy  93.39
+  look-up / most common label      accuracy   1.50  balanced_accuracy   0.00
+  chemical rules                   accuracy  70.79  balanced_accuracy  66.38
+
+######## MassBank, category: 1,719 formulas; 18,646 entries withheld; labels with >= 20 formulas 7
+  CHECK seed 0 predictions identical to script 44: 1719 of 1719
+  final model (RF balanced, R2C)   accuracy  87.55  balanced_accuracy  83.54
+    CHECK final model: 87.55 against published 87.55
+  1-NN (T12)                       accuracy  82.02  balanced_accuracy  77.45
+  5-NN (T12)                       accuracy  84.76  balanced_accuracy  79.07
+  boosted trees (R2C)              accuracy  88.31  balanced_accuracy  85.14
+  boosted trees balanced (R2C)     accuracy  88.31  balanced_accuracy  86.01
+  RF balanced on Mitchell R1       accuracy  87.30  balanced_accuracy  82.34
+  RF plain on Mitchell R1          accuracy  87.26  balanced_accuracy  82.01
+  look-up / most common label      accuracy  17.98  balanced_accuracy  14.29
+  chemical rules                   accuracy  43.22  balanced_accuracy  40.74
+
+######## NIST, category: 329 formulas; 5,842 entries withheld; labels with >= 20 formulas 4
+  CHECK seed 0 predictions identical to script 44: 329 of 329
+  final model (RF balanced, R2C)   accuracy  98.58  balanced_accuracy  96.84
+    CHECK final model: 98.58 against published 98.58
+  1-NN (T12)                       accuracy  86.02  balanced_accuracy  82.75
+  5-NN (T12)                       accuracy  91.79  balanced_accuracy  87.68
+  boosted trees (R2C)              accuracy  99.09  balanced_accuracy  97.41
+  boosted trees balanced (R2C)     accuracy  98.78  balanced_accuracy  98.28
+  RF balanced on Mitchell R1       accuracy  98.07  balanced_accuracy  95.98
+  RF plain on Mitchell R1          accuracy  98.18  balanced_accuracy  95.69
+  look-up / most common label      accuracy   3.65  balanced_accuracy   0.00
+  chemical rules                   accuracy  62.01  balanced_accuracy  43.52
+
+######## NIST, class: 329 formulas; 5,842 entries withheld; labels with >= 20 formulas 6
+  CHECK seed 0 predictions identical to script 44: 329 of 329
+  final model (RF balanced, R2C)   accuracy  86.52  balanced_accuracy  90.37
+    CHECK final model: 86.52 against published 86.52
+  1-NN (T12)                       accuracy  59.57  balanced_accuracy  59.02
+  5-NN (T12)                       accuracy  64.13  balanced_accuracy  62.17
+  boosted trees (R2C)              accuracy  87.84  balanced_accuracy  89.54
+  boosted trees balanced (R2C)     accuracy  86.93  balanced_accuracy  90.34
+  RF balanced on Mitchell R1       accuracy  81.97  balanced_accuracy  87.44
+  RF plain on Mitchell R1          accuracy  83.08  balanced_accuracy  87.49
+  look-up / most common label      accuracy   0.00  balanced_accuracy   0.00
+
+PAIRED DIFFERENCES, final model minus method (points, 95 % interval over families)
+     set     task                       method            metric  final_minus_method   low  high       final_model
+    GNPS category                   1-NN (T12)          accuracy               13.36  2.62 23.48              wins
+    GNPS category                   1-NN (T12) balanced_accuracy               11.82  3.79 16.08              wins
+    GNPS category                   5-NN (T12)          accuracy               13.13  2.51 22.96              wins
+    GNPS category                   5-NN (T12) balanced_accuracy               12.96  7.36 19.04              wins
+    GNPS category          boosted trees (R2C)          accuracy                0.89 -0.93  3.70 not distinguished
+    GNPS category          boosted trees (R2C) balanced_accuracy                1.02 -0.87  5.93 not distinguished
+    GNPS category boosted trees balanced (R2C)          accuracy                0.42 -0.84  2.54 not distinguished
+    GNPS category boosted trees balanced (R2C) balanced_accuracy                0.52 -0.82  4.10 not distinguished
+    GNPS category   RF balanced on Mitchell R1          accuracy                1.73 -0.14  5.61 not distinguished
+    GNPS category   RF balanced on Mitchell R1 balanced_accuracy                1.65 -0.29  7.84 not distinguished
+    GNPS category      RF plain on Mitchell R1          accuracy                1.96  0.05  6.04              wins
+    GNPS category      RF plain on Mitchell R1 balanced_accuracy                2.21 -0.13  9.81 not distinguished
+    GNPS category  look-up / most common label          accuracy               93.73 87.11 97.72              wins
+    GNPS category  look-up / most common label balanced_accuracy               95.60 84.87 98.56              wins
+    GNPS category               chemical rules          accuracy               24.44  5.20 45.30              wins
+    GNPS category               chemical rules balanced_accuracy               29.22  8.09 46.30              wins
+MassBank category                   1-NN (T12)          accuracy                5.53  3.33  7.72              wins
+MassBank category                   1-NN (T12) balanced_accuracy                6.09  1.60  8.95              wins
+MassBank category                   5-NN (T12)          accuracy                2.79  1.14  4.52              wins
+MassBank category                   5-NN (T12) balanced_accuracy                4.47  2.13  8.33              wins
+MassBank category          boosted trees (R2C)          accuracy               -0.76 -1.69  0.29 not distinguished
+MassBank category          boosted trees (R2C) balanced_accuracy               -1.60 -3.33 -0.01             loses
+MassBank category boosted trees balanced (R2C)          accuracy               -0.76 -1.98  0.46 not distinguished
+MassBank category boosted trees balanced (R2C) balanced_accuracy               -2.47 -4.56 -0.79             loses
+MassBank category   RF balanced on Mitchell R1          accuracy                0.25 -0.50  1.03 not distinguished
+MassBank category   RF balanced on Mitchell R1 balanced_accuracy                1.20 -0.09  4.34 not distinguished
+MassBank category      RF plain on Mitchell R1          accuracy                0.29 -0.56  1.07 not distinguished
+MassBank category      RF plain on Mitchell R1 balanced_accuracy                1.53  0.05  4.31              wins
+MassBank category  look-up / most common label          accuracy               69.58 58.23 79.25              wins
+MassBank category  look-up / most common label balanced_accuracy               69.25 61.96 73.17              wins
+MassBank category               chemical rules          accuracy               44.33 35.33 55.23              wins
+MassBank category               chemical rules balanced_accuracy               42.79 32.88 51.06              wins
+    NIST category                   1-NN (T12)          accuracy               12.56  1.72 23.81              wins
+    NIST category                   1-NN (T12) balanced_accuracy               14.09 -0.58 23.27 not distinguished
+    NIST category                   5-NN (T12)          accuracy                6.79  0.00 14.33 not distinguished
+    NIST category                   5-NN (T12) balanced_accuracy                9.16 -2.91 12.09 not distinguished
+    NIST category          boosted trees (R2C)          accuracy               -0.51 -1.94  0.33 not distinguished
+    NIST category          boosted trees (R2C) balanced_accuracy               -0.57 -6.48  2.50 not distinguished
+    NIST category boosted trees balanced (R2C)          accuracy               -0.20 -1.39  0.85 not distinguished
+    NIST category boosted trees balanced (R2C) balanced_accuracy               -1.44 -8.33  0.00 not distinguished
+    NIST category   RF balanced on Mitchell R1          accuracy                0.51 -0.09  1.65 not distinguished
+    NIST category   RF balanced on Mitchell R1 balanced_accuracy                0.86 -0.37  6.95 not distinguished
+    NIST category      RF plain on Mitchell R1          accuracy                0.41  0.00  1.44 not distinguished
+    NIST category      RF plain on Mitchell R1 balanced_accuracy                1.15  0.00  6.95 not distinguished
+    NIST category  look-up / most common label          accuracy               94.93 83.07 99.39              wins
+    NIST category  look-up / most common label balanced_accuracy               96.84 88.19 98.77              wins
+    NIST category               chemical rules          accuracy               36.58  6.81 63.63              wins
+    NIST category               chemical rules balanced_accuracy               53.32 20.82 64.77              wins
+    NIST    class                   1-NN (T12)          accuracy               26.95  8.97 39.90              wins
+    NIST    class                   1-NN (T12) balanced_accuracy               31.35 16.71 43.60              wins
+    NIST    class                   5-NN (T12)          accuracy               22.39  5.64 34.14              wins
+    NIST    class                   5-NN (T12) balanced_accuracy               28.20  9.82 39.53              wins
+    NIST    class          boosted trees (R2C)          accuracy               -1.32 -4.30  0.77 not distinguished
+    NIST    class          boosted trees (R2C) balanced_accuracy                0.83 -8.53  1.77 not distinguished
+    NIST    class boosted trees balanced (R2C)          accuracy               -0.41 -4.32  2.11 not distinguished
+    NIST    class boosted trees balanced (R2C) balanced_accuracy                0.02 -8.97  1.57 not distinguished
+    NIST    class   RF balanced on Mitchell R1          accuracy                4.56 -2.72 11.70 not distinguished
+    NIST    class   RF balanced on Mitchell R1 balanced_accuracy                2.93 -1.10  8.67 not distinguished
+    NIST    class      RF plain on Mitchell R1          accuracy                3.44 -3.62 10.01 not distinguished
+    NIST    class      RF plain on Mitchell R1 balanced_accuracy                2.88 -0.32  8.39 not distinguished
+    NIST    class  look-up / most common label          accuracy               86.52 76.59 95.56              wins
+    NIST    class  look-up / most common label balanced_accuracy               90.37 80.31 93.49              wins
+DONE

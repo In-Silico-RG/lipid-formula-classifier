@@ -20,6 +20,8 @@ manifest. A "DIFFERENT" line means the source was updated after the paper's vers
 | `chemical_data.tsv.gz`, `chebi_lite.obo.gz` | ChEBI | CC BY 4.0 | negatives N2 + ontology to filter lipids |
 | `coconut_csv_lite-09-2026.zip` | COCONUT | CC0 / depends on release | negatives N3 |
 | `refmet.csv` | Metabolomics Workbench (RefMet) | see source | negatives N1 |
+| `refmet_2026-12-26.csv` | Metabolomics Workbench (RefMet) | see source | lipid formulas not listed in LIPID MAPS (`99`) |
+| `comp_db_2026-11-16.zip` | LIPID MAPS COMP_DB | CC BY 4.0 | composition search (`105`) |
 
 ## Experimental spectra (`spectra/`)
 
