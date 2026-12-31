@@ -58,3 +58,14 @@ reproducibility/output_*.txt
 
 # Files outside the project
 *.pptx
+
+# Derived datasets of the paper (see data/README.md)
+!data/master.parquet
+!data/master_before_audit.parquet
+!data/lmsd_extended.csv
+!data/n4_adversarial.csv
+!data/hmdb_test.csv
+!data/spectra/
+data/spectra/*
+!data/spectra/formulas_experimental.csv
+!data/spectra/formulas_massbank.csv

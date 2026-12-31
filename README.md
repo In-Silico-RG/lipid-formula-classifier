@@ -30,7 +30,7 @@ probability and the 95 % prediction set, plus whether the formula resembles any 
 | `scripts/` | the whole pipeline. `01`–`29`: data, upper limit, leakage and benchmark analyses; `merged_common.py` and `30`–`55`: the protocol of the paper (`docs/PIPELINE_SPEC.md`); `49` trains the released classifier |
 | `results/` | the log and table written by each script; every number of the paper traces to one of them |
 | `figures/` | figures of the paper |
-| `data/` | sources are not redistributed (licences, size): `README.md` and `MANIFEST.csv` list them and `download_data.sh` fetches them; `NIST/` and `HMDB/` hold small versioned pieces |
+| `data/` | the datasets of the paper (formula table, LIPID MAPS entries, artificial non-lipids, formulas of the independent sets), described in `README.md` there; the source databases are not redistributed: `MANIFEST.csv` lists them and `download_data.sh` fetches them |
 | `reproducibility/` | `reproduce_merged.sh` (pipeline in order), `cluster/` (SLURM jobs); see `RUN_ON_A_CLUSTER.md` |
 
 ## Lipid formulas not listed in LIPID MAPS
@@ -79,7 +79,7 @@ Post hoc; rules in `docs/10_followup_analyses_plan.md`.
 ## Archive
 
 A copy of the repository and the trained classifier are archived at Zenodo:
-https://doi.org/10.5281/zenodo.25814980.
+https://doi.org/10.5281/zenodo.25841188.
 
 ## Licence
 
@@ -87,6 +87,9 @@ MIT (code, `LICENSE`). Derived datasets, result files (`results/`) and the train
 Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). The
 source databases keep their own licences (`data/README.md`) and are not redistributed.
 
-One file is **not covered by CC BY 4.0**: `results/116_measured_ions.csv`, the precursor m/z read
+One result file is **not covered by CC BY 4.0**: `results/116_measured_ions.csv`, the precursor m/z read
 from GNPS and MassBank spectra. Its MassBank rows (column `set`) are shared under CC BY-SA, as the
 source records; its GNPS rows keep the terms of their source libraries.
+
+Some datasets of `data/` also keep the licence of their source: MassBank formulas (CC BY-SA), GNPS
+formulas (source terms) and the HMDB test set (CC BY-NC 4.0). See `data/README.md`.

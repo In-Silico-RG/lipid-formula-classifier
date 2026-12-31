@@ -1,0 +1,1918 @@
+formula,n_metabolites,accessions,super_classes,statuses
+C100H132N26O13,1,HMDB0253471,Organic Polymers,detected
+C101H130N48O56P10,1,HMDB0250441,Organic oxygen compounds,detected
+C103H147N27O37S5,1,HMDB0257491,Organic Polymers,detected
+C104H168N34O20S,1,HMDB0257332,Organic Polymers,detected
+C108H182O91,1,HMDB0059954,Organic Polymers,expected
+C10F20O5,1,HMDB0256312,Organoheterocyclic compounds,detected
+C10H10Cl3NO2,1,HMDB0247734,Benzenoids,detected
+C10H10F3N3,1,HMDB0247177,Benzenoids,detected
+C10H10NO5S,1,HMDB0304913,Organic acids and derivatives,expected
+C10H11Cl2NO2S,1,HMDB0247134,Benzenoids,detected
+C10H11ClN4O5,1,HMDB0247428,"Nucleosides, nucleotides, and analogues",detected
+C10H11FN4O3,1,HMDB0245537,"Nucleosides, nucleotides, and analogues",detected
+C10H11N8O6P,1,HMDB0247425,"Nucleosides, nucleotides, and analogues",detected
+C10H12FNO,2,HMDB0245872;HMDB0252298,Organic oxygen compounds,detected
+C10H12FeN2Na2O8,1,HMDB0303323,Organic acids and derivatives,expected
+C10H12N2S2,1,HMDB0247512,Organoheterocyclic compounds,detected
+C10H12N3O4PS,1,HMDB0248808,Organoheterocyclic compounds,detected
+C10H12N3O6SSe,1,HMDB0304374,Organic acids and derivatives,expected
+C10H12O4S,1,HMDB0256670,Benzenoids,detected
+C10H12S8,1,HMDB0249322,Organoheterocyclic compounds,detected
+C10H13Cl2N,1,HMDB0255248,Organic nitrogen compounds,detected
+C10H13Cl2NO,1,HMDB0253255,Organic nitrogen compounds,detected
+C10H13ClNO5PS,1,HMDB0252039,Organic acids and derivatives,detected
+C10H13FN2O4S,1,HMDB0243787,"Nucleosides, nucleotides, and analogues",detected
+C10H13FN2O7,1,HMDB0258079,Organic oxygen compounds,detected
+C10H13I2NO,1,HMDB0256410,Organic nitrogen compounds,detected
+C10H13N3O6S2,1,HMDB0304477,Organic acids and derivatives,expected
+C10H14ClN5,1,HMDB0257651,Benzenoids,detected
+C10H14ClN5O3,1,HMDB0247044,"Nucleosides, nucleotides, and analogues",detected
+C10H14FN5O2,1,HMDB0245591,Organoheterocyclic compounds,detected
+C10H14FNO3S,1,HMDB0252315,Benzenoids,detected
+C10H14N5Na2O8P,1,HMDB0304828,Organoheterocyclic compounds,expected
+C10H14N5O5,1,HMDB0061067,"Nucleosides, nucleotides, and analogues",expected
+C10H14N5O6PS,1,HMDB0248006,"Nucleosides, nucleotides, and analogues",detected
+C10H14N6O5,1,HMDB0247416,"Nucleosides, nucleotides, and analogues",detected
+C10H14O7,1,HMDB0259257,Organic acids and derivatives,detected
+C10H15N3O6S4,1,HMDB0252823,Organic acids and derivatives,detected
+C10H15N3O8S,1,HMDB0252820,Organic acids and derivatives,detected
+C10H15N7OS,1,HMDB0255201,Organoheterocyclic compounds,detected
+C10H15NO10,1,HMDB0252772,Organic acids and derivatives,detected
+C10H15NO5S,1,HMDB0257905,Benzenoids,detected
+C10H15NO6S,1,HMDB0240719,Organic acids and derivatives,detected
+C10H15O4PS,1,HMDB0252225,Benzenoids,detected
+C10H16N2O3S2,1,HMDB0249230,Organoheterocyclic compounds,detected
+C10H16N2O6S2,2,HMDB0242531;HMDB0257578,Organic acids and derivatives,detected
+C10H16N3O13P3,1,HMDB0250517,"Nucleosides, nucleotides, and analogues",detected
+C10H16N4O8S,1,HMDB0257410,Organic acids and derivatives,detected
+C10H16O5S,2,HMDB0304052;HMDB0304110,Organic acids and derivatives,expected
+C10H18N2O7,1,HMDB0244676,Organic acids and derivatives,detected
+C10H18N4O4S3,1,HMDB0259010,Organic acids and derivatives,detected
+C10H18O2S2,1,HMDB0258899,Organoheterocyclic compounds,detected
+C10H18S,1,HMDB0032251,Organoheterocyclic compounds,expected
+C10H19O12P,1,HMDB0256690,Organic oxygen compounds,detected
+C10H19O5PS,1,HMDB0257328,Organic acids and derivatives,detected
+C10H20N3PS,1,HMDB0259536,Organoheterocyclic compounds,detected
+C10H20N8OP2S,1,HMDB0258354,Organoheterocyclic compounds,detected
+C10H22N2O3S,1,HMDB0255703,Organic nitrogen compounds,detected
+C10H22NO2PS,1,HMDB0249739,Organic nitrogen compounds,detected
+C10H22O3S,1,HMDB0250916,Organic acids and derivatives,detected
+C10H22S,1,HMDB0243855,Organosulfur compounds,detected
+C10H26N6O2,1,HMDB0258418,Organic nitrogen compounds,detected
+C10H2Cl6,1,HMDB0253121,Benzenoids,detected
+C10H2O6,1,HMDB0247561,Organoheterocyclic compounds,detected
+C10H4Cl4,1,HMDB0244114,Benzenoids,detected
+C10H5F18NO3S,1,HMDB0258138,Organohalogen compounds,detected
+C10H5FN2O,1,HMDB0247430,Organoheterocyclic compounds,detected
+C10H5N3O2,1,HMDB0245723,Benzenoids,detected
+C10H6Cl6,1,HMDB0250092,Organohalogen compounds,detected
+C10H6FNO3,1,HMDB0252392,Organoheterocyclic compounds,detected
+C10H6N8O3,1,HMDB0257682,Organoheterocyclic compounds,detected
+C10H6N8O4,1,HMDB0257773,Organoheterocyclic compounds,detected
+C10H6N8S2,1,HMDB0257704,Organoheterocyclic compounds,detected
+C10H7Cl3N2O3S,1,HMDB0245474,Benzenoids,detected
+C10H7N9O2,1,HMDB0257944,Organoheterocyclic compounds,detected
+C10H7N9S2,1,HMDB0257640,Organoheterocyclic compounds,detected
+C10H7O3P,1,HMDB0255447,Benzenoids,detected
+C10H8F2O3,1,HMDB0060951,Organic oxygen compounds,expected
+C10H8IN3O,1,HMDB0247325,Organoheterocyclic compounds,detected
+C10H8N10,1,HMDB0260431,Organoheterocyclic compounds,detected
+C10H8N10O,1,HMDB0257732,Organoheterocyclic compounds,detected
+C10H8O7S2,1,HMDB0244428,Benzenoids,detected
+C10H9Cl2NO4,1,HMDB0246925,Benzenoids,detected
+C10H9N3O8,1,HMDB0250529,Organic acids and derivatives,detected
+C10H9N7O2,1,HMDB0257910,Organoheterocyclic compounds,detected
+C10H9NO6S2,2,HMDB0244536;HMDB0247528,Benzenoids,detected
+C10H9NO7S2,1,HMDB0247626,Benzenoids,detected
+C10H9NO9S3,1,HMDB0253816,Benzenoids,detected
+C112H165N27O36,1,HMDB0246934,Organic Polymers,detected
+C112H174N36O27,1,HMDB0255565,Organic Polymers,detected
+C114H192O96,1,HMDB0059955,Organic Polymers,expected
+C115H160N26O32S4,1,HMDB0251798,Organic Polymers,detected
+C118H174N34O35S,1,HMDB0249141,"Nucleosides, nucleotides, and analogues",detected
+C11H10Cl2N2O5,1,HMDB0250945,Organic oxygen compounds,detected
+C11H10FNO3S,1,HMDB0252317,Organoheterocyclic compounds,detected
+C11H11Cl2NO5S,1,HMDB0257389,Organoheterocyclic compounds,detected
+C11H11FO3,1,HMDB0252028,Organic oxygen compounds,detected
+C11H11NO5S,1,HMDB0255408,Benzenoids,detected
+C11H11NO7S,1,HMDB0246581,Organic acids and derivatives,detected
+C11H12Cl3N3,1,HMDB0258039,Benzenoids,detected
+C11H12F3N3,1,HMDB0249487,Benzenoids,detected
+C11H12Na4O8P2,1,HMDB0303324,Benzenoids,expected
+C11H13ClN4O4S,1,HMDB0250888,Organic acids and derivatives,detected
+C11H13O4,1,HMDB0304223,Organoheterocyclic compounds,expected
+C11H14ClN3O2,1,HMDB0246171,Organoheterocyclic compounds,detected
+C11H14ClNO3S,1,HMDB0061153,Organoheterocyclic compounds,expected
+C11H14N2O6S2,1,HMDB0247681,Organic acids and derivatives,detected
+C11H14N2S2,1,HMDB0256529,Organoheterocyclic compounds,detected
+C11H16ClNO2,1,HMDB0244475,Benzenoids,detected
+C11H16ClO3PS3,1,HMDB0249643,Benzenoids,detected
+C11H16INO,1,HMDB0254785,Benzenoids,detected
+C11H16NO2PS2,1,HMDB0253003,Benzenoids,detected
+C11H16O11,1,HMDB0252787,Organic oxygen compounds,detected
+C11H17N2NaO3,1,HMDB0304826,Organoheterocyclic compounds,expected
+C11H17N3O8S2,1,HMDB0250714,Organic acids and derivatives,detected
+C11H17N3O9S,1,HMDB0252817,Organic acids and derivatives,detected
+C11H17N5O10P2S,1,HMDB0245196,"Nucleosides, nucleotides, and analogues",detected
+C11H17NO10,1,HMDB0254974,Organic acids and derivatives,detected
+C11H18FNO5,1,HMDB0249331,Organic acids and derivatives,detected
+C11H18N5O13P3S,1,HMDB0245197,"Nucleosides, nucleotides, and analogues",detected
+C11H18NO3P,1,HMDB0251236,Benzenoids,detected
+C11H18O5S,2,HMDB0304053;HMDB0304111,Organic acids and derivatives,expected
+C11H19F3OS,1,HMDB0247568,Organic oxygen compounds,detected
+C11H19NO9S,1,HMDB0258276,Organic oxygen compounds,detected
+C11H20NO5P,1,HMDB0254231,Organic acids and derivatives,detected
+C11H20O35S8,1,HMDB0247868,Organic oxygen compounds,detected
+C11H24OS,1,HMDB0244367,Organosulfur compounds,detected
+C11H6N4O10,1,HMDB0259718,Organoheterocyclic compounds,detected
+C11H7N5O4,2,HMDB0242495;HMDB0259953,Organoheterocyclic compounds,detected
+C11H7N7,1,HMDB0246373,Organoheterocyclic compounds,detected
+C11H8N8S2,1,HMDB0260403,Organoheterocyclic compounds,detected
+C11H8Na2O8S2,1,HMDB0303325,Benzenoids,expected
+C11H9ClF3NO2,1,HMDB0252172,Benzenoids,detected
+C11H9FN2O2,1,HMDB0243881,Organoheterocyclic compounds,detected
+C11H9NO2S2,1,HMDB0253770,Organoheterocyclic compounds,detected
+C11H9NO4S2,1,HMDB0246719,Organic oxygen compounds,detected
+C120H188N34O35S,1,HMDB0246917,Organic Polymers,detected
+C121H190N34O35,1,HMDB0244511,Organic Polymers,detected
+C126H197N37O32S2,1,HMDB0252646,Organic Polymers,detected
+C128H205N45O39S2,1,HMDB0247558,Organic Polymers,detected
+C129H224N38O31,1,HMDB0248514,Organic Polymers,detected
+C12H10Cl4N4,1,HMDB0258055,Benzenoids,detected
+C12H10F17NO3S,1,HMDB0244755,Organohalogen compounds,detected
+C12H10Hg,1,HMDB0240293,Benzenoids,expected
+C12H10O13,1,HMDB0248653,Organic acids and derivatives,detected
+C12H11Cl3N2,1,HMDB0258676,Alkaloids and derivatives,detected
+C12H11N3S2,1,HMDB0246324,Organoheterocyclic compounds,detected
+C12H11N7O,1,HMDB0246440,Organoheterocyclic compounds,detected
+C12H11P,1,HMDB0251460,Benzenoids,detected
+C12H12N2O4S2,1,HMDB0258411,Organoheterocyclic compounds,detected
+C12H13NO3S3,1,HMDB0254711,Organic acids and derivatives,detected
+C12H14Cl3O3PS,1,HMDB0248751,Benzenoids,detected
+C12H14N2O12,1,HMDB0251707,Organic acids and derivatives,detected
+C12H14N4O8,3,HMDB0243583;HMDB0244332;HMDB0245252,Organoheterocyclic compounds,detected
+C12H14N8O6,1,HMDB0258044,Organic oxygen compounds,detected
+C12H14O13,4,HMDB0252489;HMDB0252775;HMDB0257792;HMDB0257858,Organic acids and derivatives,detected
+C12H15F3N2O,1,HMDB0255206,Benzenoids,detected
+C12H15FN2O4,1,HMDB0252180,Organoheterocyclic compounds,detected
+C12H16Ca3O14,1,HMDB0303432,Organic acids and derivatives,expected
+C12H16CaO12,1,HMDB0304830,Organoheterocyclic compounds,expected
+C12H16F3NS,1,HMDB0259085,Benzenoids,detected
+C12H17N3O5S3,1,HMDB0250418,Organoheterocyclic compounds,detected
+C12H17N7O5,1,HMDB0247526,Organic acids and derivatives,detected
+C12H18BNO2,1,HMDB0062187,Benzenoids,expected
+C12H18Cl2NO3P,1,HMDB0253167,Benzenoids,detected
+C12H18ClNOS,1,HMDB0302411,Organic nitrogen compounds,expected
+C12H18NO4PS2,1,HMDB0253050,Organic acids and derivatives,detected
+C12H19Cl3O11,1,HMDB0260123,Organic oxygen compounds,detected
+C12H19N4O11P2,1,HMDB0304287,"Nucleosides, nucleotides, and analogues",expected
+C12H19O10PS2,1,HMDB0257626,Organic acids and derivatives,detected
+C12H20NO4S,1,HMDB0304176,Organic acids and derivatives,expected
+C12H20O5S,2,HMDB0304054;HMDB0304112,Organic acids and derivatives,expected
+C12H21N2O2PS2,1,HMDB0258968,Organoheterocyclic compounds,detected
+C12H21N5O3S2,1,HMDB0255672,Organoheterocyclic compounds,detected
+C12H22N2O10S4,1,HMDB0038385,Organic acids and derivatives,expected
+C12H23N3S,1,HMDB0243754,Organic nitrogen compounds,detected
+C12H23O3,1,HMDB0304547,Organic acids and derivatives,expected
+C12H24N2O6S2,1,HMDB0257601,Organic acids and derivatives,detected
+C12H24O5S,1,HMDB0243866,Organic oxygen compounds,detected
+C12H25NOS,1,HMDB0247625,Organic nitrogen compounds,detected
+C12H26N2O7,1,HMDB0252764,Organic acids and derivatives,detected
+C12H26N8O2,1,HMDB0249255,Organic acids and derivatives,detected
+C12H26O4,1,HMDB0259194,Organic oxygen compounds,detected
+C12H27OP,1,HMDB0259167,Organophosphorus compounds,detected
+C12H27P,1,HMDB0259166,Organophosphorus compounds,detected
+C12H28CaN2O8S2,1,HMDB0303197,Organic acids and derivatives,expected
+C12H29NO6P2,1,HMDB0257971,Organic acids and derivatives,detected
+C12H2Cl8,3,HMDB0245360;HMDB0245361;HMDB0246667,Benzenoids,detected
+C12H5N7O12,1,HMDB0251467,Benzenoids,detected
+C12H6Cl4N2O,1,HMDB0246008,Benzenoids,detected
+C12H6Cl4OS,1,HMDB0258932,Benzenoids,detected
+C12H6N4,1,HMDB0249265,Benzenoids,detected
+C12H6N4O6S,1,HMDB0247096,Benzenoids,detected
+C12H6N4O8S,1,HMDB0251420,Organosulfur compounds,detected
+C12H8O2S2,1,HMDB0302294,Organoheterocyclic compounds,expected
+C12H9ClN2O6S,1,HMDB0254209,Organoheterocyclic compounds,detected
+C130H184N38O31S2,1,HMDB0248856,Organic Polymers,detected
+C130H219N43O42,1,HMDB0258205,Organic Polymers,detected
+C132H194N40O49S,1,HMDB0249201,Organic Polymers,detected
+C136H202N40O26,1,HMDB0249365,Organic acids and derivatives,detected
+C139H224N38O32S,1,HMDB0259928,Organic Polymers,detected
+C13H10ClN3O5S2,1,HMDB0013991,Organic acids and derivatives,expected
+C13H10O2S2,1,HMDB0302306,Organoheterocyclic compounds,expected
+C13H10O3S2,1,HMDB0302296,Organoheterocyclic compounds,expected
+C13H11N5O9S2,1,HMDB0250022,Benzenoids,detected
+C13H11O4P,1,HMDB0256447,Organic acids and derivatives,detected
+C13H12F4N2OS,1,HMDB0257685,Benzenoids,detected
+C13H12N2O6S,1,HMDB0246630,Benzenoids,detected
+C13H12N4O5S,2,HMDB0247413;HMDB0257733,Organoheterocyclic compounds,detected
+C13H12NO4P,1,HMDB0246544,Benzenoids,detected
+C13H12O12,1,HMDB0257009,Organic acids and derivatives,detected
+C13H13ClFNO4S,1,HMDB0258104,Benzenoids,detected
+C13H13ClN2,1,HMDB0255806,Organic nitrogen compounds,detected
+C13H14Cl2N2O2,1,HMDB0248682,Organoheterocyclic compounds,detected
+C13H14N2O7S,1,HMDB0247078,Organic acids and derivatives,detected
+C13H14N4O7,1,HMDB0253490,"Nucleosides, nucleotides, and analogues",detected
+C13H15F2N3O3S,1,HMDB0252676,Benzenoids,detected
+C13H15IN2O,1,HMDB0253532,Benzenoids,detected
+C13H15N5O3S2,1,HMDB0247857,Organoheterocyclic compounds,detected
+C13H15NO13S,1,HMDB0253299,Organic acids and derivatives,detected
+C13H17Cl3N4,1,HMDB0250114,Benzenoids,detected
+C13H17N2O2,1,HMDB0244813,Benzenoids,detected
+C13H17N2O3,1,HMDB0060070,Organoheterocyclic compounds,expected
+C13H17O4P,1,HMDB0256470,Benzenoids,detected
+C13H18IN5O8P2,1,HMDB0254929,Organoheterocyclic compounds,detected
+C13H19N3O10S,1,HMDB0254530,Organic acids and derivatives,detected
+C13H19N3O8S,1,HMDB0257426,Organic acids and derivatives,detected
+C13H20O12,1,HMDB0253943,Organic acids and derivatives,detected
+C13H22N3O15P,1,HMDB0250525,Organic acids and derivatives,detected
+C13H22N4O11P2,1,HMDB0304286,"Nucleosides, nucleotides, and analogues",expected
+C13H24NO10S3,2,HMDB0301914;HMDB0304218,Organic oxygen compounds,expected
+C13H4Cl8N2O,1,HMDB0249717,Benzenoids,detected
+C13H6F2N2S,1,HMDB0258401,Benzenoids,detected
+C13H7F2IO3,1,HMDB0253524,Benzenoids,detected
+C13H7NO2,1,HMDB0248757,Organoheterocyclic compounds,detected
+C13H8FNO5,1,HMDB0257265,Benzenoids,detected
+C13H8O3S2,1,HMDB0302295,Organoheterocyclic compounds,expected
+C13H9Cl3O2,1,HMDB0254618,Benzenoids,detected
+C13H9ClN4O2,1,HMDB0253839,Organoheterocyclic compounds,detected
+C13H9FN2O3,1,HMDB0244976,Benzenoids,detected
+C146H241N43O47S2,1,HMDB0251739,Organic Polymers,detected
+C147H187N51O76P14S14,1,HMDB0248484,Organic acids and derivatives,detected
+C148H239ClN44O42,1,HMDB0243763,Organic Polymers,detected
+C149H234N40O47S,1,HMDB0252145,Organic Polymers,detected
+C14H10ClF2N3S,1,HMDB0246768,Organoheterocyclic compounds,detected
+C14H11F3O,1,HMDB0244958,Benzenoids,detected
+C14H11FN2S,1,HMDB0245710,Organoheterocyclic compounds,detected
+C14H12F2S3,1,HMDB0247537,Benzenoids,detected
+C14H12FNO4,1,HMDB0247260,Organoheterocyclic compounds,detected
+C14H12I3NO2,1,HMDB0246014,Benzenoids,detected
+C14H13Cl,1,HMDB0243834,Benzenoids,detected
+C14H13O4P,1,HMDB0249713,Organic acids and derivatives,detected
+C14H15N5O5S3,1,HMDB0251040,Organoheterocyclic compounds,detected
+C14H15N5O6,1,HMDB0257755,"Nucleosides, nucleotides, and analogues",detected
+C14H16Cl2O2,1,HMDB0252195,Benzenoids,detected
+C14H16N2O8S2,2,HMDB0246983;HMDB0257986,Organic acids and derivatives,detected
+C14H17IN4O2,1,HMDB0247533,Organic oxygen compounds,detected
+C14H18N5O7P,1,HMDB0255301,"Nucleosides, nucleotides, and analogues",detected
+C14H19IN2O2,1,HMDB0253531,Organoheterocyclic compounds,detected
+C14H19N3O8S2,1,HMDB0258603,Organoheterocyclic compounds,detected
+C14H19N5O3S,1,HMDB0248954,Organic acids and derivatives,detected
+C14H20Cl3N5O2,1,HMDB0256883,Benzenoids,detected
+C14H20ClN3O9,1,HMDB0246951,Organic acids and derivatives,detected
+C14H21NO5S2,1,HMDB0249172,Organic oxygen compounds,detected
+C14H21NO7S2,1,HMDB0251376,Benzenoids,detected
+C14H22Cl2N5O12P3S,1,HMDB0248544,"Nucleosides, nucleotides, and analogues",detected
+C14H22N4O6S2,1,HMDB0256862,Benzenoids,detected
+C14H22NO17P3,1,HMDB0249534,Organic oxygen compounds,detected
+C14H23FN4O3S,1,HMDB0258003,Organic acids and derivatives,detected
+C14H23GdN3O10,1,HMDB0240278,Organic acids and derivatives,expected
+C14H24N2O5S3,1,HMDB0259434,Organoheterocyclic compounds,detected
+C14H25N7,1,HMDB0248038,Organoheterocyclic compounds,detected
+C14H25NO4S,1,HMDB0255339,Organic acids and derivatives,detected
+C14H26N4S4,1,HMDB0252285,Organic nitrogen compounds,detected
+C14H26NO10S3,1,HMDB0304231,Organic oxygen compounds,expected
+C14H26NO9S3,1,HMDB0304233,Organic oxygen compounds,expected
+C14H26O4S2,1,HMDB0244052,Organic acids and derivatives,detected
+C14H27O6P,1,HMDB0247525,Organic acids and derivatives,detected
+C14H28NO2,1,HMDB0246783,Organoheterocyclic compounds,detected
+C14H32N2,1,HMDB0251175,Organic nitrogen compounds,detected
+C14H32N6,1,HMDB0257487,Organic nitrogen compounds,detected
+C14H34N8,1,HMDB0251139,Organic nitrogen compounds,detected
+C14H4Cl12O,1,HMDB0250919,Organoheterocyclic compounds,detected
+C14H4Cl6O4,1,HMDB0249250,Benzenoids,detected
+C14H4F10O,2,HMDB0256264;HMDB0257902,Benzenoids,detected
+C14H6F2N4O,1,HMDB0248772,Organoheterocyclic compounds,detected
+C14H7ClO4S,1,HMDB0245647,Benzenoids,detected
+C14H7F6N3O,1,HMDB0252945,Organoheterocyclic compounds,detected
+C14H7FN2,1,HMDB0245870,Benzenoids,detected
+C14H8CaN2O6S2,1,HMDB0301771,Organoheterocyclic compounds,expected
+C14H8FN3O3,1,HMDB0246720,Organoheterocyclic compounds,detected
+C14H8N4O,1,HMDB0247644,Organoheterocyclic compounds,detected
+C14H9Cl2N3O2,1,HMDB0254160,Organoheterocyclic compounds,detected
+C14H9Cl3N2O2S,1,HMDB0259183,Organoheterocyclic compounds,detected
+C14H9Cl3N2O3S,1,HMDB0259182,Organoheterocyclic compounds,detected
+C14H9ClF3NO4,1,HMDB0247467,Organoheterocyclic compounds,detected
+C14H9I3O7S,1,HMDB0246013,Benzenoids,detected
+C14H9N2O4PS2,1,HMDB0248719,Organic acids and derivatives,detected
+C152H222N38O50,1,HMDB0259544,Organic Polymers,detected
+C152H257N43O44S2,1,HMDB0251024,Organic Polymers,detected
+C155H250N42O44S,1,HMDB0247007,Organic Polymers,detected
+C156H260N2O67P2,1,HMDB0012232,Organic acids and derivatives,expected
+C157H208N56O103P14,1,HMDB0248446,Organic acids and derivatives,detected
+C157H252N44O43S,1,HMDB0247672,Organic Polymers,detected
+C158H251N39O46S,1,HMDB0260347,Organic Polymers,detected
+C15H10Cl4O2S,1,HMDB0243846,Benzenoids,detected
+C15H10I5NO3,1,HMDB0259063,Organic acids and derivatives,detected
+C15H11Cl,1,HMDB0247574,Benzenoids,detected
+C15H11FN2S,1,HMDB0248995,Organoheterocyclic compounds,detected
+C15H12Cl2N4O,1,HMDB0248018,Organoheterocyclic compounds,detected
+C15H12N2O5S,1,HMDB0258182,Organic acids and derivatives,detected
+C15H12O3S2,1,HMDB0302307,Organoheterocyclic compounds,expected
+C15H12O5S,1,HMDB0258038,Benzenoids,detected
+C15H13ClFNO3,1,HMDB0060927,Benzenoids,expected
+C15H13ClINO7,1,HMDB0250328,Organoheterocyclic compounds,detected
+C15H13F2NO4S,1,HMDB0244418,Benzenoids,detected
+C15H14I3NO4,2,HMDB0245997;HMDB0246072,Organic acids and derivatives,detected
+C15H14S,1,HMDB0245290,Organoheterocyclic compounds,detected
+C15H15FN4O4,1,HMDB0255994,Organoheterocyclic compounds,detected
+C15H15N5O5,1,HMDB0251538,Organoheterocyclic compounds,detected
+C15H15N7O2,1,HMDB0244853,Organoheterocyclic compounds,detected
+C15H16FN3O3,2,HMDB0250269;HMDB0251037,Organoheterocyclic compounds,detected
+C15H17ClN6O3,1,HMDB0253736,Organic oxygen compounds,detected
+C15H17F3N2O2,1,HMDB0249941,Organic acids and derivatives,detected
+C15H17IN2S,1,HMDB0249945,Organosulfur compounds,detected
+C15H17OPS,1,HMDB0257088,Organosulfur compounds,detected
+C15H18IN3O2,1,HMDB0253370,Organoheterocyclic compounds,detected
+C15H19ClN4O2,1,HMDB0248894,Benzenoids,detected
+C15H20F3N3O3S,1,HMDB0259408,Organic nitrogen compounds,detected
+C15H21N5O12,1,HMDB0252805,Organic acids and derivatives,detected
+C15H21N5O13P3,1,HMDB0304434,"Nucleosides, nucleotides, and analogues",expected
+C15H21N5O14P3,1,HMDB0304509,"Nucleosides, nucleotides, and analogues",expected
+C15H21NO7S2,1,HMDB0255039,Benzenoids,detected
+C15H22ClN,1,HMDB0247516,Benzenoids,detected
+C15H22FN3O4,1,HMDB0252303,Benzenoids,detected
+C15H23N2O3PS2,1,HMDB0253002,Benzenoids,detected
+C15H23N7O3,1,HMDB0247746,"Nucleosides, nucleotides, and analogues",detected
+C15H23NO6S2,1,HMDB0255146,Organic oxygen compounds,detected
+C15H26O12,1,HMDB0260242,Organic oxygen compounds,detected
+C15H28N4O2S,1,HMDB0246726,Organoheterocyclic compounds,detected
+C15H28NO10S3,1,HMDB0304241,Organic oxygen compounds,expected
+C15H31Cl2N2O2P,1,HMDB0248830,Organic nitrogen compounds,detected
+C15H4ClF9O3,1,HMDB0255832,Benzenoids,detected
+C15H6ClF5O3,2,HMDB0255833;HMDB0255834,Benzenoids,detected
+C15H7I8NO4,1,HMDB0258914,Organic acids and derivatives,detected
+C15H8I7NO4,2,HMDB0242760;HMDB0259225,Benzenoids,detected
+C15H9Cl2F3N2O3,1,HMDB0254996,Benzenoids,detected
+C15H9F6N5OS,1,HMDB0249415,Benzenoids,detected
+C15H9FN2O2,1,HMDB0248121,Benzenoids,detected
+C160H204N63O117P17,1,HMDB0249847,"Nucleosides, nucleotides, and analogues",detected
+C161H192N20O40,1,HMDB0252106,Alkaloids and derivatives,detected
+C163H266N50O50S2,1,HMDB0249545,Organic Polymers,detected
+C165H254N44O55S,1,HMDB0252759,Organic Polymers,detected
+C165H261N51O55S2,1,HMDB0248339,Organoheterocyclic compounds,detected
+C166H261N51O52S4,1,HMDB0250149,Organic Polymers,detected
+C167H257N47O46,1,HMDB0250463,Organic Polymers,detected
+C16H10Cl4O6,1,HMDB0245381,Benzenoids,detected
+C16H10ClNO4,1,HMDB0247730,Organoheterocyclic compounds,detected
+C16H10N2Na2O8S2,1,HMDB0303333,Organoheterocyclic compounds,expected
+C16H10N4O11S2,1,HMDB0256394,Benzenoids,detected
+C16H10N4O8S2,1,HMDB0252232,Organic acids and derivatives,detected
+C16H10O10S3,1,HMDB0247443,Benzenoids,detected
+C16H11ClF3N3O2S,1,HMDB0244782,Organoheterocyclic compounds,detected
+C16H11NO9S3,1,HMDB0247419,Benzenoids,detected
+C16H12Cl2FN3O,1,HMDB0253361,Benzenoids,detected
+C16H12Cl2FN5,1,HMDB0253056,Benzenoids,detected
+C16H12ClN3OS2,1,HMDB0247566,Organic nitrogen compounds,detected
+C16H12F5N3O2S,1,HMDB0257826,Benzenoids,detected
+C16H13Cl2NO5,1,HMDB0246629,Benzenoids,detected
+C16H13F2NO3S2,1,HMDB0259011,Benzenoids,detected
+C16H13F2NO3S3,1,HMDB0246821,Benzenoids,detected
+C16H14Cl2,1,HMDB0256138,Benzenoids,detected
+C16H14Cl3O5P,1,HMDB0248511,Benzenoids,detected
+C16H14F3N3O3S,2,HMDB0014008;HMDB0014009,Organoheterocyclic compounds,expected
+C16H15Cl2N3O2,1,HMDB0253854,Organoheterocyclic compounds,detected
+C16H15F2N3O3S,1,HMDB0244298,Organoheterocyclic compounds,detected
+C16H15N5O10S,1,HMDB0304041,Organic acids and derivatives,expected
+C16H16ClNO2S2,1,HMDB0250358,Organic acids and derivatives,detected
+C16H16FN3O4,1,HMDB0256001,Organoheterocyclic compounds,detected
+C16H18I2N6,1,HMDB0255366,Benzenoids,detected
+C16H18N2O15,1,HMDB0251706,Organic acids and derivatives,detected
+C16H18N5O3P,1,HMDB0249874,Benzenoids,detected
+C16H20Cl2N3OP,1,HMDB0243483,Organic nitrogen compounds,detected
+C16H20I3N3O7,1,HMDB0246133,Benzenoids,detected
+C16H20N2O14S2,1,HMDB0247496,Organic acids and derivatives,detected
+C16H20N2O3S3,1,HMDB0249848,Organoheterocyclic compounds,detected
+C16H20N2S,1,HMDB0249942,Organosulfur compounds,detected
+C16H20N8O4,1,HMDB0258028,Organic nitrogen compounds,detected
+C16H20O5S,1,HMDB0255395,Benzenoids,detected
+C16H21ClO3,1,HMDB0256662,Benzenoids,detected
+C16H21N5O17P2,1,HMDB0304365,"Nucleosides, nucleotides, and analogues",expected
+C16H22Cl2N2O,3,HMDB0246024;HMDB0246954;HMDB0255004,Benzenoids,detected
+C16H22N8O,1,HMDB0257527,Organoheterocyclic compounds,detected
+C16H22O14,1,HMDB0259538,Organic oxygen compounds,detected
+C16H23FN4O2,1,HMDB0260333,Organoheterocyclic compounds,detected
+C16H24ClN,1,HMDB0251062,Benzenoids,detected
+C16H24N3O8,1,HMDB0060498,Organic oxygen compounds,expected
+C16H25NaO3S,1,HMDB0303294,Benzenoids,expected
+C16H26N4O2S2,1,HMDB0249298,Organoheterocyclic compounds,detected
+C16H28GdN4O8,1,HMDB0240289,Organic acids and derivatives,expected
+C16H29N7O8,1,HMDB0248575,Organic acids and derivatives,detected
+C16H30NO9S3,1,HMDB0304248,Organic oxygen compounds,expected
+C16H32OS,1,HMDB0259021,Organic acids and derivatives,detected
+C16H34S,1,HMDB0243888,Organosulfur compounds,detected
+C16H8,1,HMDB0249001,Benzenoids,detected
+C16H8O5,1,HMDB0249014,Benzenoids,detected
+C16H9Cl5O6,1,HMDB0255356,Benzenoids,detected
+C171H269N51O53S2,1,HMDB0258649,Organic Polymers,detected
+C176H285N47O49,1,HMDB0253073,Organic Polymers,detected
+C178H286N52O50S7,1,HMDB0254336,Organic Polymers,detected
+C17H10ClFN6,1,HMDB0258189,Organoheterocyclic compounds,detected
+C17H10FN5,1,HMDB0249857,Benzenoids,detected
+C17H10N2O3,1,HMDB0244749,Organoheterocyclic compounds,detected
+C17H11ClF4N2O,1,HMDB0245286,Organoheterocyclic compounds,detected
+C17H11ClF4N2O2,1,HMDB0247239,Organoheterocyclic compounds,detected
+C17H11F3N2O2,1,HMDB0252309,Organoheterocyclic compounds,detected
+C17H12Cl2N6,1,HMDB0246321,Benzenoids,detected
+C17H12ClF3N2O3S,1,HMDB0250516,Organic oxygen compounds,detected
+C17H12ClNO3S,1,HMDB0256042,Organoheterocyclic compounds,detected
+C17H14ClFN2O2,1,HMDB0245160,Organoheterocyclic compounds,detected
+C17H14ClN5,1,HMDB0060969,Organoheterocyclic compounds,expected
+C17H14F2O3,1,HMDB0252307,Organic oxygen compounds,detected
+C17H14F4N3P3,1,HMDB0252673,Benzenoids,detected
+C17H14N4O11,1,HMDB0251423,Benzenoids,detected
+C17H14N8O2,1,HMDB0245619,Organoheterocyclic compounds,detected
+C17H15ClF2N4O4,1,HMDB0252870,Benzenoids,detected
+C17H16Cl2O4,1,HMDB0253771,Benzenoids,detected
+C17H16Cl3F3N2O3S,1,HMDB0246182,Benzenoids,detected
+C17H16ClNO6S,1,HMDB0251548,Organoheterocyclic compounds,detected
+C17H16I2O4,1,HMDB0246055,Benzenoids,detected
+C17H16N5O7P,1,HMDB0247038,"Nucleosides, nucleotides, and analogues",detected
+C17H17F2N3O3,1,HMDB0256179,Organoheterocyclic compounds,detected
+C17H17FN2O5,1,HMDB0252957,Organic acids and derivatives,detected
+C17H17NOS,1,HMDB0247771,Organoheterocyclic compounds,detected
+C17H18ClNOS2,1,HMDB0259382,Benzenoids,detected
+C17H18FN3S,1,HMDB0252270,Organoheterocyclic compounds,detected
+C17H20ClNO4S,1,HMDB0255805,Benzenoids,detected
+C17H21ClN4O3S2,1,HMDB0246223,Benzenoids,detected
+C17H21ClO2,1,HMDB0260326,Benzenoids,detected
+C17H21N5O6S,1,HMDB0244401,"Organic 1,3-dipolar compounds",detected
+C17H23ClN2O8S,1,HMDB0250374,Organic acids and derivatives,detected
+C17H23F3N4O3,1,HMDB0259204,Organic acids and derivatives,detected
+C17H25NO16,1,HMDB0252784,Organic acids and derivatives,detected
+C17H25NO8,2,HMDB0244645;HMDB0255156,Organic oxygen compounds,detected
+C17H30N8O8,1,HMDB0247924,Organic acids and derivatives,detected
+C17H30N8O9,1,HMDB0252824,Organic acids and derivatives,detected
+C17H31N7O7,1,HMDB0248574,Organic acids and derivatives,detected
+C181H292N56O50S2,1,HMDB0243810,Organic Polymers,detected
+C182H264N44O53S2,1,HMDB0252647,Organic Polymers,detected
+C18H12Cl12,1,HMDB0250920,Organohalogen compounds,detected
+C18H12Cl2N4O,1,HMDB0249724,Organoheterocyclic compounds,detected
+C18H12INO,1,HMDB0245178,Benzenoids,detected
+C18H12N2O9,1,HMDB0255592,Benzenoids,detected
+C18H13ClF3N3O2,1,HMDB0248892,Organoheterocyclic compounds,detected
+C18H13ClF6N2O3,1,HMDB0249722,Benzenoids,detected
+C18H14N2O11,1,HMDB0252531,Organic acids and derivatives,detected
+C18H15FeO9,1,HMDB0304873,Organoheterocyclic compounds,expected
+C18H16ClN5O3S,1,HMDB0260439,Organoheterocyclic compounds,detected
+C18H16F3N5O3S,1,HMDB0250444,Benzenoids,detected
+C18H16F4N2O4S,1,HMDB0246420,Benzenoids,detected
+C18H17F3N4O3S,1,HMDB0249906,Benzenoids,detected
+C18H17FN2S,1,HMDB0258341,Benzenoids,detected
+C18H17N3O8S,1,HMDB0260318,Benzenoids,detected
+C18H17N5S,2,HMDB0254940;HMDB0258022,Organoheterocyclic compounds,detected
+C18H18Cl2N2O5,1,HMDB0255647,Benzenoids,detected
+C18H18F2N2O4,1,HMDB0251770,Benzenoids,detected
+C18H18N3O4P,1,HMDB0259149,Organic acids and derivatives,detected
+C18H18N4S2,1,HMDB0247841,Organoheterocyclic compounds,detected
+C18H19ClFN3,1,HMDB0259552,Benzenoids,detected
+C18H19ClN4O6,1,HMDB0254797,Organoheterocyclic compounds,detected
+C18H19ClO3,1,HMDB0248923,Benzenoids,detected
+C18H19I2NO4,1,HMDB0253678,Benzenoids,detected
+C18H19NS2,1,HMDB0256582,Organoheterocyclic compounds,detected
+C18H19O10P,1,HMDB0260374,Benzenoids,detected
+C18H20N4O7S,1,HMDB0304460,Organic acids and derivatives,expected
+C18H21N11O38,1,HMDB0255645,Organic oxygen compounds,detected
+C18H21N7O4,1,HMDB0242721,"Nucleosides, nucleotides, and analogues",detected
+C18H22Cl2O5,1,HMDB0257512,Benzenoids,detected
+C18H22ClN2O7P,1,HMDB0256189,Benzenoids,detected
+C18H22F2N4O5S2,1,HMDB0248775,Organosulfur compounds,detected
+C18H22INO3,2,HMDB0245708;HMDB0253576,Benzenoids;Organoheterocyclic compounds,detected
+C18H22N2O9,1,HMDB0256406,Organic oxygen compounds,detected
+C18H23Cl2N3O3,1,HMDB0248090,Organoheterocyclic compounds,detected
+C18H23O7P,1,HMDB0248363,Organic acids and derivatives,detected
+C18H24N6O6,1,HMDB0259129,Organic acids and derivatives,detected
+C18H26N5O14P,1,HMDB0302660,"Nucleosides, nucleotides, and analogues",expected
+C18H27Cl2NO2,1,HMDB0250083,Organic nitrogen compounds,detected
+C18H27ClO2,1,HMDB0247939,Benzenoids,detected
+C18H28N4O10,1,HMDB0251076,Organic acids and derivatives,detected
+C18H28N5O6P,1,HMDB0250887,"Nucleosides, nucleotides, and analogues",detected
+C18H30N4O12,1,HMDB0247535,Organic acids and derivatives,detected
+C18H30NO6P,1,HMDB0256170,Benzenoids,detected
+C18H30NaO3S,1,HMDB0302160,Benzenoids,expected
+C18H30O13,1,HMDB0258030,Organic oxygen compounds,detected
+C18H32N2O24S3,1,HMDB0060481,Organic oxygen compounds,expected
+C18H32N4O9S,1,HMDB0241881,Organic acids and derivatives,predicted
+C18H33O49PS10,1,HMDB0254947,Organic oxygen compounds,detected
+C18H34CaN2O10,1,HMDB0303373,Organic acids and derivatives,expected
+C18H34NO6P,1,HMDB0258419,Organic acids and derivatives,detected
+C18H36N2O6,1,HMDB0245653,Organic nitrogen compounds,detected
+C18H37N2O10P,1,HMDB0251765,Organic acids and derivatives,detected
+C18H38N2O6,1,HMDB0251243,Organic oxygen compounds,detected
+C18H38S,1,HMDB0255897,Organosulfur compounds,detected
+C18H40NO2,1,HMDB0304406,Organic nitrogen compounds,expected
+C195H245N78O114P19,1,HMDB0255955,Organic Polymers,detected
+C196H245N80O115P19,1,HMDB0256475,Organic Polymers,detected
+C199H299N55O74S8,1,HMDB0258370,Organic Polymers,detected
+C19H11Cl3N2O4S,1,HMDB0252482,Benzenoids,detected
+C19H12Cl2O5S,1,HMDB0036699,Organoheterocyclic compounds,expected
+C19H12O8S,1,HMDB0256989,Organoheterocyclic compounds,detected
+C19H13N,1,HMDB0253685,Organoheterocyclic compounds,detected
+C19H14Cl2,1,HMDB0245082,Benzenoids,detected
+C19H14IN5O8S2,1,HMDB0257867,Organoheterocyclic compounds,detected
+C19H14O9S,1,HMDB0257894,Organoheterocyclic compounds,detected
+C19H15F2N5O,1,HMDB0253776,Organoheterocyclic compounds,detected
+C19H15F2NO,1,HMDB0246046,Organoheterocyclic compounds,detected
+C19H16F2O9,2,HMDB0251263;HMDB0251264,Organic oxygen compounds,detected
+C19H17Cl2N5O2,1,HMDB0259156,Benzenoids,detected
+C19H17ClF5NO4S2,1,HMDB0254923,Benzenoids,detected
+C19H17ClFN3O6S,1,HMDB0247366,Organic oxygen compounds,detected
+C19H17F2N7O,1,HMDB0254773,Organoheterocyclic compounds,detected
+C19H17FN4O3,1,HMDB0254768,Organic oxygen compounds,detected
+C19H17IN2O3,1,HMDB0249929,Organoheterocyclic compounds,detected
+C19H17N2O3,1,HMDB0304385,Organic acids and derivatives,expected
+C19H17N2O4,1,HMDB0304388,Organic acids and derivatives,expected
+C19H18N6,1,HMDB0246280,Benzenoids,detected
+C19H19ClFN5O3,1,HMDB0256366,Organoheterocyclic compounds,detected
+C19H19F2IN4O,1,HMDB0253511,Benzenoids,detected
+C19H19F2N7O,1,HMDB0245735,Organoheterocyclic compounds,detected
+C19H19N7,1,HMDB0246320,Benzenoids,detected
+C19H20ClIN6O5,1,HMDB0257746,Organic acids and derivatives,detected
+C19H20FN5O,1,HMDB0244845,Organoheterocyclic compounds,detected
+C19H21Cl2NO,1,HMDB0244611,Organic oxygen compounds,detected
+C19H21ClO4,1,HMDB0250347,Benzenoids,detected
+C19H21ClO8,1,HMDB0037098,Organic oxygen compounds,expected
+C19H21IN6O5,1,HMDB0258052,"Nucleosides, nucleotides, and analogues",detected
+C19H21NOS,1,HMDB0251596,Organoheterocyclic compounds,detected
+C19H22ClN3S,1,HMDB0251045,Organoheterocyclic compounds,detected
+C19H22FNO3,1,HMDB0249389,Organoheterocyclic compounds,detected
+C19H22N6O4S2,1,HMDB0249750,Organic Polymers,detected
+C19H23ClN6O3S,1,HMDB0254700,Organoheterocyclic compounds,detected
+C19H23F2N3O3,1,HMDB0254459,Organoheterocyclic compounds,detected
+C19H23N2O6P,1,HMDB0249872,Organic acids and derivatives,detected
+C19H23N9O,1,HMDB0256879,Organoheterocyclic compounds,detected
+C19H25Cl2N3O2,1,HMDB0250045,Benzenoids,detected
+C19H25N5O8,1,HMDB0258533,Organic acids and derivatives,detected
+C19H25N7O14P2S,1,HMDB0259073,"Nucleosides, nucleotides, and analogues",detected
+C19H26FN3O3,1,HMDB0247022,Organic acids and derivatives,detected
+C19H26N8O13P2,1,HMDB0250518,Organic oxygen compounds,detected
+C19H26N8O6,1,HMDB0250211,Organic acids and derivatives,detected
+C19H27N5O12,1,HMDB0251847,Organic acids and derivatives,detected
+C19H27N5O15,1,HMDB0252809,Organic acids and derivatives,detected
+C19H27NO10S,1,HMDB0256786,Organic oxygen compounds,detected
+C19H27O9P,1,HMDB0252473,Organoheterocyclic compounds,detected
+C19H29Cl2N3O2,1,HMDB0252713,Benzenoids,detected
+C19H29N3O8S,1,HMDB0304177,Organic acids and derivatives,expected
+C19H31N3O8S,1,HMDB0249228,Organoheterocyclic compounds,detected
+C19H31N7O7,1,HMDB0253006,Benzenoids,detected
+C19H31N9O5,1,HMDB0252877,Organic acids and derivatives,detected
+C19H33N5O6,1,HMDB0259877,Organic acids and derivatives,detected
+C19H34ClN3O12,1,HMDB0258667,Organic oxygen compounds,detected
+C205H366N3O117P5,1,HMDB0254119,Organic oxygen compounds,detected
+C208H343N59O64S2,1,HMDB0253225,Organic Polymers,detected
+C20H12Cl2O5,4,HMDB0250892;HMDB0251190;HMDB0251194;HMDB0257577,Organoheterocyclic compounds,detected
+C20H13ClF3NO3,1,HMDB0252319,Organoheterocyclic compounds,detected
+C20H13ClFN3O,1,HMDB0256064,Organoheterocyclic compounds,detected
+C20H15FN2O6S4,1,HMDB0259332,Benzenoids,detected
+C20H17Cl2NO7,1,HMDB0253346,Benzenoids,detected
+C20H17F3N2O4S,2,HMDB0248911;HMDB0253827,Benzenoids,detected
+C20H17F3N2O5,1,HMDB0254794,Benzenoids,detected
+C20H17F4N7,1,HMDB0259507,Organoheterocyclic compounds,detected
+C20H17N5O7S,1,HMDB0250063,Organoheterocyclic compounds,detected
+C20H18ClN5,1,HMDB0246322,Benzenoids,detected
+C20H18ClN5O2,1,HMDB0249514,Organoheterocyclic compounds,detected
+C20H18ClNO9,1,HMDB0060032,Organic oxygen compounds,expected
+C20H18F3N3O3S,1,HMDB0260408,Benzenoids,detected
+C20H18F6N4O,1,HMDB0254787,Organoheterocyclic compounds,detected
+C20H18F7NO2,1,HMDB0061012,Organoheterocyclic compounds,expected
+C20H19F3N6O,1,HMDB0250308,Benzenoids,detected
+C20H19FN4O4S,1,HMDB0259494,Organoheterocyclic compounds,detected
+C20H20Cl2N2O4,1,HMDB0246660,Benzenoids,detected
+C20H20Cl2N8O5,1,HMDB0251199,Organoheterocyclic compounds,detected
+C20H20ClN5O3S2,1,HMDB0258636,Organoheterocyclic compounds,detected
+C20H20ClNO10,1,HMDB0060034,Organic oxygen compounds,expected
+C20H20F4N2O2,1,HMDB0252765,Organoheterocyclic compounds,detected
+C20H20N6S4,1,HMDB0254928,Benzenoids,detected
+C20H21ClN4,1,HMDB0250043,Organoheterocyclic compounds,detected
+C20H21FN4O4S,1,HMDB0257960,Organoheterocyclic compounds,detected
+C20H21N4O6P,1,HMDB0259562,Organic acids and derivatives,detected
+C20H22FN3O,1,HMDB0247864,Benzenoids,detected
+C20H24Cl2N2,1,HMDB0257764,Organic nitrogen compounds,detected
+C20H24ClNO4,1,HMDB0249391,Benzenoids,detected
+C20H24FN5O,1,HMDB0249310,Organoheterocyclic compounds,detected
+C20H24FNO3,1,HMDB0243510,Benzenoids,detected
+C20H24N2O3S2,1,HMDB0254241,Benzenoids,detected
+C20H26N6O12S3,1,HMDB0304276,Organic acids and derivatives,expected
+C20H27N3O8,2,HMDB0250001;HMDB0257866,Organic acids and derivatives,detected
+C20H28N2O7S,1,HMDB0250554,Organoheterocyclic compounds,detected
+C20H29N5O7,1,HMDB0243904,Organoheterocyclic compounds,detected
+C20H29NO3S,1,HMDB0258983,Organoheterocyclic compounds,detected
+C20H29NO4S2,1,HMDB0257551,Organic acids and derivatives,detected
+C20H30N4O6S,1,HMDB0247319,Organoheterocyclic compounds,detected
+C20H30N8O5,1,HMDB0257489,Organic acids and derivatives,detected
+C20H32O3S,1,HMDB0251106,Benzenoids,detected
+C20H33FN4O9,1,HMDB0253396,Organic acids and derivatives,detected
+C20H34N4O11,1,HMDB0254950,Organic acids and derivatives,detected
+C20H35N7O9S2,1,HMDB0254490,Organic acids and derivatives,detected
+C20H36N2O8,1,HMDB0254648,Organic acids and derivatives,detected
+C20H36N2O9,1,HMDB0245885,Organic acids and derivatives,detected
+C20H37N3O14,1,HMDB0249663,Organic oxygen compounds,detected
+C20H47N5,1,HMDB0246083,Organic nitrogen compounds,detected
+C216H278N66O145P22,1,HMDB0255922,"Nucleosides, nucleotides, and analogues",detected
+C217H342N68O60S3,1,HMDB0259048,Organic Polymers,detected
+C21H15F2N3O3S,1,HMDB0252897,Organoheterocyclic compounds,detected
+C21H15N3O4S,1,HMDB0252362,Organoheterocyclic compounds,detected
+C21H16ClF3N4O4,1,HMDB0060873,Organic oxygen compounds,expected
+C21H16FNO3S,2,HMDB0255551;HMDB0260387,Benzenoids,detected
+C21H16N2O9S2,1,HMDB0244554,Benzenoids,detected
+C21H18F3N3O4,1,HMDB0252826,Organic acids and derivatives,detected
+C21H18N3O3,1,HMDB0304387,Organic acids and derivatives,expected
+C21H18N7O9PS2,1,HMDB0253868,"Nucleosides, nucleotides, and analogues",detected
+C21H20F3N3O3,1,HMDB0244474,Benzenoids,detected
+C21H20F6N4O3S,1,HMDB0248292,Organoheterocyclic compounds,detected
+C21H20N2O9,1,HMDB0060769,Organoheterocyclic compounds,expected
+C21H21IN8O3,1,HMDB0248801,Organoheterocyclic compounds,detected
+C21H22BrFN4O2,1,HMDB0060835,Organoheterocyclic compounds,expected
+C21H22ClNO8S,1,HMDB0259598,Organic acids and derivatives,detected
+C21H22F3NO8S,1,HMDB0247764,Benzenoids,detected
+C21H22FN3O3,1,HMDB0254816,Organic acids and derivatives,detected
+C21H22INO3,1,HMDB0246478,Benzenoids,detected
+C21H22N2O10S,1,HMDB0259509,Organic oxygen compounds,detected
+C21H23Cl2NO2,1,HMDB0250116,Organic oxygen compounds,detected
+C21H23FN2O4,1,HMDB0259426,Organic acids and derivatives,detected
+C21H23IN2O6,1,HMDB0257117,Organic acids and derivatives,detected
+C21H23N,2,HMDB0259239;HMDB0259240,Benzenoids,detected
+C21H24,1,HMDB0248981,Benzenoids,detected
+C21H24F2N6O3S,1,HMDB0251043,Organoheterocyclic compounds,detected
+C21H24F3N3OS,2,HMDB0247265;HMDB0259201,Organoheterocyclic compounds,detected
+C21H24FN5O5S,1,HMDB0248507,Organoheterocyclic compounds,detected
+C21H24FN7O5S,1,HMDB0247338,Organic nitrogen compounds,detected
+C21H25FN6O2,1,HMDB0257266,Organoheterocyclic compounds,detected
+C21H26ClN3O2S,1,HMDB0256352,Organoheterocyclic compounds,detected
+C21H26FN3,1,HMDB0249291,Organoheterocyclic compounds,detected
+C21H27NO2S,1,HMDB0249932,Organoheterocyclic compounds,detected
+C21H28ClNO,1,HMDB0259904,Benzenoids,detected
+C21H28FN3O7,1,HMDB0259975,Organic acids and derivatives,detected
+C21H29ClO6S,1,HMDB0254218,Benzenoids,detected
+C21H29N3O10,1,HMDB0257863,Organic acids and derivatives,detected
+C21H29N3S,1,HMDB0250731,Organic nitrogen compounds,detected
+C21H29N6O18P3,1,HMDB0255413,"Nucleosides, nucleotides, and analogues",detected
+C21H29N9O,1,HMDB0259625,Organoheterocyclic compounds,detected
+C21H30N2O4S2,1,HMDB0254701,Benzenoids,detected
+C21H30N4O12,1,HMDB0247925,Organic acids and derivatives,detected
+C21H30N9O5P,1,HMDB0260436,Organoheterocyclic compounds,detected
+C21H31ClN4O11,1,HMDB0249698,Organic acids and derivatives,detected
+C21H31N3O12S,1,HMDB0245580,Organic oxygen compounds,detected
+C21H31N7O7,1,HMDB0248586,Organic acids and derivatives,detected
+C21H33F3,1,HMDB0255340,Organohalogen compounds,detected
+C21H33N4O5PS,1,HMDB0254319,Organic acids and derivatives,detected
+C21H34N4O8,1,HMDB0255168,Organic acids and derivatives,detected
+C21H36FO3P,1,HMDB0260245,Organic acids and derivatives,detected
+C21H36N4O8S2,1,HMDB0254391,Organic acids and derivatives,detected
+C21H41N9,1,HMDB0257493,Benzenoids,detected
+C21H43NO5P,1,HMDB0248372,Organic acids and derivatives,detected
+C21H45NO3S,1,HMDB0245635,Organic acids and derivatives,detected
+C22H14F7N5O2,1,HMDB0259511,Organoheterocyclic compounds,detected
+C22H14INO6,1,HMDB0246814,Organoheterocyclic compounds,detected
+C22H15ClN2O,1,HMDB0244735,Organoheterocyclic compounds,detected
+C22H15NO4S2,1,HMDB0254040,Benzenoids,detected
+C22H17F6N3O7,1,HMDB0259684,Organic oxygen compounds,detected
+C22H17N7O13S2,1,HMDB0244420,Benzenoids,detected
+C22H18F3N5O2S2,1,HMDB0251052,Benzenoids,detected
+C22H19N7O13S2,1,HMDB0258115,"Nucleosides, nucleotides, and analogues",detected
+C22H20F2O3,1,HMDB0252214,Benzenoids,detected
+C22H21Cl2N3O5,1,HMDB0244404,Organoheterocyclic compounds,detected
+C22H21F3N2O4S,1,HMDB0251942,Benzenoids,detected
+C22H21FO4,1,HMDB0248362,Organoheterocyclic compounds,detected
+C22H21O5P,1,HMDB0254193,Benzenoids,detected
+C22H22Cl2F3NO,1,HMDB0061032,Benzenoids,expected
+C22H22Cl2N4O6S,1,HMDB0259584,Organic acids and derivatives,detected
+C22H22IN3O3,1,HMDB0242472,Organoheterocyclic compounds,detected
+C22H22N8O8PS4,1,HMDB0060581,Organoheterocyclic compounds,expected
+C22H23FO3,1,HMDB0250011,Benzenoids,detected
+C22H24N4O4S2,1,HMDB0257330,Benzenoids,detected
+C22H27ClFN3O4,1,HMDB0245274,Benzenoids,detected
+C22H27N2O5P,1,HMDB0254234,Organoheterocyclic compounds,detected
+C22H28Cl2N2O6,1,HMDB0255960,Organoheterocyclic compounds,detected
+C22H28ClN5O3S,1,HMDB0248352,Organoheterocyclic compounds,detected
+C22H28N2S,1,HMDB0256029,Organoheterocyclic compounds,detected
+C22H28N4O10S,1,HMDB0244299,Organic acids and derivatives,detected
+C22H29ClN8,1,HMDB0244487,Organic nitrogen compounds,detected
+C22H29FN6,1,HMDB0259404,Organoheterocyclic compounds,detected
+C22H30N7O9PS,1,HMDB0248031,Organic acids and derivatives,detected
+C22H30N8O6,1,HMDB0257386,Organic acids and derivatives,detected
+C22H30O2S,1,HMDB0247683,Organosulfur compounds,detected
+C22H31ClN4O7,1,HMDB0259348,Organic acids and derivatives,detected
+C22H31ClN6O4,1,HMDB0257893,Organic acids and derivatives,detected
+C22H31GdN3O11,1,HMDB0240283,Organic acids and derivatives,expected
+C22H31N3O11,1,HMDB0249345,Organic acids and derivatives,detected
+C22H33N5O6,1,HMDB0257534,Organic acids and derivatives,detected
+C22H33NS7,1,HMDB0259312,Organoheterocyclic compounds,detected
+C22H34FN7O4,1,HMDB0253975,Organoheterocyclic compounds,detected
+C22H34N6O14,1,HMDB0248661,Organic acids and derivatives,detected
+C22H34N8O7,1,HMDB0248584,Organic acids and derivatives,detected
+C22H35N5O10,1,HMDB0260128,Organic acids and derivatives,detected
+C22H36ClNO,2,HMDB0247891;HMDB0255378,Organic acids and derivatives,detected
+C22H37N3O15,1,HMDB0255242,Organic oxygen compounds,detected
+C22H37N9O10,1,HMDB0253013,Organic acids and derivatives,detected
+C22H38N2O4S,1,HMDB0251636,Benzenoids,detected
+C22H38N6O7,1,HMDB0253033,Organic acids and derivatives,detected
+C22H41N7O8S3,1,HMDB0253024,Organic acids and derivatives,detected
+C22H43N5O7,1,HMDB0242753,Organic oxygen compounds,detected
+C22H44N3O10P,1,HMDB0256200,Organic acids and derivatives,detected
+C236H304N70O159P24,1,HMDB0246886,"Nucleosides, nucleotides, and analogues",detected
+C237H310N72O131P24S24,1,HMDB0252668,Organic Polymers,detected
+C238H314N75O127P23S23,1,HMDB0256367,Organic Polymers,detected
+C23H12Cl2N4O5,1,HMDB0251630,Organoheterocyclic compounds,detected
+C23H14Cl2N6O8S2,1,HMDB0257125,Benzenoids,detected
+C23H14N2O6S,1,HMDB0252361,Organoheterocyclic compounds,detected
+C23H15Cl2NO2S3,1,HMDB0247974,Benzenoids,detected
+C23H18F3N5O4S2,1,HMDB0259608,Benzenoids,detected
+C23H19F5N6O2,1,HMDB0251640,Benzenoids,detected
+C23H20F2N4O3,1,HMDB0249323,Benzenoids,detected
+C23H20F3N5O3S2,1,HMDB0259443,Benzenoids,detected
+C23H20FNO6,1,HMDB0242230,Benzenoids,detected
+C23H20N4O8S2,1,HMDB0252127,Organoheterocyclic compounds,detected
+C23H21FN4S,1,HMDB0256065,Organoheterocyclic compounds,detected
+C23H21FO3,1,HMDB0259323,Benzenoids,detected
+C23H22ClN5OS,1,HMDB0251660,Organoheterocyclic compounds,detected
+C23H22F2N4O2,1,HMDB0251586,Benzenoids,detected
+C23H22FNO4,1,HMDB0250816,Benzenoids,detected
+C23H22IN5O5,1,HMDB0253316,Organoheterocyclic compounds,detected
+C23H23Cl2F3N4O3S,1,HMDB0250032,Organoheterocyclic compounds,detected
+C23H24FNO4,1,HMDB0253359,Organoheterocyclic compounds,detected
+C23H24N6O7,1,HMDB0248638,Organoheterocyclic compounds,detected
+C23H25Cl2N3,1,HMDB0249302,Organoheterocyclic compounds,detected
+C23H25Cl2N7O4,1,HMDB0248635,Organoheterocyclic compounds,detected
+C23H25ClN4O,1,HMDB0256167,Organoheterocyclic compounds,detected
+C23H25N7O5,1,HMDB0249963,Organoheterocyclic compounds,detected
+C23H26F3N3O2,1,HMDB0259905,Organoheterocyclic compounds,detected
+C23H26F3N3O3S,1,HMDB0253862,Organic acids and derivatives,detected
+C23H27ClO2,1,HMDB0245524,Benzenoids,detected
+C23H29FN2OS,1,HMDB0253639,Organoheterocyclic compounds,detected
+C23H29N,1,HMDB0253389,Benzenoids,detected
+C23H30F3N3O4S2,1,HMDB0249969,Organoheterocyclic compounds,detected
+C23H30N6OS3,1,HMDB0258155,Organic acids and derivatives,detected
+C23H30NO7,1,HMDB0060897,Organic acids and derivatives,expected
+C23H31N10O17P3,1,HMDB0304411,"Nucleosides, nucleotides, and analogues",expected
+C23H32N4,1,HMDB0250510,Organoheterocyclic compounds,detected
+C23H32N4O8,2,HMDB0247776;HMDB0259949,Organic acids and derivatives,detected
+C23H36N2,1,HMDB0254374,Benzenoids,detected
+C23H36N8O5,1,HMDB0250210,Organic acids and derivatives,detected
+C23H38N8O5,1,HMDB0250804,Organic acids and derivatives,detected
+C23H39N9O10,1,HMDB0252941,Organic acids and derivatives,detected
+C23H43N9O8S,1,HMDB0250699,Organic acids and derivatives,detected
+C23H43NO12P2,1,HMDB0001445,Organic oxygen compounds,expected
+C24H12Cl4N2O5,1,HMDB0257558,Benzenoids,detected
+C24H13NO7,1,HMDB0252363,Organoheterocyclic compounds,detected
+C24H14Cl2O7,4,HMDB0245587;HMDB0251193;HMDB0257840;HMDB0258000,Organoheterocyclic compounds,detected
+C24H16Cl2O7,3,HMDB0246648;HMDB0257769;HMDB0257857,Organoheterocyclic compounds,detected
+C24H16N6O6,1,HMDB0256397,Benzenoids,detected
+C24H17N5O6,1,HMDB0246195,Benzenoids,detected
+C24H18ClF2N3O,1,HMDB0244498,Organoheterocyclic compounds,detected
+C24H18N2O7,2,HMDB0250827;HMDB0257726,Organoheterocyclic compounds,detected
+C24H19ClN2OS,1,HMDB0257952,Organoheterocyclic compounds,detected
+C24H20F6N6O2,1,HMDB0242238,Benzenoids,detected
+C24H21F2NO4,1,HMDB0258326,Benzenoids,detected
+C24H22I6N2O6,1,HMDB0253515,Benzenoids,detected
+C24H23Cl2N7O,1,HMDB0259577,Organic acids and derivatives,detected
+C24H23N7,1,HMDB0253846,Benzenoids,detected
+C24H23NO2S,1,HMDB0253365,Benzenoids,detected
+C24H24N6O2S3,1,HMDB0249359,Benzenoids,detected
+C24H25F3N6S,1,HMDB0254804,Organoheterocyclic compounds,detected
+C24H26N6O2S,1,HMDB0249805,Organoheterocyclic compounds,detected
+C24H27N7O6,1,HMDB0248640,Benzenoids,detected
+C24H28N2O8S,1,HMDB0256650,Organic oxygen compounds,detected
+C24H30FN7O,1,HMDB0249799,Organoheterocyclic compounds,detected
+C24H31ClO4,1,HMDB0246555,Benzenoids,detected
+C24H31N7O17P2,1,HMDB0255416,"Nucleosides, nucleotides, and analogues",detected
+C24H34ClNO18,2,HMDB0242592;HMDB0244430,Organic oxygen compounds,detected
+C24H35N5O11,1,HMDB0253331,Organic acids and derivatives,detected
+C24H35N7O8,1,HMDB0259261,Organic acids and derivatives,detected
+C24H36N8O7,1,HMDB0259130,Organic acids and derivatives,detected
+C24H36N8O9S,1,HMDB0250625,Organic acids and derivatives,detected
+C24H42N2OS3,1,HMDB0249954,Organic nitrogen compounds,detected
+C24H43CaO6,1,HMDB0303632,Organic acids and derivatives,expected
+C24H43NaO6,1,HMDB0303328,Organic acids and derivatives,expected
+C24H44Cl6,1,HMDB0250128,Organohalogen compounds,detected
+C24H48N4O6,1,HMDB0257531,Organic nitrogen compounds,detected
+C24H51N,1,HMDB0259251,Organic nitrogen compounds,detected
+C24H51OP,1,HMDB0259253,Organophosphorus compounds,detected
+C24H51P,1,HMDB0259252,Organophosphorus compounds,detected
+C256H381N65O79S6,1,HMDB0253501,Organic Polymers,detected
+C258H401N79O78,1,HMDB0253804,Organic Polymers,detected
+C25H18Cl3N3O3,1,HMDB0255455,Organoheterocyclic compounds,detected
+C25H18F2N2O7,1,HMDB0250829,Organoheterocyclic compounds,detected
+C25H19F10NO4,1,HMDB0253861,Benzenoids,detected
+C25H19F2NO5,1,HMDB0259430,Organic acids and derivatives,detected
+C25H22Cl2O10S,1,HMDB0259887,Organic oxygen compounds,detected
+C25H22FNO3,1,HMDB0256618,Organoheterocyclic compounds,detected
+C25H24FNO,1,HMDB0242280,Organoheterocyclic compounds,detected
+C25H26FN3O2,1,HMDB0245281,Organoheterocyclic compounds,detected
+C25H27FN4O2,1,HMDB0244701,Organoheterocyclic compounds,detected
+C25H27IN4O2,1,HMDB0256051,Organic oxygen compounds,detected
+C25H27N5,1,HMDB0248686,Benzenoids,detected
+C25H28N2O12,1,HMDB0244575,Organic acids and derivatives,detected
+C25H29N9O9S2,1,HMDB0249768,Organic acids and derivatives,detected
+C25H30N8O2,1,HMDB0254939,Organoheterocyclic compounds,detected
+C25H33ClN6O3,2,HMDB0247354;HMDB0252243,Organic acids and derivatives,detected
+C25H34N2O3S2,1,HMDB0256152,Organic acids and derivatives,detected
+C25H34N6O6S,1,HMDB0260138,Organic acids and derivatives,detected
+C25H36N2O7S,1,HMDB0247866,Benzenoids,detected
+C25H40N8O7,2,HMDB0247808;HMDB0251803,Organic acids and derivatives,detected
+C25H43N3O18,1,HMDB0252153,Organic oxygen compounds,detected
+C25H47N3O6,1,HMDB0253705,Organic acids and derivatives,detected
+C261H449N91O56,1,HMDB0259495,Benzenoids,detected
+C264H406N80O77S3,1,HMDB0253223,Organic Polymers,detected
+C26H14Cl2N2O10S2,1,HMDB0244391,Organoheterocyclic compounds,detected
+C26H17NO4,1,HMDB0258456,Benzenoids,detected
+C26H23ClN6O2,1,HMDB0259888,Benzenoids,detected
+C26H23N5O5,2,HMDB0246757;HMDB0257259,Organoheterocyclic compounds,detected
+C26H24Cl3NO,2,HMDB0061083;HMDB0251031,Benzenoids,detected;expected
+C26H24FN3O3,1,HMDB0258269,Benzenoids,detected
+C26H26FNO,1,HMDB0259633,Organoheterocyclic compounds,detected
+C26H26FNO5,1,HMDB0259671,Benzenoids,detected
+C26H27ClO8,1,HMDB0260099,Organic oxygen compounds,detected
+C26H27N5O7S,1,HMDB0253253,Organoheterocyclic compounds,detected
+C26H29N2O14,1,HMDB0036379,Organic oxygen compounds,expected
+C26H31Cl2N3,1,HMDB0248331,Organoheterocyclic compounds,detected
+C26H31N7O6,1,HMDB0248639,Benzenoids,detected
+C26H32FNO4,1,HMDB0249823,Organoheterocyclic compounds,detected
+C26H33F2N2O9P,1,HMDB0250420,Organoheterocyclic compounds,detected
+C26H34ClN6O2P,1,HMDB0242456,Organoheterocyclic compounds,detected
+C26H34N4O10S,1,HMDB0250219,Organic acids and derivatives,detected
+C26H34N8O5,1,HMDB0259666,Organic acids and derivatives,detected
+C26H35F2NO7,2,HMDB0249819;HMDB0260377,Organoheterocyclic compounds,detected
+C26H35FN4O2S,1,HMDB0249924,Organoheterocyclic compounds,detected
+C26H35O2P,1,HMDB0247173,Benzenoids,detected
+C26H36ClN7O7S,1,HMDB0250847,Organic acids and derivatives,detected
+C26H36F2N2O,1,HMDB0250309,Benzenoids,detected
+C26H45N5O10,1,HMDB0252757,Organic acids and derivatives,detected
+C26H46O17,1,HMDB0303582,Organic oxygen compounds,expected
+C26H48N6O8,1,HMDB0253397,Organic acids and derivatives,detected
+C26H54O8,1,HMDB0251574,Organic oxygen compounds,detected
+C26H56NO5PS,1,HMDB0253400,Organic nitrogen compounds,detected
+C27H17N3O5S,1,HMDB0260313,Benzenoids,detected
+C27H20Cl2N4O10S,1,HMDB0260319,Organic acids and derivatives,detected
+C27H22N4O3S,1,HMDB0244691,Benzenoids,detected
+C27H24F3N3O3,1,HMDB0255483,Organoheterocyclic compounds,detected
+C27H24N4O9,1,HMDB0253173,Benzenoids,detected
+C27H25F3N6O,1,HMDB0244415,Organoheterocyclic compounds,detected
+C27H25FN4O4S,1,HMDB0252984,Benzenoids,detected
+C27H28Cl2N4O5S,1,HMDB0260126,Organic acids and derivatives,detected
+C27H29ClN6O5,1,HMDB0248155,Benzenoids,detected
+C27H29FN2O,1,HMDB0251442,Benzenoids,detected
+C27H29IN2,1,HMDB0253855,Benzenoids,detected
+C27H29N5O7S,1,HMDB0253252,Organoheterocyclic compounds,detected
+C27H30INO10,1,HMDB0246636,Benzenoids,detected
+C27H30N2O7S2,1,HMDB0031987,Organoheterocyclic compounds,expected
+C27H30N8O4,1,HMDB0248641,Organoheterocyclic compounds,detected
+C27H30O5S,1,HMDB0259055,Organoheterocyclic compounds,detected
+C27H31ClO16,1,HMDB0302891,Organic oxygen compounds,expected
+C27H31N7O2,2,HMDB0248754;HMDB0248755,Benzenoids,detected
+C27H31NOS2,1,HMDB0255477,Organoheterocyclic compounds,detected
+C27H33ClO12,1,HMDB0259686,Organic oxygen compounds,detected
+C27H34N8O4,1,HMDB0248637,Organoheterocyclic compounds,detected
+C27H35FN4O12,1,HMDB0259962,Organic acids and derivatives,detected
+C27H36N6O6S,1,HMDB0254489,Organic acids and derivatives,detected
+C27H36N8O5,1,HMDB0253010,Organic acids and derivatives,detected
+C27H40N8O6,1,HMDB0245648,Organic acids and derivatives,detected
+C27H40N8O9,1,HMDB0258927,Organic acids and derivatives,detected
+C27H41N9O7,1,HMDB0252833,Organic acids and derivatives,detected
+C27H46N6O13S,1,HMDB0256201,Organic acids and derivatives,detected
+C27H50FN4O5PS,1,HMDB0252476,Organoheterocyclic compounds,detected
+C27H56NO4P,1,HMDB0251925,Organic nitrogen compounds,detected
+C284H432N84O79S7,1,HMDB0247639,Organic Polymers,detected
+C288H476N72O108S,1,HMDB0260440,Organic Polymers,detected
+C28H14N2O4,1,HMDB0253449,Organoheterocyclic compounds,detected
+C28H19P,1,HMDB0251454,Benzenoids,detected
+C28H20O13,1,HMDB0245556,Organoheterocyclic compounds,detected
+C28H24N2,1,HMDB0257936,Organoheterocyclic compounds,detected
+C28H26N5O3P,1,HMDB0249867,Benzenoids,detected
+C28H31ClO10,1,HMDB0034093,Benzenoids,expected
+C28H31NO10,1,HMDB0242316,Organic oxygen compounds,detected
+C28H32N6,1,HMDB0259160,Benzenoids,detected
+C28H33F2N7,1,HMDB0257391,Benzenoids,detected
+C28H33FN4S,1,HMDB0250521,Organic nitrogen compounds,detected
+C28H35N5O12,1,HMDB0251075,Organic acids and derivatives,detected
+C28H35NO2S2,1,HMDB0257253,Benzenoids,detected
+C28H37N7O6,1,HMDB0257786,Benzenoids,detected
+C28H38ClN3O2S,1,HMDB0256351,Organoheterocyclic compounds,detected
+C28H38N6O6S,1,HMDB0250832,Organic acids and derivatives,detected
+C28H42N6O12S,1,HMDB0251867,Organic acids and derivatives,detected
+C28H44,1,HMDB0251425,Benzenoids,detected
+C28H49N13O10S2,1,HMDB0248588,Organic acids and derivatives,detected
+C28H49N9O9,1,HMDB0252831,Organic acids and derivatives,detected
+C28H49NOS,1,HMDB0253189,Benzenoids,detected
+C28H50N2O19P2,1,HMDB0001196,Organic oxygen compounds,expected
+C28H52N4O2,1,HMDB0249358,Organoheterocyclic compounds,detected
+C28H53N7O8,1,HMDB0250013,Organic acids and derivatives,detected
+C29H19NO11,1,HMDB0244679,Organoheterocyclic compounds,detected
+C29H27ClFN7O2,1,HMDB0256380,Organoheterocyclic compounds,detected
+C29H27N3O14,1,HMDB0252525,Organic acids and derivatives,detected
+C29H30F3N5O2,1,HMDB0255575,Benzenoids,detected
+C29H31F3N6O2,1,HMDB0248836,Benzenoids,detected
+C29H32F2N2O2,1,HMDB0258351,Organoheterocyclic compounds,detected
+C29H33FN2O6,1,HMDB0251745,Organoheterocyclic compounds,detected
+C29H35N11O11S,1,HMDB0251680,Organic acids and derivatives,detected
+C29H41N5O7S,1,HMDB0250840,Organic acids and derivatives,detected
+C29H44O2S2,1,HMDB0254375,Benzenoids,detected
+C29H46N6O12S,1,HMDB0249946,Organic acids and derivatives,detected
+C29H50N2O3,1,HMDB0249892,Organic nitrogen compounds,detected
+C29H52O21,1,HMDB0253113,Organic oxygen compounds,detected
+C29H55N9O8,1,HMDB0253029,Organic acids and derivatives,detected
+C29H55NO3S,1,HMDB0242096,Organic acids and derivatives,predicted
+C29H57N5O12,1,HMDB0059796,Organic acids and derivatives,expected
+C2CaO4,1,HMDB0302182,Organic acids and derivatives,expected
+C2Cl2F2,1,HMDB0244018,Organohalogen compounds,detected
+C2Cl2O,1,HMDB0251198,Organohalogen compounds,detected
+C2Cl3O,1,HMDB0259170,Organohalogen compounds,detected
+C2Cl4O,1,HMDB0259171,Organohalogen compounds,detected
+C2Cl4O2,1,HMDB0258869,Organic acids and derivatives,detected
+C2Cl6O2,1,HMDB0256348,Organohalogen compounds,detected
+C2ClF3,1,HMDB0250127,Organohalogen compounds,detected
+C2H2ClF3O2S,1,HMDB0245338,Organohalogen compounds,detected
+C2H2F3NO,1,HMDB0245337,Organic acids and derivatives,detected
+C2H2N2O,3,HMDB0244141;HMDB0244181;HMDB0252535,Organoheterocyclic compounds,detected
+C2H2N2O2,2,HMDB0246696;HMDB0251151,"Organic 1,3-dipolar compounds;Organoheterocyclic compounds",detected
+C2H2N2O4,1,HMDB0251146,Organic nitrogen compounds,detected
+C2H2N2S3,1,HMDB0244326,Organoheterocyclic compounds,detected
+C2H2N4O,1,HMDB0258936,Organoheterocyclic compounds,detected
+C2H2N4O3,1,HMDB0257428,"Organic 1,3-dipolar compounds",detected
+C2H2O6,2,HMDB0252002;HMDB0256349,Organic acids and derivatives,detected
+C2H2O7,1,HMDB0249181,Organic acids and derivatives,detected
+C2H3F3,1,HMDB0244033,Organohalogen compounds,detected
+C2H3KO2,1,HMDB0303539,Organic acids and derivatives,expected
+C2H3N3S,1,HMDB0244972,Organoheterocyclic compounds,detected
+C2H3NO4,1,HMDB0253431,Organic acids and derivatives,detected
+C2H3NaO2,1,HMDB0303540,Organic acids and derivatives,expected
+C2H4F2,2,HMDB0244022;HMDB0244073,Organohalogen compounds,detected
+C2H4I2,1,HMDB0244023,Organohalogen compounds,detected
+C2H4N2O6,1,HMDB0252070,Organic oxygen compounds,detected
+C2H4N2S2,1,HMDB0251494,Organosulfur compounds,detected
+C2H4N2S4,1,HMDB0259040,Organosulfur compounds,detected
+C2H5ClO2,1,HMDB0245067,Organohalogen compounds,detected
+C2H5F,1,HMDB0252377,Organohalogen compounds,detected
+C2H5N3S2,1,HMDB0251491,Organosulfur compounds,detected
+C2H5NO2S,1,HMDB0257419,Organic nitrogen compounds,detected
+C2H5NO4S,1,HMDB0245317,Organic acids and derivatives,detected
+C2H5NO7S2,1,HMDB0258740,Organic acids and derivatives,detected
+C2H5Na3O8,1,HMDB0303538,Organic acids and derivatives,expected
+C2H5O3P,1,HMDB0259829,Organic acids and derivatives,detected
+C2H6ClN,1,HMDB0245071,Organohalogen compounds,detected
+C2H6ClNO3S,1,HMDB0255102,Organic acids and derivatives,detected
+C2H6Fe2N4O4S2,1,HMDB0035290,Organoheterocyclic compounds,expected
+C2H6N6S,1,HMDB0244791,Organoheterocyclic compounds,detected
+C2H6NO2P,1,HMDB0242461,Organic acids and derivatives,detected
+C2H6O6S2,1,HMDB0244098,Organic acids and derivatives,detected
+C2H6SSe,1,HMDB0030879,Organosulfur compounds,expected
+C2H7NO3,2,HMDB0247334;HMDB0259134,Organic acids and derivatives;Organic oxygen compounds,detected
+C2H7O3PS,2,HMDB0061735;HMDB0252086,Organic acids and derivatives,detected;quantified
+C2HCl2F3,1,HMDB0245328,Organohalogen compounds,detected
+C2HClF2O2,1,HMDB0250111,Organic acids and derivatives,detected
+C2HClF4,1,HMDB0245049,Organohalogen compounds,detected
+C2HF3,1,HMDB0259205,Organohalogen compounds,detected
+C2HF3O,1,HMDB0259202,Organohalogen compounds,detected
+C2HF5,1,HMDB0256265,Organohalogen compounds,detected
+C2HF6NO4S2,1,HMDB0247493,Organic acids and derivatives,detected
+C2HKO4,1,HMDB0302937,Organic acids and derivatives,expected
+C2HN3O2,1,HMDB0259155,Organic acids and derivatives,detected
+C2MgO4,1,HMDB0302914,Organic acids and derivatives,expected
+C2N2Na2S2,1,HMDB0303641,Organic salts,expected
+C2NO4P,1,HMDB0247915,Organic acids and derivatives,detected
+C2Na3O6,1,HMDB0303303,Organic acids and derivatives,expected
+C30H21I7N2O7,2,HMDB0260129;HMDB0260143,Organic acids and derivatives,detected
+C30H25F6N3O2,1,HMDB0260199,Organoheterocyclic compounds,detected
+C30H25NO9,1,HMDB0254860,Benzenoids,detected
+C30H26Cl3N7O,1,HMDB0256977,Organoheterocyclic compounds,detected
+C30H27Cl2N5O4,1,HMDB0252277,Organic acids and derivatives,detected
+C30H27F3N8O3,1,HMDB0260409,Benzenoids,detected
+C30H27N5O7,1,HMDB0255493,"Nucleosides, nucleotides, and analogues",detected
+C30H28N4O3S,1,HMDB0254793,Benzenoids,detected
+C30H30N2O19,1,HMDB0254300,Organic acids and derivatives,detected
+C30H31F2NO8,1,HMDB0249905,Organic oxygen compounds,detected
+C30H32Cl3N5O3,1,HMDB0249926,Benzenoids,detected
+C30H32N6O2,1,HMDB0253734,Organoheterocyclic compounds,detected
+C30H33Cl2F2N5O2,1,HMDB0251618,Benzenoids,detected
+C30H33N7O4,1,HMDB0248636,Organoheterocyclic compounds,detected
+C30H36N6O9,1,HMDB0247308,Organic acids and derivatives,detected
+C30H38N15O19P3,1,HMDB0255951,"Nucleosides, nucleotides, and analogues",detected
+C30H38N15O22P3,1,HMDB0256676,"Nucleosides, nucleotides, and analogues",detected
+C30H38N6O11,1,HMDB0059795,Organic acids and derivatives,expected
+C30H40FN3O6,1,HMDB0259971,Organic acids and derivatives,detected
+C30H40N6O6S,1,HMDB0247158,Organic acids and derivatives,detected
+C30H42N2O15S2,1,HMDB0303664,Organic oxygen compounds,expected
+C30H42O19,1,HMDB0256427,Organic oxygen compounds,detected
+C30H49N9O10S,1,HMDB0255464,Organic acids and derivatives,detected
+C30H50O19,1,HMDB0253166,Organic oxygen compounds,detected
+C30H58O4S2,1,HMDB0038474,Organic acids and derivatives,expected
+C30H64N4O2,1,HMDB0251147,Organic nitrogen compounds,detected
+C31H20ClN5OS,1,HMDB0257273,Organoheterocyclic compounds,detected
+C31H28ClFN6O4,1,HMDB0257049,Organoheterocyclic compounds,detected
+C31H28F2N4O3,1,HMDB0242229,Organoheterocyclic compounds,detected
+C31H29N3O5S2,1,HMDB0254779,Organoheterocyclic compounds,detected
+C31H32N2O13S,1,HMDB0259939,Organic acids and derivatives,detected
+C31H36ClN3O3S,1,HMDB0242463,Benzenoids,detected
+C31H36N6O8,1,HMDB0250970,Alkaloids and derivatives,detected
+C31H39FN4O9,1,HMDB0259977,Benzenoids,detected
+C31H39NO4S,1,HMDB0258989,Benzenoids,detected
+C31H41F5O3S,1,HMDB0242367,Benzenoids,detected
+C31H42O17,1,HMDB0302806,Organic oxygen compounds,expected
+C31H44Cl2N2O3,1,HMDB0246669,Organoheterocyclic compounds,detected
+C31H45FN4O4,1,HMDB0245737,Organic acids and derivatives,detected
+C31H46O18S2,1,HMDB0249654,Organic acids and derivatives,detected
+C31H51N9O7,1,HMDB0244598,Organic acids and derivatives,detected
+C31H56O22,1,HMDB0303342,Organic oxygen compounds,expected
+C32H17ClN8,1,HMDB0256505,Organoheterocyclic compounds,detected
+C32H28ClN3O3,1,HMDB0250036,Benzenoids,detected
+C32H28F3N5O4,1,HMDB0248293,Organoheterocyclic compounds,detected
+C32H28N4O3,1,HMDB0244634,Organic oxygen compounds,detected
+C32H30ClN3O7,1,HMDB0260100,Organic oxygen compounds,detected
+C32H31F5N8O3,1,HMDB0260270,Organoheterocyclic compounds,detected
+C32H31N3O16,1,HMDB0252526,Organic acids and derivatives,detected
+C32H32N2O12,1,HMDB0255845,Organic acids and derivatives,detected
+C32H34N2O5S2,1,HMDB0250456,Benzenoids,detected
+C32H42N3O13P,1,HMDB0254932,Organic acids and derivatives,detected
+C32H43N5O4,1,HMDB0248685,Organic acids and derivatives,detected
+C32H43N9O9,1,HMDB0249496,Organic acids and derivatives,detected
+C32H44N6O7,1,HMDB0250629,Organic acids and derivatives,detected
+C32H46FN5O11,1,HMDB0259976,Organic acids and derivatives,detected
+C32H50N4O8,1,HMDB0244712,Organic acids and derivatives,detected
+C32H54N4O2S2,1,HMDB0248948,Benzenoids,detected
+C32H54N7O18P3S,1,HMDB0060160,Benzenoids,expected
+C32H56N8,1,HMDB0260022,Organoheterocyclic compounds,detected
+C32H57N9O23P4S,1,HMDB0059598,Organic oxygen compounds,expected
+C32H61N13O9,1,HMDB0253780,Organic acids and derivatives,detected
+C33H28O18,1,HMDB0029629,Organic oxygen compounds,expected
+C33H32FeN4O4,1,HMDB0012947,Organoheterocyclic compounds,expected
+C33H36N3O7P,1,HMDB0257370,Organic acids and derivatives,detected
+C33H36N6O3S,1,HMDB0252657,Benzenoids,detected
+C33H38Cl3N3O4,1,HMDB0260256,Organic acids and derivatives,detected
+C33H38N4O10,1,HMDB0249922,Organic oxygen compounds,detected
+C33H38N8O6,2,HMDB0249497;HMDB0250214,Organic acids and derivatives,detected
+C33H40N6O3S,1,HMDB0257612,Organoheterocyclic compounds,detected
+C33H40N8O6,1,HMDB0249042,Organic acids and derivatives,detected
+C33H41F3N10O7,1,HMDB0259960,Organic acids and derivatives,detected
+C33H41NO13,1,HMDB0249683,Benzenoids,detected
+C33H42N8O10S2,1,HMDB0256768,Organic acids and derivatives,detected
+C33H43F3N2O2S,1,HMDB0252396,Organoheterocyclic compounds,detected
+C33H46N8O7,1,HMDB0256865,Organic acids and derivatives,detected
+C33H47N5O7,1,HMDB0249736,Organic acids and derivatives,detected
+C33H50N4O9,1,HMDB0259968,Organic acids and derivatives,detected
+C33H57F2N5O9,1,HMDB0260334,Organic acids and derivatives,detected
+C33H57N11O9,1,HMDB0258212,Organic acids and derivatives,detected
+C34H28N4O5,1,HMDB0260033,Organoheterocyclic compounds,detected
+C34H28N6O9S3,1,HMDB0259844,Benzenoids,detected
+C34H29N9O4,1,HMDB0258134,Benzenoids,detected
+C34H32FeN5O5,1,HMDB0037761,Organoheterocyclic compounds,expected
+C34H34N6O3,1,HMDB0259467,Organoheterocyclic compounds,detected
+C34H40N10O15,1,HMDB0259214,Organic acids and derivatives,detected
+C34H41N13O11S,1,HMDB0257392,"Nucleosides, nucleotides, and analogues",detected
+C34H46N4O6,1,HMDB0253362,Organic acids and derivatives,detected
+C34H46N4O6S,1,HMDB0253349,Organic acids and derivatives,detected
+C34H46N8O9S,1,HMDB0243755,"Nucleosides, nucleotides, and analogues",detected
+C34H47N9O12S3,1,HMDB0244566,Organic acids and derivatives,detected
+C34H48N6O10,1,HMDB0251632,Organic acids and derivatives,detected
+C34H56N10O9,1,HMDB0259111,Organic acids and derivatives,detected
+C34H56N14O13,1,HMDB0249506,Organic acids and derivatives,detected
+C34H68N2O14P2,1,HMDB0258192,Organic oxygen compounds,detected
+C34H72N2O12,1,HMDB0259449,Organic nitrogen compounds,detected
+C35H24,1,HMDB0244177,Benzenoids,detected
+C35H30O21,1,HMDB0040626,Organic oxygen compounds,expected
+C35H31N3O5,1,HMDB0247223,Organoheterocyclic compounds,detected
+C35H34Cl2N4O8,1,HMDB0254186,Benzenoids,detected
+C35H34N6O3,1,HMDB0253735,Benzenoids,detected
+C35H35NO12,1,HMDB0260026,Organic oxygen compounds,detected
+C35H36F3N3O4,1,HMDB0252982,Organoheterocyclic compounds,detected
+C35H37N5O2S,1,HMDB0250072,Organoheterocyclic compounds,detected
+C35H38F2N8O4,1,HMDB0257482,Organoheterocyclic compounds,detected
+C35H45N5O6S2,1,HMDB0253838,Organic acids and derivatives,detected
+C35H49N10O18P,1,HMDB0251627,Organic acids and derivatives,detected
+C35H56N10O15,1,HMDB0250865,Organic acids and derivatives,detected
+C35H56N8O10S,1,HMDB0244469,Organic acids and derivatives,detected
+C36H32Cl4N6O4,1,HMDB0260301,Benzenoids,detected
+C36H33N3O5,1,HMDB0247222,Organic oxygen compounds,detected
+C36H35F3N2O4,1,HMDB0259469,Benzenoids,detected
+C36H44,1,HMDB0247191,Benzenoids,detected
+C36H44N2O4S,1,HMDB0246150,Benzenoids,detected
+C36H44N6O5S,1,HMDB0247834,Benzenoids,detected
+C36H51N9O20S3,1,HMDB0259685,Organic acids and derivatives,detected
+C36H55NO28,1,HMDB0246543,Organic oxygen compounds,detected
+C36H58O29P2,1,HMDB0029923,Organic oxygen compounds,expected
+C36H59N2O7P,1,HMDB0258464,Organoheterocyclic compounds,detected
+C36H60O55S9,1,HMDB0253089,Organic oxygen compounds,detected
+C36H60O84S18,1,HMDB0248193,Organic oxygen compounds,detected
+C36H63N11O8,1,HMDB0245135,Organic acids and derivatives,detected
+C36H64O,1,HMDB0260365,Organic oxygen compounds,detected
+C36H66O,1,HMDB0254101,Organic oxygen compounds,detected
+C36H70O,1,HMDB0255338,Organic oxygen compounds,detected
+C36H70O19,1,HMDB0249797,Organic oxygen compounds,detected
+C36H72O,1,HMDB0030937,Organic oxygen compounds,expected
+C36H72O4S2Sn,1,HMDB0031615,Organic acids and derivatives,expected
+C37H28O23,1,HMDB0247916,Organic nitrogen compounds,detected
+C37H39N5O17,1,HMDB0252527,Organic acids and derivatives,detected
+C37H41N5O3,1,HMDB0258061,Organoheterocyclic compounds,detected
+C37H42F3N5O13,1,HMDB0249716,Benzenoids,detected
+C37H44N2O13S,1,HMDB0254668,Organic acids and derivatives,detected
+C37H51N9O10S,1,HMDB0258222,Organic acids and derivatives,detected
+C37H56N6O8S,1,HMDB0244524,Organic acids and derivatives,detected
+C37H60O8,1,HMDB0035821,Organic oxygen compounds,expected
+C37H66FNO13,1,HMDB0252409,Organic oxygen compounds,detected
+C37H67N9O11,1,HMDB0249957,Organic acids and derivatives,detected
+C38H43N3O18,1,HMDB0257028,Organic acids and derivatives,detected
+C38H47NO13,1,HMDB0245874,Organic acids and derivatives,detected
+C38H48N8O7S,1,HMDB0260089,Organic acids and derivatives,detected
+C38H49N7O7,1,HMDB0257486,Organoheterocyclic compounds,detected
+C38H52N10O8,1,HMDB0257011,Organic acids and derivatives,detected
+C38H53N3O2,1,HMDB0250212,Organoheterocyclic compounds,detected
+C38H58N6O2,1,HMDB0255813,Benzenoids,detected
+C38H62O21,1,HMDB0037126,Organic acids and derivatives,expected
+C38H63N2O7P,1,HMDB0258466,Organoheterocyclic compounds,detected
+C38H63N7O8,1,HMDB0254260,Organic acids and derivatives,detected
+C38H64N12O8,1,HMDB0247884,Organic acids and derivatives,detected
+C38H74N18O10,1,HMDB0256628,Organic acids and derivatives,detected
+C38H76O11,1,HMDB0249383,Organic oxygen compounds,detected
+C39H34O8P2,1,HMDB0247001,Benzenoids,detected
+C39H37NO12,1,HMDB0060787,Benzenoids,expected
+C39H38N2O21,1,HMDB0302989,Organic acids and derivatives,expected
+C39H38N4O8,1,HMDB0258792,Organic oxygen compounds,detected
+C39H39FN4O14,1,HMDB0252163,Organic acids and derivatives,detected
+C39H54N6O10,1,HMDB0257355,Benzenoids,detected
+C39H55N9O17,1,HMDB0259306,Organic acids and derivatives,detected
+C39H60N12O11,1,HMDB0247715,Organic acids and derivatives,detected
+C39H62N10O15,1,HMDB0247728,Organic acids and derivatives,detected
+C39H62O13,1,HMDB0039003,Organic acids and derivatives,expected
+C39H63N11O10,1,HMDB0259047,Organic acids and derivatives,detected
+C39H63N5O6S,1,HMDB0249853,Organic acids and derivatives,detected
+C39H64N12O19,1,HMDB0244321,Organic acids and derivatives,detected
+C39H66O31,1,HMDB0253289,Organic oxygen compounds,detected
+C39H70N2O13,1,HMDB0254121,Organic oxygen compounds,detected
+C39H74N2O11,1,HMDB0249627,Organic oxygen compounds,detected
+C3Cl6O3,1,HMDB0259266,Organic acids and derivatives,detected
+C3F6,1,HMDB0253134,Organohalogen compounds,detected
+C3H10N3O3P,1,HMDB0249660,Organic acids and derivatives,detected
+C3H11NNaO9P3,1,HMDB0303193,Organic acids and derivatives,expected
+C3H12Al,1,HMDB0302934,Hydrocarbon derivatives,expected
+C3H2Cl4O2,1,HMDB0245336,Organic acids and derivatives,detected
+C3H2F6,1,HMDB0244039,Organohalogen compounds,detected
+C3H2FN3O2,1,HMDB0252376,Organohalogen compounds,detected
+C3H2N4O,1,HMDB0251154,"Organic 1,3-dipolar compounds",detected
+C3H2N6,1,HMDB0253424,Organoheterocyclic compounds,detected
+C3H3Br2ClO,1,HMDB0040187,Organic oxygen compounds,expected
+C3H3Cl3,1,HMDB0244043,Organohalogen compounds,detected
+C3H3Cl3O,2,HMDB0244030;HMDB0259175,Organic oxygen compounds;Organoheterocyclic compounds,detected
+C3H3F3O2,1,HMDB0245298,Organic oxygen compounds,detected
+C3H3F5,1,HMDB0244038,Organohalogen compounds,detected
+C3H3F5O,2,HMDB0245341;HMDB0256268,Organohalogen compounds,detected
+C3H3NO3,2,HMDB0245467;HMDB0253283,Organoheterocyclic compounds,detected
+C3H3NO4S3,1,HMDB0258602,Organoheterocyclic compounds,detected
+C3H3NOS,1,HMDB0253697,Organoheterocyclic compounds,detected
+C3H3O7P,1,HMDB0252837,Organic acids and derivatives,detected
+C3H3O9P,1,HMDB0249182,Organic oxygen compounds,detected
+C3H4Cl3NO2,1,HMDB0245335,Organic acids and derivatives,detected
+C3H4ClNO2,1,HMDB0250117,Organic oxygen compounds,detected
+C3H4F2O,1,HMDB0244167,Organic oxygen compounds,detected
+C3H4N2OS,1,HMDB0245322,Organic acids and derivatives,detected
+C3H4NOP,2,HMDB0255969;HMDB0260394,Organoheterocyclic compounds,detected
+C3H4O8P2,1,HMDB0245860,Organic oxygen compounds,detected
+C3H5Cl2N3O2,1,HMDB0258042,Organic acids and derivatives,detected
+C3H5Cl3O,1,HMDB0244002,Organic oxygen compounds,detected
+C3H6ClN3O2,1,HMDB0243777,Organic acids and derivatives,detected
+C3H6F,1,HMDB0245873,Organohalogen compounds,detected
+C3H6N,1,HMDB0248798,Organoheterocyclic compounds,detected
+C3H7FNO2P,1,HMDB0248770,Organic oxygen compounds,detected
+C3H7N3,1,HMDB0258910,Organoheterocyclic compounds,detected
+C3H7N5O3,1,HMDB0255134,Organic nitrogen compounds,detected
+C3H8ClNO2S,1,HMDB0303385,Organic acids and derivatives,expected
+C3H9N3S,3,HMDB0245191;HMDB0246208;HMDB0248317,Organic nitrogen compounds;Organosulfur compounds,detected
+C3H9N4OPS2,1,HMDB0248492,Organic acids and derivatives,detected
+C3H9NO2S2,1,HMDB0242354,Organic acids and derivatives,detected
+C3H9NS2,1,HMDB0245717,Organosulfur compounds,detected
+C3H9O2PS2,1,HMDB0255875,Organophosphorus compounds,detected
+C3H9O3PS,1,HMDB0255873,Organophosphorus compounds,detected
+C3HCl2N3,1,HMDB0251201,Organoheterocyclic compounds,detected
+C3HNO2S,1,HMDB0258981,Organic acids and derivatives,detected
+C3N6O,1,HMDB0253425,Organoheterocyclic compounds,detected
+C40H37N3O10,1,HMDB0250417,Benzenoids,detected
+C40H38F2N8O7,1,HMDB0254325,Organoheterocyclic compounds,detected
+C40H44N2O3,1,HMDB0252276,Organoheterocyclic compounds,detected
+C40H52O17,1,HMDB0256512,Organic acids and derivatives,detected
+C40H55N7O11S,1,HMDB0258234,Organic acids and derivatives,detected
+C40H56N2O5,1,HMDB0247686,Benzenoids,detected
+C40H56N6O2,1,HMDB0259956,Benzenoids,detected
+C40H59N7O6S,1,HMDB0252925,Organic acids and derivatives,detected
+C40H61N11O9,1,HMDB0249908,Organic acids and derivatives,detected
+C40H61N15O15,1,HMDB0247154,Benzenoids,detected
+C40H68N2O,1,HMDB0034872,Organoheterocyclic compounds,expected
+C40H69N5O7,1,HMDB0248732,Organic acids and derivatives,detected
+C40H71N6O18P3S,1,HMDB0013640,"Nucleosides, nucleotides, and analogues",expected
+C40H76N2O12,1,HMDB0252606,Organic oxygen compounds,detected
+C40H80N2O6P,1,HMDB0029216,Organic nitrogen compounds,quantified
+C41H43O18,1,HMDB0303066,Benzenoids,expected
+C41H60N8O8S2,1,HMDB0247832,Organic acids and derivatives,detected
+C41H61N11O10S,1,HMDB0254468,Organic acids and derivatives,detected
+C41H61N9O7S2,1,HMDB0259899,Organic acids and derivatives,detected
+C41H63N11O10,1,HMDB0247446,Organic acids and derivatives,detected
+C41H65N13O10,1,HMDB0258530,Organic acids and derivatives,detected
+C41H66N12O13,1,HMDB0258377,Organic acids and derivatives,detected
+C41H70N2O32,1,HMDB0258282,Organic oxygen compounds,detected
+C41H72N5O10P,1,HMDB0253215,"Nucleosides, nucleotides, and analogues",detected
+C42H36N2,1,HMDB0259314,Organic nitrogen compounds,detected
+C42H36O6,1,HMDB0249558,Benzenoids,detected
+C42H39N4O16,1,HMDB0304471,Organoheterocyclic compounds,expected
+C42H56N12O9S,1,HMDB0247980,Organic acids and derivatives,detected
+C42H56N14O9,1,HMDB0248576,Organic acids and derivatives,detected
+C42H56N4O7,1,HMDB0249334,Organic acids and derivatives,detected
+C42H57N11O11S2,1,HMDB0250548,Organic acids and derivatives,detected
+C42H65N11O12S2,1,HMDB0259726,Organic acids and derivatives,detected
+C43H46N8O6,1,HMDB0259311,Organic acids and derivatives,detected
+C43H54N4O12S2,1,HMDB0250606,Organoheterocyclic compounds,detected
+C43H56N6O7,1,HMDB0251029,Alkaloids and derivatives,detected
+C43H60Cl2N12O7,1,HMDB0257697,Organic acids and derivatives,detected
+C43H61N13O8,1,HMDB0255057,Organic acids and derivatives,detected
+C43H61N9O9S,1,HMDB0251368,Organic acids and derivatives,detected
+C43H62O18,1,HMDB0036339,Organoheterocyclic compounds,expected
+C43H65N7O9,1,HMDB0247317,Organic acids and derivatives,detected
+C43H71N11O7,1,HMDB0254317,Organic acids and derivatives,detected
+C43H71N9O11S2,1,HMDB0250628,Organic acids and derivatives,detected
+C43H76N4O8,1,HMDB0258770,Organic acids and derivatives,detected
+C44H26O12,1,HMDB0030642,Benzenoids,expected
+C44H47N3O24,2,HMDB0244333;HMDB0252523,Organic acids and derivatives,detected
+C44H54N8O7,1,HMDB0250003,Organic acids and derivatives,detected
+C44H55N9O14S2,1,HMDB0249826,Organic acids and derivatives,detected
+C44H57N11O17,1,HMDB0250977,Organic acids and derivatives,detected
+C44H57N7O6,1,HMDB0250619,Organic acids and derivatives,detected
+C44H59N13O10S,1,HMDB0254491,Organic acids and derivatives,detected
+C44H62N14O18,1,HMDB0256937,Organoheterocyclic compounds,detected
+C44H66N10O12,1,HMDB0247897,Organic acids and derivatives,detected
+C44H67N13O12,1,HMDB0248427,Organic acids and derivatives,detected
+C44H67N5O9S,1,HMDB0259321,Organic acids and derivatives,detected
+C44H69N11O20,1,HMDB0253937,Organic acids and derivatives,detected
+C44H69N13O11,1,HMDB0246930,Organic acids and derivatives,detected
+C44H69N15O9S,1,HMDB0059791,Organic acids and derivatives,expected
+C44H70N8O6,1,HMDB0260354,Organoheterocyclic compounds,detected
+C44H72O13,1,HMDB0035312,Organic oxygen compounds,expected
+C44H72O17,1,HMDB0034309,Benzenoids,expected
+C45H36O22,1,HMDB0039599,Organoheterocyclic compounds,expected
+C45H55N3O8,1,HMDB0249225,Benzenoids,detected
+C45H57N13O15S,1,HMDB0255018,Organic acids and derivatives,detected
+C45H57N9O13S3,1,HMDB0260303,Organic acids and derivatives,detected
+C45H57NO14,1,HMDB0015672,Organoheterocyclic compounds,expected
+C45H69N9O12S2,1,HMDB0251105,Organic acids and derivatives,detected
+C45H79N4O11P,1,HMDB0251611,"Nucleosides, nucleotides, and analogues",detected
+C45H81N13O14S,1,HMDB0244542,Organic Polymers,detected
+C46H38N4O2S2,1,HMDB0255371,Organic acids and derivatives,detected
+C46H62N16O17,1,HMDB0249043,Organic acids and derivatives,detected
+C46H66N14O11S2,1,HMDB0246591,Organic acids and derivatives,detected
+C46H80N2O13,1,HMDB0259095,Organic oxygen compounds,detected
+C47H51N3O22,1,HMDB0253464,Organoheterocyclic compounds,detected
+C47H62N10O13,1,HMDB0250831,Organic acids and derivatives,detected
+C47H65N11O7,1,HMDB0247938,Organic acids and derivatives,detected
+C47H66N14O12S2,1,HMDB0250909,Organic acids and derivatives,detected
+C47H66N8O16,1,HMDB0253807,Organic acids and derivatives,detected
+C47H71N15O11S,1,HMDB0249343,Organic acids and derivatives,detected
+C47H71NO17,1,HMDB0259425,Organic oxygen compounds,detected
+C47H74N12O15,1,HMDB0259338,Organic Polymers,detected
+C47H74O18,2,HMDB0253832;HMDB0253833,Organoheterocyclic compounds,detected
+C48H46Cl2N2O21,1,HMDB0252343,Organoheterocyclic compounds,detected
+C48H64N11O18,1,HMDB0039422,Organic acids and derivatives,expected
+C48H66N12O10,1,HMDB0243626,Organic acids and derivatives,detected
+C48H68Cl2O17,1,HMDB0060859,Benzenoids,expected
+C48H75NO17,1,HMDB0248359,Organic oxygen compounds,detected
+C48H75NO38,1,HMDB0247348,Organic oxygen compounds,detected
+C48H78O17,1,HMDB0253756,Organic nitrogen compounds,detected
+C48H80O112S24,1,HMDB0252561,Organic oxygen compounds,detected
+C48H80O19,1,HMDB0030902,Benzenoids,expected
+C48H82N14O13S2,1,HMDB0259442,Organic acids and derivatives,detected
+C48H82N16O14,1,HMDB0256685,Organic acids and derivatives,detected
+C48H82O19,1,HMDB0030886,Organic acids and derivatives,expected
+C48H92NO14P,1,HMDB0258193,Organic oxygen compounds,detected
+C49H102N6O2,1,HMDB0259109,Organic acids and derivatives,detected
+C49H22O,1,HMDB0249185,Benzenoids,detected
+C49H57N11O6,1,HMDB0249205,Organoheterocyclic compounds,detected
+C49H61N9O17S3,1,HMDB0250151,Organic acids and derivatives,detected
+C49H63N13O6,1,HMDB0243762,Organic acids and derivatives,detected
+C49H66N10O11S2,1,HMDB0258190,Organic acids and derivatives,detected
+C49H70N10O10S2,1,HMDB0250009,Organic acids and derivatives,detected
+C49H70O21,1,HMDB0040688,Organic oxygen compounds,expected
+C49H74O21,1,HMDB0040848,Organic oxygen compounds,expected
+C49H75N15O15S2,1,HMDB0259132,Organic acids and derivatives,detected
+C49H77N13O10S2,1,HMDB0243597,Organic acids and derivatives,detected
+C49H82IN4O12P,1,HMDB0248642,Organic acids and derivatives,detected
+C49H94N6O6,1,HMDB0254303,Organic oxygen compounds,detected
+C49H99N31O9,1,HMDB0255889,Organic acids and derivatives,detected
+C4F6O3,1,HMDB0259203,Organic acids and derivatives,detected
+C4H11N3O5P,1,HMDB0062567,Organic acids and derivatives,expected
+C4H11P,1,HMDB0249480,Organophosphorus compounds,detected
+C4H12O6P2,1,HMDB0244204,Organic acids and derivatives,detected
+C4H13NO6P2,1,HMDB0249923,Organic acids and derivatives,detected
+C4H14N4O6S2,1,HMDB0242289,Organic acids and derivatives,detected
+C4H2F3NO,1,HMDB0246598,Organic oxygen compounds,detected
+C4H2F6,1,HMDB0244040,Organohalogen compounds,detected
+C4H2FeO4,1,HMDB0303472,Organic acids and derivatives,expected
+C4H2N3O5P,1,HMDB0250726,Organoheterocyclic compounds,detected
+C4H2N6,1,HMDB0249240,Organic nitrogen compounds,detected
+C4H3FN2,2,HMDB0245132;HMDB0246796,Organoheterocyclic compounds,detected
+C4H3N5,2,HMDB0253426;HMDB0256956,Organoheterocyclic compounds,detected
+C4H3NaO4,1,HMDB0303272,Organic acids and derivatives,expected
+C4H4FN3O2,1,HMDB0247069,Organoheterocyclic compounds,detected
+C4H4N4O,1,HMDB0256945,Organoheterocyclic compounds,detected
+C4H5ClN2O2S,1,HMDB0243921,Organoheterocyclic compounds,detected
+C4H5N5O6,1,HMDB0250532,Organic acids and derivatives,detected
+C4H5NO6S,2,HMDB0243897;HMDB0255342,Organic acids and derivatives;Organoheterocyclic compounds,detected
+C4H6CaO4,1,HMDB0303554,Organic acids and derivatives,expected
+C4H6ClN3O,1,HMDB0250528,Organic acids and derivatives,detected
+C4H6O6S,1,HMDB0247305,Organic acids and derivatives,detected
+C4H7ClO2,1,HMDB0256838,Organic acids and derivatives,detected
+C4H7N3OS,1,HMDB0244014,Organoheterocyclic compounds,detected
+C4H7NO3S,1,HMDB0255024,Organic acids and derivatives,detected
+C4H7NaO4,1,HMDB0303659,Organic acids and derivatives,expected
+C4H8ClN,1,HMDB0243778,Organic nitrogen compounds,detected
+C4H8I2,1,HMDB0244214,Organohalogen compounds,detected
+C4H8N4O4S2,1,HMDB0258920,Organic acids and derivatives,detected
+C4H8NO,1,HMDB0254896,Organoheterocyclic compounds,detected
+C4H9ClN2,1,HMDB0244207,Organohalogen compounds,detected
+C4H9ClO5S2,1,HMDB0250349,Organic acids and derivatives,detected
+C4H9ClS,1,HMDB0245069,Organosulfur compounds,detected
+C4H9O,1,HMDB0258838,Organic oxygen compounds,detected
+C50H65N7O10,1,HMDB0256173,Organic acids and derivatives,detected
+C50H67N11O10S2,1,HMDB0257121,Organic acids and derivatives,detected
+C50H67N13O14,1,HMDB0253308,Organic Polymers,detected
+C50H69N11O11S2,1,HMDB0250786,Organic acids and derivatives,detected
+C50H81N15O9,1,HMDB0251661,Organic acids and derivatives,detected
+C51H47N3O5S,1,HMDB0251612,Organic nitrogen compounds,detected
+C51H66N10O12S2,1,HMDB0259711,Organic acids and derivatives,detected
+C51H69N13O11S2,1,HMDB0244303,Organic oxygen compounds,detected
+C51H71N13O11S2,1,HMDB0242719,Organic acids and derivatives,detected
+C51H71N13O9S,1,HMDB0257120,Organic acids and derivatives,detected
+C51H72N10O12,1,HMDB0249958,Organic acids and derivatives,detected
+C51H72N14O12S2,1,HMDB0250812,Organic acids and derivatives,detected
+C51H74N12O10S2,1,HMDB0254365,Organic acids and derivatives,detected
+C51H84O23,1,HMDB0039482,Organosulfur compounds,expected
+C52H48N6O6,1,HMDB0259287,Benzenoids,detected
+C52H67N7O10,1,HMDB0256174,Organoheterocyclic compounds,detected
+C52H74N12O9,1,HMDB0242232,Organic acids and derivatives,detected
+C52H74N14O12S2,1,HMDB0243635,Organic acids and derivatives,detected
+C52H76N22O16,1,HMDB0248158,Organic acids and derivatives,detected
+C52H86N16O20,1,HMDB0248551,Organic acids and derivatives,detected
+C52H90N2O32S,1,HMDB0258268,Organic oxygen compounds,detected
+C52H93NO10P,1,HMDB0061392,Mixed metal/non-metal compounds,expected
+C53H76N14O12S2,1,HMDB0248589,Organic acids and derivatives,detected
+C53H77N13O11S2,1,HMDB0250813,Organic acids and derivatives,detected
+C53H77N13O12,1,HMDB0253084,Organic acids and derivatives,detected
+C54H103NO7S,1,HMDB0256099,Organic acids and derivatives,detected
+C54H28O32,1,HMDB0031895,Organoheterocyclic compounds,expected
+C54H32N4O6,1,HMDB0259771,Benzenoids,detected
+C54H68N10O10S2,1,HMDB0250700,Organic acids and derivatives,detected
+C54H71N11O10S2,1,HMDB0249210,Organic acids and derivatives,detected
+C54H71N15O9,1,HMDB0244753,Organic acids and derivatives,detected
+C54H74N12O10,1,HMDB0260410,Organic acids and derivatives,detected
+C54H75N11O18S,1,HMDB0259131,Organic Polymers,detected
+C54H75N13O9,1,HMDB0257079,Organic acids and derivatives,detected
+C54H76N14O10,1,HMDB0252154,Organic acids and derivatives,detected
+C54H78N16O10,1,HMDB0249979,Organic acids and derivatives,detected
+C54H90N16O18,1,HMDB0250150,Organic acids and derivatives,detected
+C54H90O24,1,HMDB0032829,Organic acids and derivatives,expected
+C54H92O25,1,HMDB0030510,Organic Polymers,expected
+C54H94O35,1,HMDB0254621,Organic oxygen compounds,detected
+C54H95N13O20S2,1,HMDB0258369,Organic acids and derivatives,detected
+C54H98N4O15,1,HMDB0254384,Organic acids and derivatives,detected
+C55H67MgN4O5,1,HMDB0304334,Organoheterocyclic compounds,expected
+C55H72N8O18S,1,HMDB0253733,Organic acids and derivatives,detected
+C55H73MgN4O5,1,HMDB0303604,Organoheterocyclic compounds,expected
+C55H74N16O14,1,HMDB0256376,Organic Polymers,detected
+C55H76N16O13,1,HMDB0248425,Organic acids and derivatives,detected
+C55H80N14O11,1,HMDB0249981,Organic acids and derivatives,detected
+C55H82O22S2,1,HMDB0031819,Alkaloids and derivatives,expected
+C55H83NO21,1,HMDB0034548,Mixed metal/non-metal compounds,expected
+C55H97N15O12S2,1,HMDB0244651,Organic Polymers,detected
+C56H114O21,1,HMDB0247630,Organic oxygen compounds,detected
+C56H48O8,1,HMDB0249559,Benzenoids,detected
+C56H72O12,1,HMDB0249560,Organic acids and derivatives,detected
+C56H78N16O12,1,HMDB0248112,Organic acids and derivatives,detected
+C56H79N15O9,1,HMDB0249732,Organic acids and derivatives,detected
+C56H84O23S2,1,HMDB0040130,Organic oxygen compounds,expected
+C56H98N14O21,1,HMDB0250940,Organic acids and derivatives,detected
+C57H108N2O9S,1,HMDB0256066,Organic acids and derivatives,detected
+C57H68N12O10,1,HMDB0254431,Organic acids and derivatives,detected
+C57H72N12O9S2,1,HMDB0250785,Organic acids and derivatives,detected
+C57H77N3O12,1,HMDB0249871,Organoheterocyclic compounds,detected
+C57H79N19O16S2,1,HMDB0251623,Organic Polymers,detected
+C57H89N13O13S,1,HMDB0247890,Organic Polymers,detected
+C57H90O29,1,HMDB0256635,Organic acids and derivatives,detected
+C57H92N20O11,1,HMDB0251656,Organic acids and derivatives,detected
+C57H96O28,1,HMDB0030118,Organic oxygen compounds,expected
+C58H118O24,1,HMDB0249382,Organic oxygen compounds,detected
+C58H79N15O15,1,HMDB0256377,Organic Polymers,detected
+C58H84N14O16S,1,HMDB0256516,Organic Polymers,detected
+C59H100O27,1,HMDB0039551,Organoheterocyclic compounds,expected
+C59H111N3O9S,1,HMDB0244426,Organic acids and derivatives,detected
+C59H74O12,1,HMDB0302637,Organoheterocyclic compounds,expected
+C59H82N14O13,1,HMDB0259743,Organic acids and derivatives,detected
+C59H84N18O13,1,HMDB0246911,Organic Polymers,detected
+C59H84N2O18,2,HMDB0015283;HMDB0254061,Organic oxygen compounds,detected;expected
+C59H95N19O14,1,HMDB0255762,Organic acids and derivatives,detected
+C5Cl6,1,HMDB0253119,Organohalogen compounds,detected
+C5H10ClNO2S,1,HMDB0257382,Organic acids and derivatives,detected
+C5H10N2O2S2,1,HMDB0257676,Organoheterocyclic compounds,detected
+C5H10N2O5,1,HMDB0248602,Organoheterocyclic compounds,detected
+C5H10N6,1,HMDB0244854,Organic nitrogen compounds,detected
+C5H10N6O,1,HMDB0258082,Organic nitrogen compounds,detected
+C5H10NO3P,1,HMDB0251238,Organic acids and derivatives,detected
+C5H10NO6P,1,HMDB0250780,Organic acids and derivatives,detected
+C5H11I,1,HMDB0243909,Organohalogen compounds,detected
+C5H11N2O2P,1,HMDB0258670,Organic acids and derivatives,detected
+C5H11NO6,1,HMDB0256252,Organic oxygen compounds,detected
+C5H11NO6S,1,HMDB0258739,Organic acids and derivatives,detected
+C5H12O3S,1,HMDB0243986,Organic acids and derivatives,detected
+C5H13N3S,1,HMDB0244919,Organosulfur compounds,detected
+C5H13NS2,1,HMDB0249989,Organosulfur compounds,detected
+C5H14N4O2,1,HMDB0255680,Organic nitrogen compounds,detected
+C5H15N2O,1,HMDB0304426,Organic nitrogen compounds,expected
+C5H2Cl2N2O2,1,HMDB0247548,Organoheterocyclic compounds,detected
+C5H2F6N2,1,HMDB0246017,Organoheterocyclic compounds,detected
+C5H2F6O2,1,HMDB0253132,Organic oxygen compounds,detected
+C5H2N5O4P,1,HMDB0248004,Organoheterocyclic compounds,detected
+C5H2O2,1,HMDB0256006,Organic oxygen compounds,detected
+C5H3Cl2N3O,1,HMDB0246965,Organoheterocyclic compounds,detected
+C5H3F6NO2,1,HMDB0254358,Organic nitrogen compounds,detected
+C5H4N4S2,1,HMDB0245518,Organoheterocyclic compounds,detected
+C5H4O12,1,HMDB0249180,Organic acids and derivatives,detected
+C5H5F3O2,1,HMDB0246204,Organic oxygen compounds,detected
+C5H5F6NS2,1,HMDB0249260,Organic nitrogen compounds,detected
+C5H5IN2O2,1,HMDB0246472,Organoheterocyclic compounds,detected
+C5H6Cl6N2O3,1,HMDB0031815,Organic acids and derivatives,expected
+C5H6N5O2,1,HMDB0304046,Organic nitrogen compounds,expected
+C5H6N5O5P,1,HMDB0242464,Organoheterocyclic compounds,detected
+C5H6N6S2,1,HMDB0249237,Organic nitrogen compounds,detected
+C5H7Cl2NO3S,1,HMDB0257379,Organic acids and derivatives,detected
+C5H7ClN2O4S,1,HMDB0246658,Organic nitrogen compounds,detected
+C5H7N3S,1,HMDB0245003,Organoheterocyclic compounds,detected
+C5H7N5,1,HMDB0251006,Organoheterocyclic compounds,detected
+C5H7NO6P2,1,HMDB0251464,Organoheterocyclic compounds,detected
+C5H8Cl4,1,HMDB0256255,Organohalogen compounds,detected
+C5H8IN3,1,HMDB0253529,Organoheterocyclic compounds,detected
+C5H8N5O10P3,1,HMDB0258010,Organoheterocyclic compounds,detected
+C5H8NO9P3,1,HMDB0259267,Organoheterocyclic compounds,detected
+C5H9Cl2N3,1,HMDB0258051,Organoheterocyclic compounds,detected
+C5H9ClN2O3,1,HMDB0243596,Organic acids and derivatives,detected
+C5H9FN2O3,1,HMDB0246428,Organic acids and derivatives,detected
+C5H9N5,1,HMDB0251408,Organoheterocyclic compounds,detected
+C5HCl4NO,1,HMDB0245437,Organoheterocyclic compounds,detected
+C5N4S4,1,HMDB0253698,Organic nitrogen compounds,detected
+C5O4,1,HMDB0251183,Organic oxygen compounds,detected
+C60H113N3O11S,1,HMDB0256067,Organic acids and derivatives,detected
+C60H18Al2I12O15,1,HMDB0303621,Organoheterocyclic compounds,expected
+C60H89N15O13,1,HMDB0248239,Benzenoids,detected
+C60H91N17O10,1,HMDB0242233,Organic acids and derivatives,detected
+C60H94N16O22S4,1,HMDB0252976,"Nucleosides, nucleotides, and analogues",detected
+C61H100N22O15,1,HMDB0255685,Organic Polymers,detected
+C61H101N17O25S4,1,HMDB0259727,Organic Polymers,detected
+C61H104N10O13,1,HMDB0251320,Organic acids and derivatives,detected
+C61H87N13O12,1,HMDB0257071,Organic acids and derivatives,detected
+C61H87N17O13,1,HMDB0254029,Organic Polymers,detected
+C61H89N15O18S,1,HMDB0252761,Organic acids and derivatives,detected
+C61H94N18O13S,1,HMDB0254493,Organic Polymers,detected
+C62H118NO14P,1,HMDB0247707,Organic acids and derivatives,detected
+C62H84N14O17S2,1,HMDB0249914,Organic Polymers,detected
+C62H99N23O21,1,HMDB0247481,Organic Polymers,detected
+C63H110O24,1,HMDB0029976,Organic oxygen compounds,expected
+C63H110O25,1,HMDB0029975,Organic oxygen compounds,expected
+C63H112O35,1,HMDB0259238,Organic oxygen compounds,detected
+C63H112O42,1,HMDB0253214,Organic oxygen compounds,detected
+C63H83N17O14,1,HMDB0253805,Organic acids and derivatives,detected
+C63H85N13O20S2,1,HMDB0256279,Organic acids and derivatives,detected
+C63H88N16O16S2,1,HMDB0258467,Organic acids and derivatives,detected
+C63H98N16O23,1,HMDB0255561,Organic acids and derivatives,detected
+C64H100N18O15S,1,HMDB0244378,Organic acids and derivatives,detected
+C64H100N20O22,1,HMDB0259546,Organic Polymers,detected
+C64H103N17O21,1,HMDB0250501,Organic acids and derivatives,detected
+C64H103N21O14S,1,HMDB0248509,Organic acids and derivatives,detected
+C64H107N25O19S2,1,HMDB0245987,Organic Polymers,detected
+C64H110N20O16,1,HMDB0255560,Organic Polymers,detected
+C64H110N28O25,1,HMDB0257091,Organic acids and derivatives,detected
+C65H103N19O17S2,1,HMDB0248152,Organic Polymers,detected
+C65H122N18O14,1,HMDB0256300,Organic acids and derivatives,detected
+C65H126N10O12S,1,HMDB0256097,Organic acids and derivatives,detected
+C65H88CuN14O19S2,1,HMDB0304900,Organic acids and derivatives,expected
+C65H89GaN14O18S2,1,HMDB0304876,Organic acids and derivatives,expected
+C65H90N14O19S2,1,HMDB0251593,Organic acids and derivatives,detected
+C65H91N13O28S,1,HMDB0253178,Organic acids and derivatives,detected
+C65H93N15O14,1,HMDB0254030,Organic acids and derivatives,detected
+C66H126N2O19P2,1,HMDB0251922,Organic oxygen compounds,detected
+C66H85Cl2N15O13,1,HMDB0255042,Organic acids and derivatives,detected
+C66H93N19O25,1,HMDB0252251,Organic Polymers,detected
+C66H99N19O18,1,HMDB0255567,Organic acids and derivatives,detected
+C66H99N23O17S2,1,HMDB0250427,Organic Polymers,detected
+C67H115N21O23S,1,HMDB0259456,Organic Polymers,detected
+C67H118N26O16,1,HMDB0256896,Organic Polymers,detected
+C67H124N6O14S,1,HMDB0247542,Organic acids and derivatives,detected
+C67H84N16O13,1,HMDB0247195,Organic Polymers,detected
+C68H120O25,1,HMDB0302073,Organic oxygen compounds,expected
+C68H92N14O15S2,1,HMDB0253584,Benzenoids,detected
+C69H112O21,1,HMDB0029973,Organic oxygen compounds,expected
+C69H113N23O23,1,HMDB0249818,Organic Polymers,detected
+C69H85FN16O13,1,HMDB0259701,Organic acids and derivatives,detected
+C69H87N15O12,1,HMDB0257148,Organic Polymers,detected
+C69H91Cl2N17O14,1,HMDB0248540,Organic acids and derivatives,detected
+C69H92Cl2N18O13,1,HMDB0259549,Organic acids and derivatives,detected
+C6CaFeN6,1,HMDB0303737,Organic salts,expected
+C6ClF5O2S,1,HMDB0256259,Benzenoids,detected
+C6F10O3,1,HMDB0256269,Organohalogen compounds,detected
+C6F4O2,1,HMDB0303283,Organic oxygen compounds,expected
+C6FeK4N6,1,HMDB0303496,Organic salts,expected
+C6H10ClN,1,HMDB0247047,Organic nitrogen compounds,detected
+C6H10FN3,1,HMDB0243592,Organic nitrogen compounds,detected
+C6H10N2O7S,1,HMDB0258737,Organic acids and derivatives,detected
+C6H11ClO5,1,HMDB0245057,Organic oxygen compounds,detected
+C6H11ClO6,1,HMDB0252774,Organic oxygen compounds,detected
+C6H11FO6,2,HMDB0242668;HMDB0255313,Organic oxygen compounds,detected
+C6H11O6PS2,1,HMDB0060636,"Nucleosides, nucleotides, and analogues",detected
+C6H11O7P,1,HMDB0244955,Organic acids and derivatives,detected
+C6H12Cl3N,1,HMDB0259169,Organic nitrogen compounds,detected
+C6H12ClN3O4S,1,HMDB0250711,Organic acids and derivatives,detected
+C6H12FO8P,1,HMDB0242595,Organic acids and derivatives,detected
+C6H12N6,1,HMDB0259246,Organoheterocyclic compounds,detected
+C6H12N6O3,1,HMDB0259242,Organoheterocyclic compounds,detected
+C6H12N6O4,1,HMDB0257572,Organic acids and derivatives,detected
+C6H12NO2P,1,HMDB0243559,Organoheterocyclic compounds,detected
+C6H12O13P2,2,HMDB0251462;HMDB0260134,Organic oxygen compounds,detected
+C6H12O21P6,1,HMDB0259418,Organic oxygen compounds,detected
+C6H13ClN4O,1,HMDB0248582,Organic acids and derivatives,detected
+C6H13MgNO3S,1,HMDB0303248,Organic acids and derivatives,expected
+C6H13N3O8P2,1,HMDB0301920,Organic oxygen compounds,expected
+C6H13NNaO3S,1,HMDB0303168,Organic acids and derivatives,expected
+C6H15ClN4O2,1,HMDB0303361,Organic acids and derivatives,expected
+C6H15N3O2,1,HMDB0257709,Organic acids and derivatives,detected
+C6H15N3O4S,1,HMDB0302415,Organic acids and derivatives,expected
+C6H15N7O3,1,HMDB0255632,Organic acids and derivatives,detected
+C6H15OP,1,HMDB0259198,Organophosphorus compounds,detected
+C6H16FeO9,1,HMDB0303402,Organic acids and derivatives,expected
+C6H16N6S2,1,HMDB0252973,Organic nitrogen compounds,detected
+C6H16NNa2O12P,1,HMDB0302229,Organic acids and derivatives,expected
+C6H17N2O3PS,1,HMDB0256487,Organophosphorus compounds,detected
+C6H19O24P7,1,HMDB0257969,Organic oxygen compounds,detected
+C6H20N2O12P4,1,HMDB0244617,Organic acids and derivatives,detected
+C6H24N2O24P8,1,HMDB0257939,Organic acids and derivatives,detected
+C6H2F2N2O4,1,HMDB0246222,Benzenoids,detected
+C6H2F4,1,HMDB0244115,Benzenoids,detected
+C6H2F4S,1,HMDB0245438,Benzenoids,detected
+C6H2FN3O3,1,HMDB0246422,Organoheterocyclic compounds,detected
+C6H3Cl2,1,HMDB0246052,Benzenoids,detected
+C6H3Cl2N3,1,HMDB0246869,Organoheterocyclic compounds,detected
+C6H3Cl2NO3,2,HMDB0245449;HMDB0245511,Benzenoids,detected
+C6H3F5N2,1,HMDB0256267,Benzenoids,detected
+C6H3FN2O4S,1,HMDB0245326,Organoheterocyclic compounds,detected
+C6H3FN2O7S,2,HMDB0244622;HMDB0245461,Benzenoids,detected
+C6H3N3O3,1,HMDB0255652,"Organic 1,3-dipolar compounds",detected
+C6H4Cl,1,HMDB0246400,Benzenoids,detected
+C6H4FN3O3S,1,HMDB0247643,Organoheterocyclic compounds,detected
+C6H4N4O4S,1,HMDB0246482,Organoheterocyclic compounds,detected
+C6H4N4O6,1,HMDB0259717,Organoheterocyclic compounds,detected
+C6H5Cl3N2,1,HMDB0245481,Benzenoids,detected
+C6H5ClN2,1,HMDB0245842,Benzenoids,detected
+C6H5ClO4S2,1,HMDB0246999,Organoheterocyclic compounds,detected
+C6H5ClS,1,HMDB0246403,Benzenoids,detected
+C6H5F2N,1,HMDB0245451,Benzenoids,detected
+C6H5FO2S,1,HMDB0248987,Benzenoids,detected
+C6H5N3O6,1,HMDB0255343,"Organic 1,3-dipolar compounds",detected
+C6H5NO2S,3,HMDB0245193;HMDB0245916;HMDB0246550,Benzenoids;Organoheterocyclic compounds,detected
+C6H5NS2,1,HMDB0258990,Organoheterocyclic compounds,detected
+C6H6Cl8O,1,HMDB0249249,Organic oxygen compounds,detected
+C6H6N4O4S,1,HMDB0246460,Organoheterocyclic compounds,detected
+C6H6N4S2,1,HMDB0245174,Organoheterocyclic compounds,detected
+C6H6N6O2S,1,HMDB0254411,Organoheterocyclic compounds,detected
+C6H6O14P2,1,HMDB0252490,Organic oxygen compounds,detected
+C6H6S2,1,HMDB0244056,Benzenoids,detected
+C6H7ClO7,1,HMDB0242538,Organic acids and derivatives,detected
+C6H7O2PS,1,HMDB0256424,Benzenoids,detected
+C6H8Cl6,1,HMDB0245713,Organohalogen compounds,detected
+C6H8FN3O3,1,HMDB0252385,"Organic 1,3-dipolar compounds",detected
+C6H8FeO6,1,HMDB0303656,Organoheterocyclic compounds,expected
+C6H8K3O7,1,HMDB0303753,Organic acids and derivatives,expected
+C6H8KO7,1,HMDB0303723,Organic acids and derivatives,expected
+C6H8MnO7,1,HMDB0303646,Organic acids and derivatives,expected
+C6H8NO3P,1,HMDB0243614,Benzenoids,detected
+C6H8NO4P,1,HMDB0249961,Organic acids and derivatives,detected
+C6H8Na2O7,1,HMDB0303751,Organic acids and derivatives,expected
+C6H8Na3O7,1,HMDB0303752,Organic acids and derivatives,expected
+C6H8NaO6,1,HMDB0303702,Organoheterocyclic compounds,expected
+C6H8NaO7,1,HMDB0303750,Organic acids and derivatives,expected
+C6H8O2S,1,HMDB0246446,Organoheterocyclic compounds,detected
+C6H8O9,1,HMDB0255411,Organic acids and derivatives,detected
+C6H9N3OS,1,HMDB0246995,Organosulfur compounds,detected
+C6H9O10P,2,HMDB0253163;HMDB0256472,Organic acids and derivatives;Organic oxygen compounds,detected
+C6HCl5S,1,HMDB0256250,Benzenoids,detected
+C6HF5,1,HMDB0256258,Benzenoids,detected
+C70H123N27O13,1,HMDB0259300,Organic Polymers,detected
+C70H126O35,1,HMDB0244388,Organic oxygen compounds,detected
+C70H87ClN16O13,1,HMDB0252904,Organic acids and derivatives,detected
+C70H91N15O26,1,HMDB0259436,Organic Polymers,detected
+C70H99N25O17,1,HMDB0254183,Organic Polymers,detected
+C71H125N17O15,1,HMDB0258808,Organic Polymers,detected
+C71H126N4O19,1,HMDB0252923,Organic acids and derivatives,detected
+C71H66Cl2N8O27,1,HMDB0248476,Organic acids and derivatives,detected
+C71H81N11O9,1,HMDB0249211,Organic acids and derivatives,detected
+C71H94ClN17O13,1,HMDB0248718,Organic acids and derivatives,detected
+C72H105CoN16O20PS,2,HMDB0002202;HMDB0003458,Organoheterocyclic compounds,expected;quantified
+C72H110N20O15,1,HMDB0247664,Organic acids and derivatives,detected
+C72H116N18O24S,1,HMDB0244413,Organic Polymers,detected
+C72H89Cl2N15O13,1,HMDB0260345,Organic acids and derivatives,detected
+C72H96N20O15S,1,HMDB0252621,Organic acids and derivatives,detected
+C73H109N19O16,1,HMDB0258288,Organoheterocyclic compounds,detected
+C73H124N28O17,1,HMDB0259390,Organic Polymers,detected
+C73H92N18O16S2,1,HMDB0259912,Organic Polymers,detected
+C73H95ClN18O13,1,HMDB0254075,Organic acids and derivatives,detected
+C73H96ClN17O15,1,HMDB0255428,Organic acids and derivatives,detected
+C73H97IN6O25S3,1,HMDB0259565,Organic oxygen compounds,detected
+C73H99N15O18,1,HMDB0249849,Organic Polymers,detected
+C74H101Cl2N17O14,1,HMDB0257334,Organic acids and derivatives,detected
+C74H106ClN23O12,1,HMDB0248762,Organic acids and derivatives,detected
+C74H106N20O13S,1,HMDB0243634,"Nucleosides, nucleotides, and analogues",detected
+C74H108N24O19S,1,HMDB0246590,Organic Polymers,detected
+C74H122N18O25S,1,HMDB0251631,Organic Polymers,detected
+C74H128N30O18S6,1,HMDB0257183,Organic Polymers,detected
+C74H91ClN16O13,1,HMDB0248695,Organic acids and derivatives,detected
+C74H99N21O16S,1,HMDB0252562,Organic Polymers,detected
+C75H106N20O19S,1,HMDB0251026,Organic Polymers,detected
+C75H108N20O13,1,HMDB0247520,Organic Polymers,detected
+C75H110N24O16S2,1,HMDB0249507,Organic Polymers,detected
+C75H112N14O23S2,1,HMDB0249148,Organic Polymers,detected
+C75H118N20O22S,1,HMDB0245679,Organic Polymers,detected
+C75H126N12O14S2,1,HMDB0254170,Organic acids and derivatives,detected
+C75H126N24O15,1,HMDB0251653,Organic Polymers,detected
+C76H104N12O24S,1,HMDB0257437,Organoheterocyclic compounds,detected
+C76H104N18O20S2,1,HMDB0244370,Organic Polymers,detected
+C76H106N18O19S2,1,HMDB0246649,Organic Polymers,detected
+C76H128N30O16,1,HMDB0256627,Organic acids and derivatives,detected
+C76H130N32O16,1,HMDB0249742,Organic acids and derivatives,detected
+C77H110N22O19S,1,HMDB0244331,Organic Polymers,detected
+C77H120N18O26S,1,HMDB0248209,Organic Polymers,detected
+C77H134N24O16,1,HMDB0247979,Organic Polymers,detected
+C78H115N21O36S,1,HMDB0256767,Organic acids and derivatives,detected
+C78H122N22O19,1,HMDB0243649,Organic acids and derivatives,detected
+C78H125N25O23,1,HMDB0248422,Organic Polymers,detected
+C78H139N11O30,1,HMDB0252271,Organic oxygen compounds,detected
+C79H109N19O12,1,HMDB0248453,Organic Polymers,detected
+C79H116N22O17,1,HMDB0247492,Organic acids and derivatives,detected
+C79H72N6O10,1,HMDB0254331,Benzenoids,detected
+C7F14,1,HMDB0256314,Organohalogen compounds,detected
+C7F5NS,1,HMDB0256266,Benzenoids,detected
+C7H10FN3O2,2,HMDB0248214;HMDB0252384,Organic acids and derivatives,detected
+C7H10Fe2NaO13P2,1,HMDB0303295,Organic acids and derivatives,expected
+C7H10NO8P,1,HMDB0304422,Organic acids and derivatives,expected
+C7H10OS3,1,HMDB0303259,Organoheterocyclic compounds,expected
+C7H11ClN2,1,HMDB0257677,Organoheterocyclic compounds,detected
+C7H11F3,1,HMDB0243749,Organohalogen compounds,detected
+C7H11N3O6,1,HMDB0258093,Organic acids and derivatives,detected
+C7H11N5O4,1,HMDB0257477,"Organic 1,3-dipolar compounds",detected
+C7H11O3S,1,HMDB0304083,Organic acids and derivatives,expected
+C7H12N2O7S,1,HMDB0258738,Organic acids and derivatives,detected
+C7H13Cl3,1,HMDB0244031,Organohalogen compounds,detected
+C7H14Cl2,1,HMDB0244021,Organohalogen compounds,detected
+C7H14F2N4O2,1,HMDB0247212,Organic acids and derivatives,detected
+C7H14FO2P,1,HMDB0250681,Organic acids and derivatives,detected
+C7H14N2S2,1,HMDB0252284,Organoheterocyclic compounds,detected
+C7H14N3O8P,1,HMDB0256473,Organic acids and derivatives,detected
+C7H14N6,2,HMDB0245343;HMDB0258918,Organic nitrogen compounds,detected
+C7H14N6S2,1,HMDB0247878,Organic nitrogen compounds,detected
+C7H15ClN4O,1,HMDB0244930,Organic oxygen compounds,detected
+C7H15ClO,1,HMDB0255334,Organic oxygen compounds,detected
+C7H15I,1,HMDB0243907,Organohalogen compounds,detected
+C7H15N3OS2,1,HMDB0247532,Organic nitrogen compounds,detected
+C7H15O3P,1,HMDB0250659,Organic acids and derivatives,detected
+C7H16O3S,1,HMDB0243886,Organic acids and derivatives,detected
+C7H18N2O6S2,1,HMDB0253091,Organic acids and derivatives,detected
+C7H18N4,1,HMDB0252969,Organic nitrogen compounds,detected
+C7H18NO2PS,1,HMDB0254401,Organic nitrogen compounds,detected
+C7H19Fe7MoNO7S9,1,HMDB0302648,Organic acids and derivatives,expected
+C7H2ClF3N2O4,1,HMDB0246388,Benzenoids,detected
+C7H2F5NO,1,HMDB0245431,Benzenoids,detected
+C7H2N2O6S2,1,HMDB0257945,Benzenoids,detected
+C7H2N4O7,1,HMDB0259720,Organoheterocyclic compounds,detected
+C7H3Cl5O2S,1,HMDB0254664,Benzenoids,detected
+C7H3Cl5S,1,HMDB0256249,Organosulfur compounds,detected
+C7H3ClN2O5,1,HMDB0246068,Benzenoids,detected
+C7H3F5,1,HMDB0243802,Benzenoids,detected
+C7H3F7N2O,1,HMDB0255147,Organoheterocyclic compounds,detected
+C7H4ClF3,1,HMDB0246394,Benzenoids,detected
+C7H4F2O,1,HMDB0245495,Benzenoids,detected
+C7H4F5NO,1,HMDB0255831,Benzenoids,detected
+C7H5Cl2NO5S,1,HMDB0251625,Benzenoids,detected
+C7H5F3N2O2,1,HMDB0246246,Benzenoids,detected
+C7H5NNaO3S,1,HMDB0301770,Organoheterocyclic compounds,expected
+C7H5NO6,1,HMDB0256995,Organic acids and derivatives,detected
+C7H5O2P,1,HMDB0249013,Benzenoids,detected
+C7H6Cl2O2S,1,HMDB0246053,Benzenoids,detected
+C7H6ClN5S,1,HMDB0240364,Organoheterocyclic compounds,expected
+C7H6N2O3S,1,HMDB0257745,Organoheterocyclic compounds,detected
+C7H6N2O8,1,HMDB0259715,Organic acids and derivatives,detected
+C7H6O3S,1,HMDB0248229,Organoheterocyclic compounds,detected
+C7H7ClF3NO2,1,HMDB0246206,Organic acids and derivatives,detected
+C7H7ClN2,1,HMDB0242466,Benzenoids,detected
+C7H9FN2O3,1,HMDB0243872,Organoheterocyclic compounds,detected
+C7HF5O,1,HMDB0256257,Benzenoids,detected
+C80H114N24O25S3,1,HMDB0249725,Organic acids and derivatives,detected
+C80H122N22O19,1,HMDB0247368,Organic Polymers,detected
+C80H144N4O37,1,HMDB0252654,Organic oxygen compounds,detected
+C81H118N20O23,1,HMDB0258267,Organic Polymers,detected
+C81H120N18O27,1,HMDB0254116,Organic Polymers,detected
+C81H138N24O29,1,HMDB0248496,Organic Polymers,detected
+C82H114N20O18S,1,HMDB0254347,Organic Polymers,detected
+C82H119N23O27S2,1,HMDB0259420,Organic Polymers,detected
+C82H135N21O32,1,HMDB0255686,Organic acids and derivatives,detected
+C82H28N2O5,1,HMDB0253081,Benzenoids,detected
+C83H131N19O27S,1,HMDB0252614,Organic Polymers,detected
+C84H112O56,1,HMDB0259138,Organic oxygen compounds,detected
+C84H142O71,1,HMDB0059950,Organic Polymers,expected
+C85H123N21O20,1,HMDB0248429,Organic acids and derivatives,detected
+C87H125N23O30,1,HMDB0252801,Organic acids and derivatives,detected
+C87H129N19O27,1,HMDB0259621,Organic acids and derivatives,detected
+C88H157N5O44,1,HMDB0252634,Organic oxygen compounds,detected
+C89H139N27O24S4,1,HMDB0254417,Organic Polymers,detected
+C8ClF15O,1,HMDB0256329,Organohalogen compounds,detected
+C8F16,1,HMDB0256319,Organohalogen compounds,detected
+C8F17I,1,HMDB0256330,Organohalogen compounds,detected
+C8H10ClO3PS,1,HMDB0251536,Benzenoids,detected
+C8H10F2N4O4,1,HMDB0253829,Organic nitrogen compounds,detected
+C8H10FN3O5,1,HMDB0259428,Organic oxygen compounds,detected
+C8H10FNO2,2,HMDB0247061;HMDB0252375,Benzenoids,detected
+C8H10IN3O5,1,HMDB0253520,Organic oxygen compounds,detected
+C8H10N6O3,1,HMDB0255307,Organoheterocyclic compounds,detected
+C8H11ClN4O4,1,HMDB0256172,Organic acids and derivatives,detected
+C8H11F2NO4,1,HMDB0257565,Organoheterocyclic compounds,detected
+C8H11N5O3S,1,HMDB0244540,Organoheterocyclic compounds,detected
+C8H11N5O4,1,HMDB0247439,Organoheterocyclic compounds,detected
+C8H11NO7,1,HMDB0257920,Organic acids and derivatives,detected
+C8H11NO8,1,HMDB0258136,Organic acids and derivatives,detected
+C8H11O3,1,HMDB0304179,Organoheterocyclic compounds,expected
+C8H12ClNO3,1,HMDB0301760,Organoheterocyclic compounds,expected
+C8H12N2O4Pt,1,HMDB0014667,Organic acids and derivatives,expected
+C8H12N3O5P,1,HMDB0250198,Organoheterocyclic compounds,detected
+C8H12N5O2P,1,HMDB0257768,Organoheterocyclic compounds,detected
+C8H12N5O6P,1,HMDB0247991,Organoheterocyclic compounds,detected
+C8H12N5OP,1,HMDB0247656,Organoheterocyclic compounds,detected
+C8H12N6O2,1,HMDB0246998,Organoheterocyclic compounds,detected
+C8H13ClN4O3,1,HMDB0255807,Organic acids and derivatives,detected
+C8H13N3O5,1,HMDB0242268,Organic nitrogen compounds,detected
+C8H14BrNO2,1,HMDB0302632,Alkaloids and derivatives,expected
+C8H14N4O3S2,1,HMDB0250307,Organoheterocyclic compounds,detected
+C8H14N5O12P3,1,HMDB0247992,Organoheterocyclic compounds,detected
+C8H15N2O6P,1,HMDB0255288,Organic acids and derivatives,detected
+C8H15N3O9P2,1,HMDB0250239,Organoheterocyclic compounds,detected
+C8H15NaO8,1,HMDB0303207,Organic oxygen compounds,expected
+C8H16Cl2N3OP,1,HMDB0248683,Organic nitrogen compounds,detected
+C8H16Cl2OS2,1,HMDB0255862,Organic oxygen compounds,detected
+C8H16ClNO3,1,HMDB0255000,Organic acids and derivatives,detected
+C8H16N6,1,HMDB0256273,Organic nitrogen compounds,detected
+C8H16OS2,1,HMDB0258126,Organic oxygen compounds,detected
+C8H17F,1,HMDB0243882,Organohalogen compounds,detected
+C8H17NaO4S,1,HMDB0303746,Organic acids and derivatives,expected
+C8H17O5PS,1,HMDB0256765,Organic acids and derivatives,detected
+C8H18N8,1,HMDB0244416,Organic nitrogen compounds,detected
+C8H18O6,1,HMDB0245041,Organic oxygen compounds,detected
+C8H18O7S2,1,HMDB0258592,Organic acids and derivatives,detected
+C8H20N4O,1,HMDB0244609,Organic acids and derivatives,detected
+C8H20NO4P,1,HMDB0249851,Organophosphorus compounds,detected
+C8H4Cl4O2,1,HMDB0251598,Benzenoids,detected
+C8H4F5NO2,2,HMDB0256263;HMDB0257595,Benzenoids,detected
+C8H4N2O3S3,1,HMDB0245499,Benzenoids,detected
+C8H5ClN2,1,HMDB0245081,Organoheterocyclic compounds,detected
+C8H5F13O,1,HMDB0260260,Organohalogen compounds,detected
+C8H5F3N2O3,1,HMDB0247856,Benzenoids,detected
+C8H5F3O4,1,HMDB0245146,Benzenoids,detected
+C8H5F4NO2,1,HMDB0245705,Organoheterocyclic compounds,detected
+C8H5FN2,1,HMDB0252386,Organoheterocyclic compounds,detected
+C8H5FN2O,1,HMDB0252387,Organoheterocyclic compounds,detected
+C8H5N3,1,HMDB0246361,Benzenoids,detected
+C8H5N5,1,HMDB0259158,Organoheterocyclic compounds,detected
+C8H6ClN3,1,HMDB0255365,Benzenoids,detected
+C8H6O10,1,HMDB0259845,Organic acids and derivatives,detected
+C8H7F5N4O3,1,HMDB0251710,"Organic 1,3-dipolar compounds",detected
+C8H7FN2O3,1,HMDB0245488,Organoheterocyclic compounds,detected
+C8H7O,1,HMDB0256388,Benzenoids,detected
+C8H7O8PS,1,HMDB0258589,Benzenoids,detected
+C8H8ClF,1,HMDB0243770,Benzenoids,detected
+C8H8FN3O3S,1,HMDB0247692,Organoheterocyclic compounds,detected
+C8H8FNO3,1,HMDB0247064,Organoheterocyclic compounds,detected
+C8H8N4O6,1,HMDB0259719,Organoheterocyclic compounds,detected
+C8H8N6O,2,HMDB0247503;HMDB0249400,Organoheterocyclic compounds,detected
+C8H8NO3PS,1,HMDB0246140,Organic acids and derivatives,detected
+C8H8NO4P,1,HMDB0246141,Benzenoids,detected
+C8H8NO7P,1,HMDB0245273,Organoheterocyclic compounds,detected
+C8H8Na2O5,1,HMDB0304827,Organic acids and derivatives,expected
+C8H9AsNNaO4,1,HMDB0302879,Benzenoids,expected
+C8H9F3N4O3,1,HMDB0251709,"Organic 1,3-dipolar compounds",detected
+C8H9F3N4O4,1,HMDB0258458,"Organic 1,3-dipolar compounds",detected
+C8H9FN2O2S,1,HMDB0243615,Benzenoids,detected
+C8H9N2O4P,1,HMDB0245439,Organoheterocyclic compounds,detected
+C8H9N5O2S,1,HMDB0244484,Organic acids and derivatives,detected
+C8H9O3,1,HMDB0303967,Organoheterocyclic compounds,expected
+C8H9O9PS,1,HMDB0257809,Organic acids and derivatives,detected
+C8HF17,1,HMDB0244895,Organohalogen compounds,detected
+C8HF17O2S,1,HMDB0256328,Organic acids and derivatives,detected
+C94H148N32O31,1,HMDB0258306,Organic Polymers,detected
+C95H145N29O23S,1,HMDB0247982,Organic Polymers,detected
+C95H168N4O23,1,HMDB0006650,Organic oxygen compounds,expected
+C96H162N24O31,1,HMDB0254961,Organic Polymers,detected
+C96H162O81,1,HMDB0059952,Organic Polymers,expected
+C97H154N34O36S2,1,HMDB0253765,Organic Polymers,detected
+C99H110N12O13,1,HMDB0014845,Organoheterocyclic compounds,expected
+C99H155N31O23,1,HMDB0251657,Organic Polymers,detected
+C9H10ClN5O3,1,HMDB0244640,Organoheterocyclic compounds,detected
+C9H10ClNOS,1,HMDB0247523,Benzenoids,detected
+C9H10FN3O5,1,HMDB0243786,Organic acids and derivatives,detected
+C9H11ClN2O5,1,HMDB0250110,"Nucleosides, nucleotides, and analogues",detected
+C9H11FN2O,1,HMDB0250067,Organic oxygen compounds,detected
+C9H11FN2O4,1,HMDB0245543,"Nucleosides, nucleotides, and analogues",detected
+C9H11FN6O4,1,HMDB0248824,Organoheterocyclic compounds,detected
+C9H11NO3S2,2,HMDB0257728;HMDB0257919,Organoheterocyclic compounds,detected
+C9H11NO8,1,HMDB0260161,Organic acids and derivatives,detected
+C9H12FN,2,HMDB0245131;HMDB0246424,Benzenoids,detected
+C9H12N2O6S,1,HMDB0245037,Organic oxygen compounds,detected
+C9H12N2OS2,1,HMDB0248316,Organic acids and derivatives,detected
+C9H12N6O,1,HMDB0258951,Organoheterocyclic compounds,detected
+C9H12O9,1,HMDB0259133,Organic acids and derivatives,detected
+C9H13F2N3O10P2,1,HMDB0060639,Organic oxygen compounds,expected
+C9H13N2O7PS,1,HMDB0251638,"Nucleosides, nucleotides, and analogues",detected
+C9H13N5O2S,1,HMDB0255306,Organoheterocyclic compounds,detected
+C9H13O13P,1,HMDB0252493,Organic oxygen compounds,detected
+C9H14IN2O14P3,1,HMDB0251498,"Nucleosides, nucleotides, and analogues",detected
+C9H14N5O5P,1,HMDB0253216,Organoheterocyclic compounds,detected
+C9H14N5OP,1,HMDB0258068,Organoheterocyclic compounds,detected
+C9H14O5S,2,HMDB0304051;HMDB0304107,Organic acids and derivatives,expected
+C9H15O10P,1,HMDB0252859,Organic oxygen compounds,detected
+C9H15O13P,1,HMDB0252492,Organic oxygen compounds,detected
+C9H16Ca2Cl2NO5,1,HMDB0303204,Organic acids and derivatives,expected
+C9H16N2O3S2,1,HMDB0253314,Organic acids and derivatives,detected
+C9H16N3O2PS2,1,HMDB0256599,Organic nitrogen compounds,detected
+C9H17O5PS,1,HMDB0250562,Organic acids and derivatives,detected
+C9H18N2OS,1,HMDB0253651,Organoheterocyclic compounds,detected
+C9H18N3O14P3,1,HMDB0248547,"Nucleosides, nucleotides, and analogues",detected
+C9H18N6O,1,HMDB0255189,Organoheterocyclic compounds,detected
+C9H18NO4P,1,HMDB0251018,Organic acids and derivatives,detected
+C9H18O6S,1,HMDB0255529,Organoheterocyclic compounds,detected
+C9H19I,1,HMDB0243908,Organohalogen compounds,detected
+C9H19N3S,1,HMDB0255333,Organic salts,detected
+C9H19O6P,1,HMDB0245609,Organic acids and derivatives,detected
+C9H20S,1,HMDB0243973,Organosulfur compounds,detected
+C9H21N3S,1,HMDB0244614,Organosulfur compounds,detected
+C9H3ClF6O,1,HMDB0246047,Benzenoids,detected
+C9H3F5N2OS,1,HMDB0260278,Organoheterocyclic compounds,detected
+C9H3F5O3,1,HMDB0256261,Benzenoids,detected
+C9H4F3NO,1,HMDB0259209,Organoheterocyclic compounds,detected
+C9H4O2,1,HMDB0249015,Organoheterocyclic compounds,detected
+C9H5Cl2NO2S,1,HMDB0255405,Benzenoids,detected
+C9H5ClINO4S,1,HMDB0259630,Organoheterocyclic compounds,detected
+C9H5N5,1,HMDB0259157,Organoheterocyclic compounds,detected
+C9H5O4,1,HMDB0304105,Organic oxygen compounds,expected
+C9H6Cl6O,1,HMDB0246167,Organoheterocyclic compounds,detected
+C9H6ClN5OS,1,HMDB0060964,Organoheterocyclic compounds,expected
+C9H6F3N3O2,1,HMDB0258057,Benzenoids,detected
+C9H6F3NO2,1,HMDB0247224,Organoheterocyclic compounds,detected
+C9H6F4O2,1,HMDB0244849,Benzenoids,detected
+C9H6FNO,2,HMDB0245869;HMDB0252411,Organoheterocyclic compounds,detected
+C9H6N2O7,1,HMDB0253417,Organic acids and derivatives,detected
+C9H6N4OS2,1,HMDB0260234,Benzenoids,detected
+C9H6OS3,1,HMDB0244810,Benzenoids,detected
+C9H7ClF7NO2,1,HMDB0255148,Organic acids and derivatives,detected
+C9H7ClFN5O2,1,HMDB0247648,Benzenoids,detected
+C9H7ClN4O4,1,HMDB0260353,Organic acids and derivatives,detected
+C9H7F13O,1,HMDB0303768,Organic oxygen compounds,expected
+C9H7F5,1,HMDB0243655,Benzenoids,detected
+C9H8Cl2IN3,1,HMDB0256047,Benzenoids,detected
+C9H8Cl6O2,1,HMDB0251791,Organohalogen compounds,detected
+C9H8FNO3,1,HMDB0246203,Benzenoids,detected
+C9H8N8O,1,HMDB0257570,Organoheterocyclic compounds,detected
+C9H8N8O2,1,HMDB0258125,Organoheterocyclic compounds,detected
+C9H9F6N3O4,1,HMDB0249723,"Organic 1,3-dipolar compounds",detected
+C9H9FO4,1,HMDB0247062,Benzenoids,detected
+CBr2Cl2,1,HMDB0061733,Organohalogen compounds,quantified
+CClN,1,HMDB0250610,Organic nitrogen compounds,detected
+CF3I,1,HMDB0259208,Organohalogen compounds,detected
+CFNS,1,HMDB0252381,Organosulfur compounds,detected
+CFeO3,1,HMDB0303406,Organic acids and derivatives,expected
+CH2F3NO2S,1,HMDB0259206,Organic acids and derivatives,detected
+CH2N2O2S2,1,HMDB0258599,Organosulfur compounds,detected
+CH2N2O3S,1,HMDB0258598,Organic nitrogen compounds,detected
+CH2O4S,1,HMDB0246970,Organic acids and derivatives,detected
+CH2O5,1,HMDB0253259,Organic acids and derivatives,detected
+CH2O5S,1,HMDB0246688,Organic acids and derivatives,detected
+CH3F2OP,1,HMDB0251265,Organic acids and derivatives,detected
+CH3N3O2,1,HMDB0255664,Organic acids and derivatives,detected
+CH3NO2S2,1,HMDB0257766,Organic nitrogen compounds,detected
+CH3NS,1,HMDB0259012,Organic acids and derivatives,detected
+CH3NaO4S,1,HMDB0303684,Organic acids and derivatives,expected
+CH4ClN3,1,HMDB0250099,Organic nitrogen compounds,detected
+CH4FO2P,1,HMDB0254658,Organic acids and derivatives,detected
+CH4N4,3,HMDB0252443;HMDB0258937;HMDB0260388,"Organic 1,3-dipolar compounds;Organic nitrogen compounds;Organoheterocyclic compounds",detected
+CH4N4O,1,HMDB0255661,Organic nitrogen compounds,detected
+CH5NO2S6,1,HMDB0031980,Organic oxygen compounds,expected
+CH5NO3S,1,HMDB0248321,Organic acids and derivatives,detected
+CH5O5P,1,HMDB0257619,Organic acids and derivatives,detected
+CH6O8P2,1,HMDB0254634,Organic acids and derivatives,detected
+CH7N5,2,HMDB0244063;HMDB0251137,Organic nitrogen compounds,detected
+CHCl2,1,HMDB0254622,Organohalogen compounds,detected
+CHCl2I,1,HMDB0251195,Organohalogen compounds,detected
+CHCl3O2,1,HMDB0247814,Organohalogen compounds,detected
+CHClO,1,HMDB0252450,Organohalogen compounds,detected
+CHF3O,1,HMDB0259207,Organohalogen compounds,detected
+CHFO2,1,HMDB0249639,Organic acids and derivatives,detected
+CHKO3,1,HMDB0303537,Organic acids and derivatives,expected
+CHNaO2,1,HMDB0303296,Organic acids and derivatives,expected
+CHNaO3,1,HMDB0303541,Organic acids and derivatives,expected
+CINS,1,HMDB0253514,Organosulfur compounds,detected
+CK2O3,1,HMDB0303534,Organic acids and derivatives,expected
+CMgO3,1,HMDB0303411,Organic acids and derivatives,expected
+CNa2O3,1,HMDB0303516,Organic acids and derivatives,expected

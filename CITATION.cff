@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this classifier, please cite it as below."
 title: "lipid-formula-classifier: lipid classification from the molecular formula alone"
-version: 1.2.0
-date-released: 2026-12-30
+version: 1.3.0
+date-released: 2026-12-31
 authors:
   - family-names: Buelvas
     given-names: Edwin R.
